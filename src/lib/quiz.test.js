@@ -4,7 +4,7 @@ import {
   HISTORY_KEY, LOGO_HISTORY_KEY, renameAll, bestLabel, sampleArt, HISTORY_MAX, loadHistory, addResult, saveHistory, summarize, isNewBest, playedLabel,
   NAME_MAX, DEFAULT_NAME, cleanName, nameOf, recentNames, renameLast, bestRow, loadName, saveName,
   pickMixed, withFavs, subLine, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
-  eraOf, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
+  eraOf, toggleEra, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
 } from './quiz.js'
 
 // a tiny deterministic random source: cycles through the given values
@@ -351,10 +351,26 @@ describe('choosing the pool', () => {
     expect(ids(choosePool(pool))).toBe('abcdefg')
     expect(ids(choosePool(pool, { group: 'kr' }))).toBe('abc')
     expect(ids(choosePool(pool, { group: 'world' }))).toBe('defg')
-    expect(ids(choosePool(pool, { group: 'mix', era: '80s' }))).toBe('ad')
-    expect(ids(choosePool(pool, { group: 'world', era: '00s' }))).toBe('e')
-    expect(ids(choosePool(pool, { group: 'kr', era: '10s' }))).toBe('c')
-    expect(ids(choosePool([...pool, { id: 'z', year: '2020' }], { era: '20s' }))).toBe('z')
+    expect(ids(choosePool(pool, { group: 'mix', eras: ['80s'] }))).toBe('ad')
+    expect(ids(choosePool(pool, { group: 'world', eras: ['00s'] }))).toBe('e')
+    expect(ids(choosePool(pool, { group: 'kr', eras: ['10s'] }))).toBe('c')
+    expect(ids(choosePool([...pool, { id: 'z', year: '2020' }], { eras: ['20s'] }))).toBe('z')
+  })
+  it('plays several periods at once', () => {
+    expect(ids(choosePool(pool, { eras: ['80s', '10s'] }))).toBe('acdf')
+    expect(ids(choosePool(pool, { group: 'world', eras: ['00s', '10s'] }))).toBe('ef')
+  })
+  it('tapping a period adds or removes it; All, or every period, clears the list', () => {
+    expect(toggleEra([], '10s')).toEqual(['10s'])
+    expect(toggleEra(['20s'], '10s')).toEqual(['10s', '20s'])
+    expect(toggleEra(['10s', '20s'], '20s')).toEqual(['10s'])
+    expect(toggleEra(['10s'], '10s')).toEqual([])
+    expect(toggleEra(['10s', '20s'], 'all')).toEqual([])
+    expect(toggleEra(['80s', '00s', '10s'], '20s')).toEqual([])
+  })
+  it('keeps the single period saved by the older version', () => {
+    const st = { getItem: () => '{"group":"kr","era":"20s"}' }
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'kr', eras: ['20s'] })
   })
   it('a mix is drawn half and half; one group plainly', () => {
     expect(pickerFor('mix')).toBe(pickMixed)
@@ -364,14 +380,14 @@ describe('choosing the pool', () => {
   it('remembers the last choice per game and survives bad data', () => {
     const m = new Map()
     const st = { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) }
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', era: 'all' })
-    expect(savePoolChoice('song', { group: 'kr', era: '00s' }, st)).toBe(true)
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'kr', era: '00s' })
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', era: 'all' })
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [] })
+    expect(savePoolChoice('song', { group: 'kr', eras: ['00s'] }, st)).toBe(true)
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'kr', eras: ['00s'] })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
     st.setItem('bready.quiz.pool.face', '{"group":"martian","era":"1700s"}')
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', era: 'all' })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
     st.setItem('bready.quiz.pool.face', '{oops')
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', era: 'all' })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
     expect(savePoolChoice('face', {}, null)).toBe(false)
     expect(savePoolChoice('face', {}, { setItem: () => { throw new Error('full') } })).toBe(false)
   })

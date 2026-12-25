@@ -7,6 +7,8 @@ Sara (2026-11-22) chose "Medium with more Koreans": the 600 best-known non-Korea
 the 400 best-known Korean faces are played; the rest get `rare` and are never drawn (kept in
 the file). Always played: her original deck (characters), famous one-name stars whose
 Wikipedia lookup fails, K-pop groups and their members, and faces added after the scoring.
+Sara (2026-12-25) asked for more non-Korean celebrities under about 45, no athletes, nobody
+removed: young-people.json {id: name} lists the faces below the cut that are played again.
 """
 import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -22,6 +24,7 @@ people = json.load(open(p_path))
 fame = json.load(open(os.path.join(HERE, 'fame.json')))
 groups = json.load(open(os.path.join(HERE, 'kpop-groups.json')))
 member_of = {m: g for g, ms in groups.items() for m in ms}
+young = set(json.load(open(os.path.join(HERE, 'young-people.json'))))
 group_names = set(groups) | {'IVE', 'aespa', 'EXO', 'SHINee', 'ITZY', 'NCT 127', 'TXT', 'ENHYPEN', 'RIIZE', 'ILLIT', 'DAY6', 'ATEEZ',
                              'MONSTA X', 'ZEROBASEONE', 'KISS OF LIFE', 'Sechs Kies', 'S.E.S.', 'Davichi', 'SG Wannabe', 'Highlight',
                              'INFINITE', 'iKON', 'fromis_9', 'VIVIZ', 'Hearts2Hearts', 'MEOVV', 'ALLDAY PROJECT'}
@@ -30,7 +33,7 @@ for x in people:
     x.pop('kr', None); x.pop('rare', None); x.pop('group', None)
     if x['name'] in member_of: x['group'] = member_of[x['name']]
     if HANGUL.search(x['name']) or x['name'] in KR_EN or x['name'] in group_names or 'group' in x: x['kr'] = True
-always = lambda x: x.get('source') == 'deck' or x['name'] in MONO or x.get('group') or x['name'] in group_names or x['id'] not in fame
+always = lambda x: x.get('source') == 'deck' or x['name'] in MONO or x.get('group') or x['name'] in group_names or x['id'] not in fame or x['id'] in young
 for kr, top in ((True, KOREAN_TOP), (False, NOT_KOREAN_TOP)):
     ranked = sorted((x for x in people if bool(x.get('kr')) == kr and x['id'] in fame), key=lambda x: -fame[x['id']])
     for x in ranked[top:]:

@@ -85,7 +85,12 @@ for g, rows in groups:
         e = {'id': f"m{m['id']}", 'name': m['title'], 'year': (m.get('release_date') or '')[:4], 'art': art, 'shape': shape,
              'source': 'tmdb', 'link': f"https://www.themoviedb.org/movie/{m['id']}"}
         if m.get('original_language') == 'ko' and m.get('original_title') and m['original_title'] != m['title']: e['alt'] = m['original_title']
+        if m.get('original_language') == 'ko': e['kr'] = True
         movies.append(e)
 json.dump(cache, open(cache_p, 'w'))
+# Sara 2026-12-25: the yearly box-office hits (top 50 for 2010-2026, top 25 for 1980-2009),
+# family and streaming favourites and well-known Korean films, reviewed by hand
+more = json.load(open(os.path.join(HERE, 'movies-more.json')))
+movies += [m for m in more if m['id'] not in {x['id'] for x in movies}]
 json.dump(movies, open(os.path.join(REPO, 'src', 'lib', 'movies.json'), 'w'), ensure_ascii=False, indent=0)
 print(f"movies {len(movies)} (posters {sum(m['shape'] == 'poster' for m in movies)}, stills {sum(m['shape'] == 'still' for m in movies)}) | no textless picture: {len(skipped)}")

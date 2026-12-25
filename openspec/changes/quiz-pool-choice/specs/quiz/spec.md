@@ -1,13 +1,18 @@
 ## ADDED Requirements
 
-### Requirement: Pool choice before face and song games
-The player SHALL choose the pool before Who Is This? (Mix, Korean, Not Korean) and Guess
-the Song (Mix, Korean, Pop; All, 80s-90s, 2000s, 2010s, 2020s-now), see how many items it holds,
-and find the last choice selected next time.
+### Requirement: Pool choice before face, song and movie games
+The player SHALL choose the pool before Who Is This? (Mix, Korean, Not Korean), Guess
+the Song (Mix, Korean, Pop) and Guess the Movie (All, Korean, Not Korean), see how many items
+it holds, and find the last choice selected next time. Songs and movies SHALL also offer the
+periods 80s-90s, 2000s, 2010s and 2020s-now, of which one or more can be on; none = All.
 
 #### Scenario: Korean 2000s songs
 - **WHEN** Sara picks Korean and 2000s and taps Start
 - **THEN** every song in the round is a Korean song that was a hit in 2000-2009
+
+#### Scenario: Two periods at once
+- **WHEN** 2010s and 2020s-now are both on
+- **THEN** every movie in the round came out in 2010 or later
 
 ### Requirement: Familiar faces only
 Faces marked `rare` SHALL never be drawn into a round.

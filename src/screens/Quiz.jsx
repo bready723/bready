@@ -7,7 +7,7 @@ import bank from '../lib/world-bank.json'
 import {
   HISTORY_KEY, LOGO_HISTORY_KEY, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
   loadHistory, bestLabel, sampleArt, photoUrl, ROUND_SIZE,
-  choosePool, pickerFor, withFavs, loadPoolChoice, savePoolChoice,
+  choosePool, pickerFor, pickRound, withFavs, toggleEra, loadPoolChoice, savePoolChoice,
 } from '../lib/quiz.js'
 import { historyKey, flagUrl } from '../lib/world.js'
 import { Backdrop } from '../components/QuizParts.jsx'
@@ -47,17 +47,25 @@ function GlobeArt() {
   )
 }
 
-// Before Who Is This? and Guess the Song: which faces / songs to play with
-const GROUP_LABEL = { face: { mix: 'Mix', kr: 'Korean', world: 'Not Korean' }, song: { mix: 'Mix', kr: 'Korean', world: 'Pop' } }
+// Before Who Is This?, Guess the Song and Guess the Movie: what to play with
+const GROUP_LABEL = { face: { mix: 'Mix', kr: 'Korean', world: 'Not Korean' }, song: { mix: 'Mix', kr: 'Korean', world: 'Pop' }, movie: { mix: 'All', kr: 'Korean', world: 'Not Korean' } }
 const ERA_LABEL = { all: 'All', '80s': '80s–90s', '00s': '2000s', '10s': '2010s', '20s': '2020s–now' }
+const PICK = {
+  face: { title: 'Who Is This?', label: 'Faces', what: 'faces', pool: people },
+  song: { title: 'Guess the Song', label: 'Songs', what: 'songs', pool: songs, periods: true },
+  movie: { title: 'Guess the Movie', label: 'Movies', what: 'movies', pool: movies, periods: true },
+}
 
+// one choice (value is a key), or several at once (value is a list; empty = 'all')
 function Seg({ label, options, value, onChange }) {
+  const multi = Array.isArray(value)
+  const on = (k) => (multi ? (value.length ? value.includes(k) : k === 'all') : value === k)
   return (
     <div className="q-seg-wrap">
       <p className="q-eyebrow">{label}</p>
-      <div className={`q-seg${Object.keys(options).length === 5 ? ' five' : ''}`} role="radiogroup" aria-label={label}>
+      <div className={`q-seg${Object.keys(options).length === 5 ? ' five' : ''}`} role={multi ? 'group' : 'radiogroup'} aria-label={label}>
         {Object.entries(options).map(([k, text]) => (
-          <button key={k} role="radio" aria-checked={value === k} className={value === k ? 'on' : ''} onClick={() => onChange(k)}>
+          <button key={k} role={multi ? 'checkbox' : 'radio'} aria-checked={on(k)} className={on(k) ? 'on' : ''} onClick={() => onChange(k)}>
             {text}
           </button>
         ))}
@@ -66,18 +74,18 @@ function Seg({ label, options, value, onChange }) {
   )
 }
 
-function PoolPicker({ kind, title, pool, onStart, onBack }) {
+function PoolPicker({ kind, onStart, onBack }) {
+  const { title, label, what, pool, periods } = PICK[kind]
   const [choice, setChoice] = useState(() => loadPoolChoice(kind))
   const set = (patch) => setChoice((c) => { const next = { ...c, ...patch }; savePoolChoice(kind, next); return next })
-  const n = choosePool(pool, kind === 'song' ? choice : { group: choice.group }).length
-  const what = kind === 'song' ? 'songs' : 'faces'
+  const n = choosePool(pool, periods ? choice : { group: choice.group }).length
   return (
     <main className="screen quiz">
       <Backdrop />
       <section className="glass q-pick" key="pick">
         <h2 className="q-pick-title">{title}</h2>
-        <Seg label={kind === 'song' ? 'Songs' : 'Faces'} options={GROUP_LABEL[kind]} value={choice.group} onChange={(group) => set({ group })} />
-        {kind === 'song' && <Seg label="Period" options={ERA_LABEL} value={choice.era} onChange={(era) => set({ era })} />}
+        <Seg label={label} options={GROUP_LABEL[kind]} value={choice.group} onChange={(group) => set({ group })} />
+        {periods && <Seg label="Period · pick one or more" options={ERA_LABEL} value={choice.eras} onChange={(era) => set({ eras: toggleEra(choice.eras, era) })} />}
         <p className="q-pick-count">{n.toLocaleString()} {what}{n > 0 && n < ROUND_SIZE ? ` · a short game of ${n}` : ''}</p>
         <div className="q-row">
           <button className="q-btn glassy" disabled={!n} onClick={() => onStart(choice)}>Start</button>
@@ -101,8 +109,8 @@ function Stack({ srcs, kind }) {
 }
 
 export default function Quiz() {
-  const [open, setOpen] = useState(null) // 'face' | 'logo' | 'capital' | 'flag' | 'song' | 'movie' | 'pick-face' | 'pick-song'
-  const [choice, setChoice] = useState(null) // the pool picked for Who Is This? / Guess the Song
+  const [open, setOpen] = useState(null) // 'face' | 'logo' | 'capital' | 'flag' | 'song' | 'movie' | 'pick-face' | 'pick-song' | 'pick-movie'
+  const [choice, setChoice] = useState(null) // the pool picked before a face, song or movie game
   const back = useCallback(() => setOpen(null), [])
   const root = useRef(null)
   const hub = useRef(null)
@@ -118,11 +126,11 @@ export default function Quiz() {
     movie: sampleArt(movies).map((x) => x.art),
   }), [open]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (open === 'pick-face' || open === 'pick-song') {
+  if (open?.startsWith('pick-')) {
     const kind = open.slice(5)
     return (
       <PoolPicker
-        kind={kind} title={kind === 'face' ? 'Who Is This?' : 'Guess the Song'} pool={kind === 'face' ? people : songs}
+        key={kind} kind={kind}
         onStart={(c) => { if (kind === 'song') unlockAudio(); setChoice(c); setOpen(kind) }}
         onBack={back}
       />
@@ -134,10 +142,11 @@ export default function Quiz() {
   }
   if (open === 'logo') return <FaceGame pool={logos} dir="logos" storeKey={LOGO_HISTORY_KEY} kind="logo" onExit={back} />
   if (open === 'song') {
-    const c = choice || { group: 'mix', era: 'all' }
+    const c = choice || { group: 'mix' }
     return <FaceGame pool={choosePool(songs, c)} storeKey={SONG_HISTORY_KEY} kind="song" pick={withFavs(pickerFor(c.group))} seconds={SONG_SECONDS} onExit={back} />
   }
-  if (open === 'movie') return <FaceGame pool={movies} storeKey={MOVIE_HISTORY_KEY} kind="movie" onExit={back} />
+  // 'All' movies are drawn plainly, not half Korean like faces and songs
+  if (open === 'movie') return <FaceGame pool={choosePool(movies, choice || {})} pick={pickRound} storeKey={MOVIE_HISTORY_KEY} kind="movie" onExit={back} />
   if (open === 'capital' || open === 'flag') return <WorldQuiz kind={open} onExit={back} />
 
   const tiles = [
@@ -160,7 +169,7 @@ export default function Quiz() {
               <button
                 key={t.id}
                 className={`glass q-tile t-${t.id}`}
-                onClick={() => { if (t.id === 'song') unlockAudio(); setOpen(t.id === 'face' || t.id === 'song' ? 'pick-' + t.id : t.id) }}
+                onClick={() => { if (t.id === 'song') unlockAudio(); setOpen(PICK[t.id] ? 'pick-' + t.id : t.id) }}
                 disabled={t.off}
                 aria-label={`${t.label || t.title}, ${chip}`}
               >

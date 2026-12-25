@@ -221,10 +221,10 @@ export function playedLabel(at, now = new Date()) {
 }
 
 // ---- choosing the pool (Sara, 2026-11-22) ----
-// Who Is This? and Guess the Song can be played as a mix, Korean only, or not Korean;
-// songs can also be narrowed to the period they were a hit.
+// Who Is This?, Guess the Song and Guess the Movie can be played as a mix, Korean only, or
+// not Korean; songs and movies can also be narrowed to one or more periods (2026-12-25).
 export const GROUPS = ['mix', 'kr', 'world']
-export const ERAS = ['all', '80s', '00s', '10s', '20s']
+export const ERAS = ['80s', '00s', '10s', '20s']
 
 export function eraOf(year) {
   const y = parseInt(year, 10)
@@ -237,10 +237,18 @@ export function eraOf(year) {
 }
 
 // `rare` marks faces too little known for the game (kept in the file, never drawn)
-export function choosePool(pool, { group = 'mix', era = 'all' } = {}) {
+// `eras` lists the periods to play; none = every period
+export function choosePool(pool, { group = 'mix', eras = [] } = {}) {
   return pool.filter((x) => !x.rare
     && (group === 'mix' || (group === 'kr') === !!x.kr)
-    && (era === 'all' || eraOf(x.year) === era))
+    && (!eras.length || eras.includes(eraOf(x.year))))
+}
+
+// tapping a period adds it or takes it away; 'all' clears the list, and so does picking every one
+export function toggleEra(eras, era) {
+  if (era === 'all') return []
+  const next = ERAS.filter((e) => (e === era) !== eras.includes(e))
+  return next.length === ERAS.length ? [] : next
 }
 
 // a mix is half Korean, half not; a single group is drawn plainly
@@ -275,9 +283,10 @@ const poolKey = (kind) => `bready.quiz.pool.${kind}`
 export function loadPoolChoice(kind, store = defaultStore()) {
   try {
     const v = JSON.parse(store?.getItem(poolKey(kind)) || '{}')
-    return { group: GROUPS.includes(v.group) ? v.group : 'mix', era: ERAS.includes(v.era) ? v.era : 'all' }
+    const saved = Array.isArray(v.eras) ? v.eras : [v.era] // before 2026-12-25: one `era`
+    return { group: GROUPS.includes(v.group) ? v.group : 'mix', eras: ERAS.filter((e) => saved.includes(e)) }
   } catch {
-    return { group: 'mix', era: 'all' }
+    return { group: 'mix', eras: [] }
   }
 }
 export function savePoolChoice(kind, choice, store = defaultStore()) {
