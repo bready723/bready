@@ -4,8 +4,9 @@ import {
   HISTORY_KEY, LOGO_HISTORY_KEY, renameAll, bestLabel, sampleArt, HISTORY_MAX, loadHistory, addResult, saveHistory, summarize, isNewBest, playedLabel,
   NAME_MAX, DEFAULT_NAME, cleanName, nameOf, recentNames, renameLast, bestRow, loadName, saveName,
   pickMixed, withFavs, subLine, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
-  eraOf, toggleEra, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
+  eraOf, toggleEra, ARTISTS, byArtists, toggleArtist, chooseSongs, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
 } from './quiz.js'
+import songs from './songs.json'
 
 // a tiny deterministic random source: cycles through the given values
 const seq = (...vals) => { let i = 0; return () => vals[i++ % vals.length] }
@@ -370,7 +371,7 @@ describe('choosing the pool', () => {
   })
   it('keeps the single period saved by the older version', () => {
     const st = { getItem: () => '{"group":"kr","era":"20s"}' }
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'kr', eras: ['20s'] })
+    expect(loadPoolChoice('song', st)).toMatchObject({ group: 'kr', eras: ['20s'] })
   })
   it('a mix is drawn half and half; one group plainly', () => {
     expect(pickerFor('mix')).toBe(pickMixed)
@@ -380,9 +381,9 @@ describe('choosing the pool', () => {
   it('remembers the last choice per game and survives bad data', () => {
     const m = new Map()
     const st = { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) }
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [] })
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'period', artists: [] })
     expect(savePoolChoice('song', { group: 'kr', eras: ['00s'] }, st)).toBe(true)
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'kr', eras: ['00s'] })
+    expect(loadPoolChoice('song', st)).toMatchObject({ group: 'kr', eras: ['00s'], by: 'period' })
     expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
     st.setItem('bready.quiz.pool.face', '{"group":"martian","era":"1700s"}')
     expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
@@ -430,5 +431,39 @@ describe('withFavs (half of each song round from the playlist)', () => {
     expect(withFavs(pickRound)([...mk(40, { fav: true }), ...mk(4, {})], 20).filter((x) => !x.fav)).toHaveLength(4)
     expect(withFavs(pickRound)(mk(5, {}), 20)).toHaveLength(5)
     expect(withFavs(pickMixed)([], 20)).toEqual([])
+  })
+})
+
+describe('songs by artist', () => {
+  const list = [
+    { id: '1', artist: 'Kanye West' }, { id: '2', artist: 'JAY-Z & Kanye West' }, { id: '3', artist: 'Estelle', altArtist: 'Estelle feat. Kanye West' },
+    { id: '4', artist: '방탄소년단', altArtist: 'BTS' }, { id: '5', artist: 'Coldplay & BTS' }, { id: '6', artist: 'Kanye Westwood' }, { id: '7', artist: 'Ariana Grande, Social House' },
+  ]
+  const ids = (l) => l.map((x) => x.id).join('')
+  it('finds solo songs, duets and Korean names, not look-alikes', () => {
+    expect(ids(byArtists(list, ['Kanye West']))).toBe('123')
+    expect(ids(byArtists(list, ['BTS']))).toBe('45')
+    expect(ids(byArtists(list, ['Ariana Grande', 'Coldplay']))).toBe('57')
+    expect(byArtists(list, [])).toEqual([])
+  })
+  it('adds and removes artists, and switches between artist and period', () => {
+    expect(toggleArtist(['Kanye West'], 'BTS')).toEqual(['Kanye West', 'BTS'])
+    expect(toggleArtist(['Kanye West', 'BTS'], 'Kanye West')).toEqual(['BTS'])
+    expect(ids(chooseSongs(list, { by: 'artist', artists: ['BTS'] }))).toBe('45')
+    expect(chooseSongs(list, { by: 'artist' })).toEqual([])
+    expect(chooseSongs(list, { by: 'period', group: 'mix', eras: [] })).toHaveLength(7)
+  })
+  it('keeps lesser-known songs for artist games', () => {
+    const two = [{ id: 'hit', artist: 'Drake' }, { id: 'deep', artist: 'Drake', deep: true }]
+    expect(chooseSongs(two, { by: 'artist', artists: ['Drake'] })).toHaveLength(2)
+    expect(chooseSongs(two, { by: 'period', group: 'mix', eras: [] }).map((x) => x.id)).toEqual(['hit'])
+  })
+  it('remembers the picked artists and drops unknown names', () => {
+    const st = { getItem: () => '{"by":"artist","artists":["Nobody","Drake"]}' }
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'artist', artists: ['Drake'] })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
+  })
+  it('every listed artist can fill a game', () => {
+    for (const a of ARTISTS) expect([a, byArtists(songs, [a]).length >= ROUND_SIZE]).toEqual([a, true])
   })
 })

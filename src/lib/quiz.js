@@ -279,14 +279,42 @@ export function withFavs(pick) {
   }
 }
 
+// Guess the Song by artist (Sara 2026-12-25): one or more of the most popular artists.
+// A song counts for everyone credited on it, so a duet turns up under both names.
+export const ARTISTS = [
+  'Kanye West', 'Ariana Grande', 'Justin Bieber', 'Taylor Swift', 'Ed Sheeran', 'Bruno Mars',
+  'The Weeknd', 'Drake', 'Rihanna', 'Beyoncé', 'Billie Eilish', 'Olivia Rodrigo',
+  'Sabrina Carpenter', 'Katy Perry', 'Dua Lipa', 'Lady Gaga', 'Harry Styles', 'Post Malone',
+  'Maroon 5', 'Coldplay', 'Michael Jackson', 'BTS', 'BLACKPINK', '아이유', 'BIGBANG', 'TWICE', '뉴진스',
+]
+const OTHER_NAME = { BTS: ['방탄소년단'], 아이유: ['IU'], 뉴진스: ['NewJeans'], BIGBANG: ['빅뱅'], TWICE: ['트와이스'], BLACKPINK: ['블랙핑크'] }
+const credits = (song) => [song.artist, song.altArtist].filter(Boolean)
+  .flatMap((a) => a.split(/\s*(?:,|&|\(|\)|\/|\bfeat\.?|\bwith\b|\sx\s)\s*/i))
+  .map((a) => a.trim().toLowerCase())
+
+export function byArtists(songs, artists) {
+  const names = new Set(artists.flatMap((a) => [a, ...(OTHER_NAME[a] || [])]).map((a) => a.toLowerCase()))
+  return songs.filter((x) => credits(x).some((c) => names.has(c)))
+}
+
+export const toggleArtist = (list, a) => ARTISTS.filter((x) => (x === a) !== list.includes(x))
+
+// the songs for a choice: by artist, or by Korean / Pop and period.
+// `deep` marks lesser-known songs that only an artist game plays, so mixed rounds stay guessable.
+export const chooseSongs = (songs, choice) =>
+  (choice.by === 'artist' ? byArtists(songs, choice.artists || []) : choosePool(songs.filter((x) => !x.deep), choice))
+
 const poolKey = (kind) => `bready.quiz.pool.${kind}`
 export function loadPoolChoice(kind, store = defaultStore()) {
   try {
     const v = JSON.parse(store?.getItem(poolKey(kind)) || '{}')
     const saved = Array.isArray(v.eras) ? v.eras : [v.era] // before 2026-12-25: one `era`
-    return { group: GROUPS.includes(v.group) ? v.group : 'mix', eras: ERAS.filter((e) => saved.includes(e)) }
+    const choice = { group: GROUPS.includes(v.group) ? v.group : 'mix', eras: ERAS.filter((e) => saved.includes(e)) }
+    if (kind !== 'song') return choice
+    const artists = Array.isArray(v.artists) ? v.artists : []
+    return { ...choice, by: v.by === 'artist' ? 'artist' : 'period', artists: ARTISTS.filter((a) => artists.includes(a)) }
   } catch {
-    return { group: 'mix', eras: [] }
+    return kind === 'song' ? { group: 'mix', eras: [], by: 'period', artists: [] } : { group: 'mix', eras: [] }
   }
 }
 export function savePoolChoice(kind, choice, store = defaultStore()) {

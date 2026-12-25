@@ -20,3 +20,14 @@ Faces marked `rare` SHALL never be drawn into a round.
 #### Scenario: Rare face
 - **WHEN** a round is built
 - **THEN** it contains no face marked `rare`
+
+### Requirement: Guess the Song by artist
+The song picker SHALL offer "By artist", where one or more artists can be selected. A song counts for every artist credited on it. Lesser-known songs (`deep`) SHALL only be played in an artist game.
+
+#### Scenario: Two artists
+- **WHEN** the player picks Kanye West and Ariana Grande
+- **THEN** only songs credited to either artist are drawn
+
+#### Scenario: No artist picked
+- **WHEN** no artist is selected
+- **THEN** Start is disabled and the picker says "Pick an artist to start"

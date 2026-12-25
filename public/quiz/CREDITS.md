@@ -4,19 +4,24 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 
 | Person | Author | Licence | Source |
 |---|---|---|---|
+| 21 Savage | Ralph Arvesen from Round Mountain, Texas | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:21_Savage_2018.jpg) |
 | 50 Cent | Senior Airman Nia Jacobs | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_(5)_(cropped).jpg) |
 | ASAP Rocky | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:A$AP_Rocky_at_the_2025_Cannes_Film_Festival_(cropped).jpg) |
 | Aaliyah | mika-photography.com | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Aaliyah-02.jpg) |
 | Aaron Judge | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Aaron_Judge_posing_with_Donald_Trump_2025-09-11_(cropped).jpg) |
 | Aaron Rodgers | All-Pro Reels | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Aaron_Rodgers_Packers_OCT2021_(cropped).jpg) |
+| Aaron Taylor-Johnson | 日本語: ラーム・エマニュエル駐日米国大使 | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Rahm_Emanuel,_Aaron_Taylor-Johnson_and_Brad_Pitt_at_%27Bullet_Train%27_event_at_Tokyo_Station_2022-08-23_cropped.jpg) |
 | Abby Wambach | White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Abby_Wambach_at_White_House_01.jpg) |
+| Abigail Breslin | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Abigail_Breslin_by_Gage_Skidmore.jpg) |
 | Abraham Lincoln | Alexander Gardner | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg) |
 | Adam Brody | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Adam_Brody_-_Everyone_Is_Lying_to_You_for_Money.jpg) |
 | Adam Driver | Montclair Film | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Adam_Driver_MFF_2026.jpg) |
+| Adam Lambert | marcen27 from Glasgow, UK | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Queen_%2B_Adam_Lambert_3_(38835621981).jpg) |
 | Adam Levine | gashleygoh | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:AdamLevine2011.jpg) |
 | Adam Sandler | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg) |
 | Addison Rae | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:LanaWembley030725-16_(cropped_2).jpg) |
 | Adele | Marc E. | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Adele_2016.jpg) |
+| Adria Arjona | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Adria_Arjona-7303_(cropped).jpg) |
 | Adriana Lima | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Adriana_Lima_2019_by_Glenn_Francis_(cropped).jpg) |
 | Aishwarya Rai | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Aishwarya_Rai_Cannes_2017.jpg) |
 | Akon | Collision Conf | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Akon_DF2_4639_(47859034612)_(cropped).jpg) |
@@ -29,22 +34,32 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Alec Baldwin | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Alec_Baldwin_Cannes_2012.jpg) |
 | Alessandra Ambrosio | LucaFazPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alessandra_Abrosio_at_82nd_Venice_International_Film_Festival-6_(cropped2).jpg) |
 | Alessandro Del Piero | Retouched by Blackcat | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Alessandro_Del_Piero,_New_York_NY_2015.jpg) |
+| Alessia Cara | Ted Eytan | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III,_Washington,_DC_USA_03613_(42685878212)_(cropped).jpg) |
 | Alex Ferguson | Austin Osuide | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Alex_Ferguson.jpg) |
 | Alex Morgan | Hameltion | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:NC_Courage_v_San_Diego_Wave_(Oct_2023)_014_(Morgan).jpg) |
 | Alex Rodriguez | A-Rod Damon.jpg: Keith Allison derivative work: Inefable001 (talk) | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:A-Rod_Damon_adjusted.jpg) |
 | Alex Trebek | Peabody Awards | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Alex_Trebek_(May_21,_2012).jpg) |
+| Alex Warren | Mike M. Cohen | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Image_Alex_W_(cropped).jpg) |
 | Alexander Ovechkin | Michael Miller | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alex_Ovechkin_2017-05-06.jpg) |
+| Alexandra Daddario | Colleen Sturtevant | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alexandra_Daddario_NYC_3.jpg) |
 | Alexandria Ocasio-Cortez | Franmarie Metzler; U.S. House Office of Photography | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg) |
+| Alfie Allen | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Alfie_Allen_by_Gage_Skidmore_2.jpg) |
 | Alfonso Ribeiro | Alfonso Ribeiro | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Alfonso_Ribeiro.JPG) |
 | Alfred Hitchcock | Ante Brkan | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hitchcock,_Alfred_02.jpg) |
 | Ali Wong | Greg Harries | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ali_Wong,_2013_(cropped).jpg) |
+| Alia Bhatt | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_(cropped)_(cropped).jpg) |
 | Alicia Keys | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:AliciaKeys-byPhilipRomano2.jpg) |
 | Alicia Silverstone | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alicia_Silverstone_2019_by_Glenn_Francis.jpg) |
+| Alicia Vikander | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alicia_Vikander-7756_(cropped).jpg) |
+| Alison Brie | Adam Chitayat | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alison_Brie_at_the_2025_Sundance_Film_Festival_02_(cropped).jpg) |
 | Allen Iverson | Keith Allison | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Allen_Iverson_headshot.jpg) |
+| Allison Williams | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Allison_Williams_DSM-11_(cropped).jpg) |
 | Alyson Hannigan | vagueonthehow from Tadcaster, York, England | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Alyson_Hannigan_(9445491655)_(cropped).jpg) |
 | Alyssa Milano | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Alyssa_Milano_Is_This_Thing_On-64_(cropped).jpg) |
 | Amanda Bynes | The Heart Truth | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Amanda_Bynes_2009_(facecrop).jpg) |
 | Amanda Seyfried | Elena Ternovaja | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_Berlinale_2024,_cropped.jpg) |
+| Amandla Stenberg | Cal Laird | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Amandla_Stenberg_Oscars_2019_(cropped).jpg) |
+| Amber Heard | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Amber_Heard_(43723454772).jpg) |
 | Amy Adams | Patrick L. | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Amy_Adams_UK_Nocturnal_Animals_Premiere_(cropped).jpg) |
 | Amy Poehler | Peabody Awards | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Amy_Poehler_(8894155873)_(cropped).jpg) |
 | Amy Winehouse | Rama | CC BY-SA 2.0 fr | [file page](https://commons.wikimedia.org/wiki/File:Amy_Winehouse_f4962007_crop.jpg) |
@@ -67,12 +82,15 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Angela Bassett | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Angela_Bassett_by_Gage_Skidmoe.jpg) |
 | Angela Merkel | Armin Linnartz | CC BY-SA 3.0 de | [file page](https://commons.wikimedia.org/wiki/File:Angela_Merkel_Juli_2010_-_3zu4.jpg) |
 | Angelina Jolie | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg) |
+| Anitta | Attractive Mindset | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Anitta_for_Attractive_Mindset_podcast_02.jpg) |
 | Anna Kendrick | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Anna_Kendrick_by_Gage_Skidmore_2.jpg) |
 | Anna Kournikova | Senior Airman Felicia Juenke | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Anna_Kournikova-Bagram_Airfield_2009.jpg) |
 | Anna Paquin | Somewhere In Toronto | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:AnnaPaquinToronto2018_(cropped).jpg) |
+| Anna Sawai | Sidewalks Entertainment | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Anna_Sawai_from_Sidewalks_Entertainment_2024.jpg) |
 | Anna Wintour | UKinUSA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Anna_Wintour_in_2024_(cropped).jpg) |
 | Anne Frank | AnonymousUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Anne_Frank_(cropped).jpg) |
 | Anne Hathaway | Ministry of culture, sports and Tourism- Lee Jeong-woo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Anne_Hathaway-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194764955_(cropped).jpg) |
+| Anne-Marie | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Anne-Marie-4250_(cropped).jpg) |
 | Annika Sörenstam | Keith Allison | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2008_LPGA_Championship_-_Annika_Sorenstam_tee_shot.jpg) |
 | Ansel Elgort | Eva Rinaldi from Sydney Australia | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ansel_Elgort_(35875410045)_(colour_edited).jpg) |
 | Anthony Bourdain | Peabody Awards | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Anthony_Bourdain_Peabody_2014b.jpg) |
@@ -81,33 +99,50 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Anthony Kiedis | Stefan Brending (2eight) | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:2016_RiP_Red_Hot_Chili_Peppers_-_Anthony_Kiedis_-_by_2eight_-_DSC0349.jpg) |
 | Antoine Griezmann | Biser Todorov (User:Biso) from Sofia, Bulgaria | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Antoine_Griezmann_(51100409504)_(cropped).jpg) |
 | Antonio Banderas | Pedro J Pacheco | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Antonio_Banderas_2020.jpg) |
+| Anushka Sharma | Bollywood Hungama | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Anushka_Sharma_promoting_Zero.jpg) |
 | Anya Taylor-Joy | Sara Komatsu | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg) |
 | Apolo Ohno | OlympicHistorian | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Apolo_Anton_Ohno_headshot.jpg) |
 | Aretha Franklin | Atlantic Records (Life time: Published before 1978 without a copyright notice) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg) |
+| Ariana DeBose | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ariana_DeBose_(cropped).jpg) |
 | Ariana Grande | Barbie Simons | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ariana_Grande_promoting_Wicked_(2024).jpg) |
+| Ariana Greenblatt | Gage Skidmore from Surprise, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ariana_Greenblatt_(53673183863)_cropped.jpg) |
+| Ariel Winter | Rogue Artists | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ariel_Winter_Emmys_2016_(cropped).png) |
 | Arjen Robben | Дмитрий Садовников | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Arjen_Robben_2013.jpg) |
 | Arnold Schwarzenegger | DHSgov | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_2025_(cropped).jpg) |
 | Arsène Wenger | Barcex | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Ars%C3%A8ne_Wenger_-_240422_192850_(cropped).jpg) |
+| Asa Butterfield | -nickon- | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Asa_Butterfield_at_TIFF_2014_portrait.jpg) |
+| Ashley Benson | jjduncan_80 | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ashley_Benson_at_the_38th_People%27s_Choice_Award_(cropped).jpg) |
+| Ashley Graham | ATTN: | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ashley_Graham_ATTN_2024.jpg) |
 | Ashley Olsen | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ashley_Olsen_2011_Shankbone.JPG) |
 | Ashley Tisdale | GloriaGaynor | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:AshleyTis.jpg) |
 | Ashton Kutcher | Photographer: Jennifer Jacquemart | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ashton_Kutcher_-_2023_-_P060603-652701_(cropped).jpg) |
 | Aubrey Plaza | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Aubrey_Plaza_at_the_2026_Tribeca_Festival_-40_(cropped).jpg) |
 | Audrey Hepburn | Anefo | CC BY-SA 3.0 nl | [file page](https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_in_1966.jpg) |
+| Auliʻi Cravalho | NickRewind | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Auli%27i_Cravalho_KCA_2025.png) |
 | Austin Butler | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg) |
+| Ava Max | Justin Higuchi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ava_Max_@_HOB_San_Diego_6_19_2023_(53352357863).jpg) |
 | Avicii | The Perfect World Foundation | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg) |
 | Avril Lavigne | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Glaston2024_2806_300624_(129_of_173)_(cropped).jpg) |
 | Awkwafina | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Awkwafina_by_Gage_Skidmore.jpg) |
 | Axl Rose | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Axl_Rose_2018_(cropped).jpg) |
 | Ayo Edebiri | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ayo_Edebiri_After_The_Hunt-43_(cropped).jpg) |
 | Ayrton Senna | Instituto Ayrton Senna | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ayrton_Senna_9_-_Cropped.jpg) |
+| Aziz Ansari | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Aziz_Ansari_2012_Shankbone.JPG) |
 | B.o.B | The Come Up Show | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:B.o.B_UIT_2013_(cropped).jpg) |
 | Babe Ruth | Charles M. Conlon | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Babe_Ruth,_1933.jpg) |
 | Bad Bunny | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg) |
 | Barack Obama | Official White House Photo by Pete Souza | Public domain | [file page](https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg) |
+| Barbara Palvin | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Barbara_Palvin_Cannes_2016.jpg) |
 | Barbara Walters | John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Barbara_Walters_2004.jpg) |
 | Barbra Streisand | NIH Image Gallery from Bethesda, Maryland, USA | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg) |
+| Barry Keoghan | Senior Airman Austin Pate | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Barry_Keoghan_2024_(cropped).jpg) |
+| Beabadoobee | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:MitskiAPE180824_(15_of_116)_(53940847601)_(cropped_2).jpg) |
+| Beanie Feldstein | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:BeanieFeldstein-byPhilipRomano2_(cropped).jpg) |
 | Bear Grylls | Jamie Gray from England www.jamiegrayphotography.co.uk | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Coventry_Scouts_groups_have_a_visit_from_Bear_Grylls.jpg) |
+| Becky G | Shan BOODY | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Becky_G_2023_01_(cropped).jpg) |
 | Bella Hadid | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bella_Hadid_at_the_2026_Cannes_Film_Festival_01_(cropped).jpg) |
+| Bella Ramsey | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bella_Ramsey-3066.jpg) |
+| Bella Thorne | OnlyFans | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Bella_Thorne_OnlyFans_3.jpg) |
 | Ben Affleck | LucaFazPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_(cropped_3x4).jpg) |
 | Ben Stiller | Frank Sun | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ben_Stiller_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg) |
 | Benedict Cumberbatch | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:BCumberbatch_Comic-Con_2019.jpg) |
@@ -123,11 +158,13 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Bill Hader | Greg2600 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Bill_Hader_(29419489470)_(cropped).jpg) |
 | Bill Murray | Harald Krichel | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Bill_Murray-8882.jpg) |
 | Bill Nye | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Bill_Nye_by_Gage_Skidmore.jpg) |
+| Bill Skarsgård | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Bill_Skarsg%C3%A5rd_(42716999885)_(cropped).jpg) |
 | Billie Eilish | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg) |
 | Billy Bob Thornton | Emmanuelle CHOUSSY | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Billy_Bob_Thornton_2017_(cropped).jpg) |
 | Billy Crystal | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Billy_Crystal_by_Gage_Skidmore.jpg) |
 | Billy Joel | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Billy_Joel_Shankbone_NYC_2009.jpg) |
 | Billy Zane | Super Festivals | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Billy_Zane_Photo_Op_GalaxyCon_Raleigh_2019.jpg) |
+| Bindi Irwin | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Bindi_Irwin_in_June_2013.jpg) |
 | Björk | Bruce McAdam from Reykjavik, Iceland | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Bj%C3%B6rk_by_Hello,_I_am_Bruce_at_Nature_Awareness_Nattura_concert_Reykjavik_2008.jpg) |
 | Blake Lively | AMFM STUDIOS LLC | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Blake_Lively_2020.jpg) |
 | Blake Shelton | DoD News | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Blake_Shelton_July_2017_(cropped).jpg) |
@@ -137,14 +174,18 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Bob Ross | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bob_Ross_publicity_photo_(c._1982)_(cropped).jpg) |
 | Bob Saget | Behind The Velvet Rope TV | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Bob_Saget,_Behind_The_Velvet_Rope_TV_.05.jpg) |
 | Bonnie Tyler | Stefan Brending (2eight) | CC BY-SA 3.0 de | [file page](https://commons.wikimedia.org/wiki/File:2016_Bonnie_Tyler_-_by_2eight_-_DSC8647.jpg) |
+| Bonnie Wright | Raboe001 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Stuttgart_2021_-Comic_Con_Germany-_by-RaBoe_120_(cropped).jpg) |
 | Bono | Daniel Hazard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg) |
 | Boris Johnson | Ben Shread | OGL 3 | [file page](https://commons.wikimedia.org/wiki/File:Boris_Johnson_official_portrait_(cropped).jpg) |
+| Bowen Yang | Andrew Lipovsky | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bowen_Yang_in_2025_by_Andrew_Lipovsky.jpg) |
 | Boy George | Dean Stockings | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Boy_George_by_Dean_Stockings.jpg) |
 | Brad Pitt | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Brad_Pitt_2019_by_Glenn_Francis.jpg) |
 | Bradley Cooper | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bradley_Cooper.jpg) |
 | Brandon Flowers | Sarah Junker | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Brandon_Flowers_by_Sarah_Junker.jpg) |
+| Brandon Sklenar | James Bianchi, photographer | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Brandon_Sklenar.jpg) |
 | Brenda Song | Movieguide® | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Brenda_Song_021109-R293.jpg) |
 | Brendan Fraser | Montclair Film | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Brendan_Fraser_October_2022.jpg) |
+| Brendon Urie | pitpony.photography | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Panic_at_the_Disco_Im_Park_2016_(11_von_11).jpg) |
 | Brie Larson | 2d Lt Jessica Cicchetto | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Captain_Marvel_trailer_at_the_National_Air_and_Space_Museum_4_(cropped).jpg) |
 | Brigitte Bardot | MGM | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Brigitte_Bardot_-_1962.jpg) |
 | Britney Spears | Jen from USA. | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Britney_Spears-FFT-Toronto_(cropped).jpg) |
@@ -155,13 +196,18 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Bruno Mars | slgckgc | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg) |
 | Bryan Cranston | Philip Romano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bryan_Cranston_2022_(3x4_cropped).jpg) |
 | Bukayo Saka | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg) |
+| Burna Boy | Nuță Lucian from Cluj-Napoca, Romania | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Untold_2024_-Burna_Boy_(53926047977)_(cropped).jpg) |
 | CL | 티비텐 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:CL_%EC%8A%A4%ED%83%80%EC%9D%BC_%EC%96%B4%EC%9B%8C%EC%A6%88_2024_(2).jpg) |
 | Caitlin Clark | User:Zafer | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Caitlin_Clark_12_United_States_20260913_(6)_(cropped).JPG) |
 | Cal Ripken Jr. | Angela George | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:CalRipkenJrHWOFJune2013.jpg) |
+| Caleb McLaughlin | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Caleb_McLaughlin_by_Gage_Skidmore.jpg) |
+| Callum Turner | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Callum_Turner-68473.jpg) |
 | Calvin Harris | Sony BMG | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Press_Image_1.tif) |
 | Cameron Diaz | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg) |
 | Camila Cabello | ReverendPoppins | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Camila_Cabello_Sundance_2024_Cropped.jpg) |
+| Camila Mendes | Vbrunophotog | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Camila_Mendes_at_SXSW_2025_(cropped).jpg) |
 | Candace Cameron Bure | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Candace_Cameron_Bure_by_Gage_Skidmore.jpg) |
+| Candice Swanepoel | Nomadic | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Candice_Swanepoel_for_Max_Factor_02.jpg) |
 | Canelo Álvarez | Box Azteca | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%81lvarez.png) |
 | Cara Delevingne | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Cara_Delevingne_by_Gage_Skidmore.jpg) |
 | Cardi B | Runawaymo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cardi_B_at_2026_Essence_Festival_of_Culture_02_(cropped)_(cropped).jpg) |
@@ -170,6 +216,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Carl Sagan | NASA/JPL | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG) |
 | Carlo Ancelotti | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Carlo_Ancelotti_Brazil_V_Morocco_13_June_2026-47.jpg) |
 | Carlos Alcaraz | Like tears in rain derivative work: Kacir | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_Roland_Garros_2025_(cropped).jpg) |
+| Carly Rae Jepsen | Andy Witchger | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Carly_Rae_Jepsen_-_Minneapolis_-_State_Theatre_(48213991256)_(cropped).jpg) |
 | Carmelo Anthony | Erik Drost | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Carmelo_Anthony_-_51958670372_(cropped).jpg) |
 | Carrie Fisher | By Riccardo Ghilardi - Crop of File:Actress Carrie Fisher © Riccardo Ghilardi ph | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Carrie_Fisher_2013-a_straightened.jpg) |
 | Carrie Underwood | dephisticate | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Carrie_Underwood_in_2012.jpg) |
@@ -180,15 +227,20 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Catherine Deneuve | Martin Kraft | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Catherine_Deneuve_Berlinale_2017.jpg) |
 | Catherine Zeta-Jones | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Catherine_Zeta-Jones_VF_2012_Shankbone.jpg) |
 | Catherine, Princess of Wales | Daniel Torok/White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Princess_of_Wales_at_State_Banquet_2025-09-17_(0.75_crop).jpg) |
+| Central Cee | 200izo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Central_cee-5.jpg) |
+| Chace Crawford | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Chace_Crawford_by_Gage_Skidmore.jpg) |
 | Chadwick Boseman | Gage Skidmore | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Chadwick_Boseman_by_Gage_Skidmore_July_2017_(cropped).jpg) |
+| Chance the Rapper | Hurstbergn | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Chance_The_Rapper_performing_at_Stir_Cove,_Council_Bluffs,_October_2026_(close-up_crop).jpg) |
 | Channing Tatum | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Channing_Tatum_(35732523270)_(cropped).jpg) |
 | Chappell Roan | Popdust | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Chappell_Roan_on_Popdust.png) |
 | Charles Barkley | Chensiyuan | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:1_charles_barkley_2019_(cropped).jpg) |
 | Charles Darwin | Herbert Rose Barraud | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Charles_Darwin_portrait.jpg) |
 | Charles III | White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg) |
+| Charles Melton | DPNews | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Charles_melton_2024_3.jpg) |
 | Charli D'Amelio | Brad Mondo | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Charli_D%27Amelio_in_Nov_2020_5.jpg) |
 | Charli XCX | Elena Ternovaja | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Charli_xcx_at_Berlinale_2026-1.jpg) |
 | Charlie Chaplin | Strauss-Peyton Studio | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg) |
+| Charlie Heaton | JoshPopov | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:TIFF-2026-BELOW-CHARLIE-HEATON-03.png) |
 | Charlie Puth | LG전자 | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Charlie_Puth_2017_(cropped).jpg) |
 | Charlie Sheen | Joella Marano | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Charlie_Sheen_2012.jpg) |
 | Charlize Theron | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg) |
@@ -210,7 +262,9 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Christian Bale | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg) |
 | Christiane Amanpour | IAEA Imagebank | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rafael_Mariano_Grossi_%26_Christiane_Amanpour_(cop26_0474)_(51649883934)_(cropped).jpg) |
 | Christina Aguilera | Rafael Amado Deras | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Christina_Aguilera_(2006).jpg) |
+| Christina Perri | Justin Higuchi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Christina_Perri_@_Hotel_Cafe_07_15_2022_(52301451638)_(cropped).jpg) |
 | Christopher Lloyd | Pedro Heshike for Galaxy Con | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Christopher_Lloyd_(53135075986).jpg) |
+| Christopher Mintz-Plasse | Philippe Berdalle | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Christopher_Mintz-Plasse_2011.jpg) |
 | Christopher Nolan | Republic of Korea | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Christopher_Nolan_August_2026.jpg) |
 | Christopher Reeve | Jbfrankel | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg) |
 | Christopher Walken | Pierre Vogel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Christopher_Walken_2018.jpg) |
@@ -218,18 +272,25 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Ciara | Drug Enforcement Administration | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Russell_Wilson_and_Ciara_2019_(Cropped_-_Ciara).png) |
 | Cillian Murphy | JoshPopov | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:CillianMurphy-TIFF2025-01-Cropped_(cropped).png) |
 | Cindy Crawford | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cindy_Crawford_at_WWD_Style_Awards_2026_(cropped).jpg) |
+| Claire Foy | Aubrey Gemignani | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Claire_Foy_2018_(facecrop).jpg) |
+| Clairo | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Clairo_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_100_(cropped).jpg) |
 | Claudia Schiffer | nicolas genin | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Claudia_Schiffer_20091006_Chanel_05.jpg) |
 | Clint Eastwood | Raffi Asdourian | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg) |
 | Clive Owen | Alfonso_Cuarón_y_Clive_Owen_(Children_of_men).jpg: Mario Antonio Pena Zapatería  | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Clive_Owen_(Children_of_men)_cropped.jpg) |
 | Cobie Smulders | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Cobie_Smulders_by_Gage_Skidmore_2.jpg) |
 | Coco Gauff | Rick Munroe | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Coco_Gauff_Miami_Open.jpg) |
+| Colbie Caillat | Justin Higuchi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Colbie_Caillat_@_Fox_NFL_Sunday_12_24_2023_(53426931809)_(cropped).jpg) |
 | Cole Palmer | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cole_Palmer_2025_FIFA_Club_World_Cup_Final.jpg) |
+| Cole Sprouse | Casey "Poppins" Nedelka | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cole_Sprouse_Tribeca_2026_4.jpg) |
 | Colin Farrell | Quejaytee | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2025_Colin_Farrell_-_2_(cropped).jpg) |
 | Colin Firth | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Colin_Firth_by_Gage_Skidmore.jpg) |
+| Colin Jost | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Colin_Jost_at_the_2026_New_York_Film_Festival-066_(cropped).jpg) |
 | Colin Powell | Department of State of the United States of America | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Colin_Powell_official_Secretary_of_State_photo.jpg) |
+| Conan Gray | Havelbaude | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Conan_gray_2024_(cropped).jpg) |
 | Conan O'Brien | Montclair Film | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Conan_O%27Brien_MFF_2025.jpg) |
 | Condoleezza Rice | unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Condi_Rice.jpg) |
 | Conor McGregor | Andrius Petrucenia on Flickr (Original version) UCinternational (Crop) | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Conor_McGregor,_UFC_189_World_Tour_London_(2).jpg) |
+| Constance Wu | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Constance_Wu_at_the_2024_New_York_Film_Festival.jpg) |
 | Cory Booker | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Cory_Booker_2011_Shankbone.JPG) |
 | Cristiano Ronaldo | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg) |
 | Cuba Gooding Jr. | Bandit1155 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cuba_Gooding_Jr_2022_(cropped).jpg) |
@@ -239,19 +300,25 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Céline Dion | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:C%C3%A9line_Dion_2012.jpg) |
 | DJ Khaled | Dapper Lou / Sony Music Entertainment | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:DJ_KHALED_Press_exclusive_(3x4_cropped).jpg) |
 | Daddy Yankee | Daddy Yankee | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Daddy_Yankee_-_The_Kingdom_(Official_Q_%26_A).png) |
+| Daisy Edgar-Jones | John Sears | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Daisy_Edgar-Jones_at_the_2024_Toronto_International_Film_Festival_2_(better_crop).jpg) |
 | Daisy Ridley | Our Movie Guide | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Daisy_Ridley_Our_Movie_Guide_2024.png) |
 | Dakota Fanning | Crislapi3 | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Dakota_Fanning_SAG_AWARDS_2020_(cropped).jpg) |
 | Dakota Johnson | Jan Beránek | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_01_(cropped).jpg) |
 | Dalai Lama | Christopher Michel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:The_Dalai_Lama_in_2012.jpg) |
+| Damiano David | Musica e Tv 2.0 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Damiano_David_interview_with_Musica_e_TV_2.0_in_2025.png) |
 | Damon Albarn | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:BlurWembley090723_(65_of_172)_(cropped)_(cropped).jpg) |
+| Damson Idris | Celebrity Myxer, LLC. | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Damson_Idris_Attends_Snowfall_Screening_In_Chicago_On_Alexus_Renee%27s_Celebrity_Myxer.jpg) |
 | Dan Aykroyd | Rnunezart | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Dan_Aykroyd_cropped.jpg) |
 | Dan Marino | unknown | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Danmarino.jpg) |
 | Dan Reynolds | Davidwbaker | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:DanReynolds_2017-10-03_(cropped).jpg) |
 | Daniel Craig | Max Surprenant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Daniel_Craig_TIFF_2025_Red_Carpet_(cropped).jpg) |
 | Daniel Dae Kim | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Daniel_Dae_Kim_2025_(cropped).jpg) |
+| Daniel Kaluuya | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Daniel_Kaluuya_by_Gage_Skidmore.jpg) |
 | Daniel Powter | Weekender73 (Boris Macek) | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:DanielPowterJan09.jpg) |
 | Daniel Radcliffe | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Daniel_Radcliffe_in_July_2015.jpg) |
+| Danielle Panabaker | Super Festivals from Ft. Lauderdale, USA | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Danielle_Panabaker_Photo_Op_GalaxyCon_Richmond_2026.jpg) |
 | Danny DeVito | Gage Skidmore [CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)], v | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Danny_DeVito_cropped_and_edited_for_brightness.jpg) |
+| Darren Criss | Laviru Koruwakankanamge | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:13_-_Darren_Criss_at_People_Convention%27s_%22Believin%27_Fan_Meet%22_in_Paris_on_November_11,_2023_(Portrait).jpg) |
 | Dave Bautista | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Dave_Bautista_by_Gage_Skidmore_2.jpg) |
 | Dave Chappelle | John Bauld from Toronto, Canada | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960)_(cropped).jpg) |
 | Dave Franco | dominick D | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Dave_Franco_2016_Comic_Con.jpg) |
@@ -260,6 +327,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | David Beckham | The Democratic Alliance | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Beckham_2009.jpg) |
 | David Boreanaz | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Boreanaz_at_Televerse_2025.jpg) |
 | David Bowie | Adam Bielawski | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg) |
+| David Corenswet | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Corenswet_-_Mr_Irrelevant.jpg) |
 | David Duchovny | Colleen Sturtevant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Duchovny_at_the_2026_Sundance_Film_Festival_(cropped).jpg) |
 | David Guetta | Junta de Andalucía | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg) |
 | David Harbour | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Harbour_by_Gage_Skidmore_2.jpg) |
@@ -268,6 +336,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | David Schwimmer | Philippe Berdalle | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Schwimmer_2011.jpg) |
 | David Spade | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Spade_1_(cropped).jpg) |
 | David Tennant | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:David_Tennant_-_Los_Angeles_Comic_Con_2025.jpg) |
+| Debby Ryan | MTV UK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Debby_Ryan_presenting_at_MTV_EMAs_2018.png) |
 | Deepika Padukone | Narendra Modi | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Deepika_Padukone_2025_(2).png) |
 | Deion Sanders | Flickr user ericifeng | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Deion_Sanders_11-May-2008_cropped.jpg) |
 | Demi Lovato | Ashley Graham | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Demi_Lovato_Interview_Feb_2020.png) |
@@ -285,12 +354,14 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Diego Maradona | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg) |
 | Dirk Nowitzki | Sven Mandel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_-_2019202181209_2019-07-21_Champions_for_Charity_-_1829_-_B70I1864.jpg) |
 | Doechii | the CwE | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Doechii_performs_at_the_Grammy_Museum_(Dec_2024;_3)_(cropped).png) |
+| Doja Cat | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:DojaCatO2140624_(87_of_105)_(53792876988)_(cropped).jpg) |
 | Dolly Parton | David Gahr | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton.jpg) |
 | Don Cheadle | PhilipRomanoPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:DonCheadle-byPhilipRomano.jpg) |
 | Donald Glover | Bill Ingalls | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Donald_Glover_TIFF_2015.jpg) |
 | Donald Trump | Daniel Torok | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg) |
 | Donatella Versace | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Donatella_Versace_Time_Shankbone_2010_(cropped).jpg) |
 | Donnie Yen | Will629 | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Donnie_Yen_20250323.jpg) |
+| Dove Cameron | Cinestera | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Dove_Cameron_in_2026.png) |
 | Drake | The Come Up Show | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Drake_July_2016.jpg) |
 | Drew Barrymore | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Drew_Barrymore_in_2019_(cropped).jpg) |
 | Drew Brees | Senate Democrats | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Drew_Brees_(49396271982)_(1).jpg) |
@@ -299,10 +370,13 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Dwayne Johnson | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1809_(cropped).jpg) |
 | Dwight D. Eisenhower | White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg) |
 | Dwyane Wade | Flickr user Keith Allison | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Dwyane_Wade_e1.jpg) |
+| Dylan Minnette | MTV International | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Dylan_Minnette_3_(cropped).jpg) |
 | Dylan O'Brien | Quejaytee | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2025_Dylan_O%27Brien_(cropped).jpg) |
+| Dylan Sprouse | NYU Local no Vimeo | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:NYU_Local_chats_with_Dylan_Sprouse_01_(cropped).jpg) |
 | Ebon Moss-Bachrach | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ebon_Moss-Bachrach_by_Gage_Skidmore.jpg) |
 | Ed Helms | Jay Dixit | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ed_Helms_at_Toronto_International_Film_Festival_2026_-_9_(cropped).jpg) |
 | Ed Sheeran | Harald Krichel | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ed_Sheeran-6886_(cropped).jpg) |
+| Ed Westwick | Laviru Koruwakankanamge | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:1_-_Ed_Westwick_-_Gossip_Girl_Fan_Meet_-_March_31,_2024_at_the_XOXO_Fan_Meet_by_People_Convention_(Portrait).jpg) |
 | Eddie Murphy | David Shankbone | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Eddie_Murphy_by_David_Shankbone.jpg) |
 | Eddie Redmayne | Montclair Film | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Eddie_Redmayne_MFF_Portrait.jpg) |
 | Eddie Vedder | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Eddie_Vedder_2018_-2.jpg) |
@@ -311,20 +385,29 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Eileen Gu | Original: Martin Rulsch, Wikimedia Commons / Derivative work: Danyele | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2020-01-20_Freestyle_skiing_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Mascot_Ceremony_(Martin_Rulsch)_06_(cropped).jpg) |
 | Eli Manning | President's Council on Fitness and Sports | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Eli_Manning_US_govt.jpg) |
 | Elijah Wood | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Elijah_Wood_(47955397556)_(cropped).jpg) |
+| Elizabeth Debicki | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Elizabeth_Debicki_by_Gage_Skidmore.jpg) |
+| Elizabeth Gillies | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Elizabeth_Gillies_by_Gage_Skidmore.jpg) |
 | Elizabeth II | Original: Joel Rouse/ Ministry of DefenceDerivative: nagualdesign | OGL 3 | [file page](https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_in_March_2015.jpg) |
 | Elizabeth Olsen | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Elizabeth_Olsen_-_Los_Angeles_Comic_Con_2025.jpg) |
 | Elizabeth Taylor | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Elizabeth_Taylor_with_Kennedy_award.jpg) |
+| Ella Purnell | Fandomuniverse | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Ella_Purnell_at_MEGACON_Orlando_2025.png) |
 | Elle Fanning | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Elle_Fanning_at_the_2025_Cannes_Film_Festival_(cropped).jpg) |
 | Ellen DeGeneres | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ellen_DeGeneres_2011.jpg) |
 | Ellen Pompeo | lukeford.net | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Ellen_Pompeo_LF.JPG) |
 | Ellie Goulding | PRESIDENT OF UKRAINE VOLODYMYR ZELENSKYY Official website | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:%D0%A3%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D1%83_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%BC%D1%83_%D0%A1%D0%B0%D0%BC%D1%96%D1%82%D1%96_%D0%BF%D0%B5%D1%80%D1%88%D0%B8%D1%85_%D0%BB%D0%B5%D0%B4%D1%96_%D1%82%D0%B0_%D0%B4%D0%B6%D0%B5%D0%BD%D1%82%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%96%D0%B2_95_(cropped)_(cropped).jpg) |
+| Elliot Page | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:ElliotPage-byPhilipRomano2.jpg) |
 | Elon Musk | Gage Skidmore | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Elon_Musk_(54816836217)_(cropped_2)_(b).jpg) |
 | Elton John | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Elton_John_2023.jpg) |
 | Elvis Presley | RCA Records | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Elvis_Presley_1973_RCA_Records_and_Tapes_publicity_2_-_cropped.png) |
 | Emilia Clarke | https://vimeo.com/condenastrussia | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Emilia_Clarke_Dior_Roses_des_Vents.png) |
 | Emily Blunt | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg) |
+| Emily Osment | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Emily_Osment_-_Los_Angeles_Comic_Con_2025.jpg) |
+| Emily Ratajkowski | Rogue Artists | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Emily_Ratajkowski_at_Emmy_Awards_2016.jpg) |
 | Eminem | Brendan_linden | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg) |
 | Emma Bunton | rodwey2004 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Baby_Spice_Emma_Bunton.jpg) |
+| Emma Corrin | LucaFazPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Emma_Corrin_at_the_83rd_Venice_International_Film_Festival.jpg) |
+| Emma Mackey | MTV UK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Emma_Mackey_MTV_UK,_January_2019.jpg) |
+| Emma Myers | 티비텐 TV10 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Emma_Myers_2025_(2).png) |
 | Emma Roberts | dominick D | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Emma_Robert_2016_Comic_Con.jpg) |
 | Emma Stone | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Cannes_Film_Festival_04.jpg) |
 | Emma Thompson | Kalai Ramu | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01.jpg) |
@@ -338,17 +421,22 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Eva Green | Dan Shao at https://www.flickr.com/people/70136517@N00 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Eva_Green_(Headshot).jpg) |
 | Eva Longoria | Web Summit | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Eva_Longoria_SZ9_1450_(52476848986)_(cropped).jpg) |
 | Eva Mendes | Nicolas Genin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Eva_Mendes_2009.jpg) |
+| Evan Peters | Cacahuate1995 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Evan_Peters.jpg) |
 | Evander Holyfield | Toglenn | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Evander_Holyfield_LA_2011.jpg) |
 | Evangeline Lilly | Gage Skidmore | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Evangeline_Lilly_2014_Comic_Con_(cropped).jpg) |
+| Evanna Lynch | EGilham | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Evanna_Lynch_Comic_Con_Cape_Town_2026_02.jpg) |
 | Ewan McGregor | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ewan_McGregor_-_Los_Angeles_Comic_Con_2024.jpg) |
 | Fabio Cannavaro | Original: Mech867 / Derivative work: Danyele | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Fabio_Cannavaro_-_2024_(cropped).jpg) |
 | Famke Janssen | Greg2600 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Famke_Janssen_(2016)_(cropped).jpg) |
 | Fan Bingbing | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Fan_Bingbing-3213_(cropped).jpg) |
 | Fatboy Slim | Shokophoto | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Fatboy_Slim_in_2004.jpg) |
 | Felicity Huffman | Angela George | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:FelicityHuffmanHWoFMar2012_(cropped).jpg) |
+| Felicity Jones | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Felicity_Jones_at_TIFF_2025_02_(cropped).jpg) |
 | Fergie | U.S. Department of State | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Fergie_Washington_D.C_2014_(cropped).jpg) |
 | Fernando Alonso | Box Repsol / Flickr | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Alonso_2016.jpg) |
 | Fernando Torres | cristina cifuentes | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Fernando_Torres_2017.jpg) |
+| Finn Wolfhard | HEYFOMO | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Finn_Wolfhard_2025_(crop).png) |
+| Finneas O'Connell | S. Dudley | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Finneas_(February_16,_2025).jpg) |
 | Flo Rida | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Flo_Rida_(55415823772)_(cropped).jpg) |
 | Florence Griffith Joyner | All the photographs are in the public domain and may be credited "Courtesy Ronal | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg) |
 | Florence Pugh | Frank Sun | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Florence_Pugh_at_the_2024_Toronto_International_Film_Festival_13_(cropped_2_%E2%80%93_color_adjusted).jpg) |
@@ -359,12 +447,15 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Frances McDormand | Red Carpet Report on Mingle Media TV | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Frances_McDormand_2015_(cropped).jpg) |
 | Francis Ford Coppola | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Francis_Ford_Coppola_on_December_8,_2024_in_the_White_House_Oval_Office_(cropped).jpg) |
 | Frank Lampard | Mehdi Bolourian | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg) |
+| Frank Ocean | Andras Ladocsi | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg) |
 | Frank Sinatra | Columbia Pictures Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Frank_Sinatra_%2757.jpg) |
 | Franklin Delano Roosevelt | Leon Perskie | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg) |
 | Fred Rogers | KUHT | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Fred_Rogers,_late_1960s.jpg) |
+| Freddie Highmore | MingleMediaTVNetwork | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Freddie_Highmore_2013_(Straighten_Crop).jpg) |
 | Freddie Mercury | Carl Lender | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg) |
 | Freddie Prinze Jr. | Greg2600 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Freddie_Prinze,_Jr._(27600088526)_(cropped).jpg) |
 | Frida Kahlo | Guillermo Kahlo | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo_(cropped).jpg) |
+| Future | Frank Schwichtenberg | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Future_-_Openair_Frauenfeld_2019_05.jpg) |
 | Gabby Douglas | Agência Brasil Fotografias | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Gabby_Douglas_2016_Olympics_Rio.jpg) |
 | Gal Gadot | Rogue Artists | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gal_Gadot_for_Revlon_(cropped).jpg) |
 | Gareth Bale | Дмитрий Журавель | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gareth_Bale_2015_(1).jpg) |
@@ -372,16 +463,21 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Gary Barlow | vagueonthehow from Tadcaster, York, England | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Take_That_(3604213897)_(cropped).jpg) |
 | Gary Oldman | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gary_Oldman_by_Gage_Skidmore.jpg) |
 | Gary Sinise | U.S. Navy Petty Officer 1st Class Chad J. McNeeley | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Gary_Sinise_2011_(cropped).jpg) |
+| Gaten Matarazzo | German Comic Con | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gaten_matarazzo_2022_1.jpg) |
 | Gavin Newsom | Office of the Lieutenant Governor of California | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Gavin_Newsom_official_photo.jpg) |
 | Gemma Chan | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-69949_(cropped).jpg) |
 | Gene Hackman | Chicago Daily News | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Gene_Hackman_-_1972.jpg) |
 | Gene Simmons | Toglenn | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gene_Simmons_2012.jpg) |
 | Gene Wilder | Warner Brothers/Tandem Production | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Gene_Wilder_1970.JPG) |
+| George Ezra | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Boardmasters2022_(51_of_246)_(52301476769).jpg) |
 | George H. W. Bush | David Valdez | Public domain | [file page](https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped).jpg) |
 | George Harrison | David Hume Kennerly | Public domain | [file page](https://commons.wikimedia.org/wiki/File:George_Harrison_1974_(cropped).jpg) |
 | George Lucas | nicolas genin | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:George_Lucas_cropped_2009.jpg) |
+| George MacKay | John Sears | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:George_MacKay_at_the_2024_Toronto_International_Film_Festival_3_(Cropped).jpg) |
 | George Takei | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:George_Takei_GalaxyCon_San_Jose_August-30-2026_270.jpg) |
 | George W. Bush | Eric Draper | Public domain | [file page](https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg) |
+| Georgie Henley | Khedara Ariyaratne | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:GeorgieHenley.jpg) |
+| Georgina Rodríguez | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Georgina_Rodr%C3%ADguez_in_the_Oval_Office_(54934212986)_(cropped).jpg) |
 | Gerard Butler | Gordon Correll | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Gerard_Butler_(29681162176).jpg) |
 | Geri Halliwell | Photograph by Richard Goldschmidt, www.piqtured.com Derivative by Keraunoscopia | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Geri_Halliwell,_Ivor_Novello_Awards,_2013_(tone).jpg) |
 | Gianluigi Buffon | Original: Doha Stadium Plus Qatar from Doha, Qatar Derivative work: Alza08 Autho | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Gianluigi_Buffon_(31784615942)_(cropped).jpg) |
@@ -400,24 +496,29 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Grace Kelly | Hans Peters for Anefo | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Gracia_van_Monaco_(1972).jpg) |
 | Gracie Abrams | Justin Higuchi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Gracie_Abrams_@_El_Rey_Theatre_03_05_2022_(52297976064)_(cropped)_(3).jpg) |
 | Graham Norton | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:GrahamNorton-byPhilipRomano.jpg) |
+| Grant Gustin | Tim Blackmon for Galaxy Con | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55267599668).jpg) |
 | Greta Gerwig | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Greta_Gerwig.jpg) |
 | Greta Lee | Elena Ternovaja | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Greta_Lee,_Berlinale_2023_(cropped).jpg) |
 | Greta Thunberg | Anders Hellberg | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Greta_Thunberg_4.jpg) |
+| Grimes | Jordan Uhl | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Grimes_Governors_Ball_2014_03_(cropped).png) |
 | Guillermo del Toro | Gabriel Brooks | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Guillermo_del_Toro_at_the_2026_Sundance_Film_Festival_01_(cropped).jpg) |
 | Guus Hiddink | Степиньш Ольга | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Guus_Hiddink_2012.jpg) |
 | Gwen Stefani | Liton Ali | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Gwen_Stefani,_Bloomingdales_(cropped).jpg) |
 | Gwyneth Paltrow | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gwyneth_Paltrow_avp_Iron_Man_3_Paris.jpg) |
+| H.E.R. | Authentic Culture Network | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:H.E.R._at_Billboard_Women_In_Music,_March_2022.jpg) |
 | Hailee Steinfeld | Original: Gage Skidmore from Peoria, AZ, United States of America / Derivative w | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Hailee_Steinfeld_(28787553517)_(cropped).jpg) |
 | Hailey Bieber | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Hailey_Bieber_at_WWD_Style_Awards_2026.jpg) |
 | Hakeem Olajuwon | U.S. Department of State | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nigerian_President_Buhari_Stands_With_Secretary_Kerry,_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_(cropped).jpg) |
 | Halle Bailey | [1] | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Halle_Bailey_in_2023_(cropped).jpg) |
 | Halle Berry | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Halle_Berry_by_Gage_Skidmore_2.jpg) |
 | Halsey | Justin Higuchi | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Halsey_@_Hollywood_Forever_10_14_2025_(54925500921).jpg) |
+| Hannah Einbinder | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Hannah_Einbinder_at_the_2026_Cannes_Film_Festival-64547_(cropped).jpg) |
 | Hans Zimmer | ColliderVideo. Uploader cropped. | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Hans-Zimmer-profile.jpg) |
 | Harrison Ford | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg) |
 | Harry Kane | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg) |
 | Harry Styles | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(14_of_93)_(52982076132)_(cropped).jpg) |
 | Hayao Miyazaki | Natasha Baucas at https://www.flickr.com/photos/sdnatasha/ | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg) |
+| Hayley Atwell | Original: Heroes & Villains Derivative work: SilverBullitt | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:HVFFLondon2017Cap-ALS-29_(35183142201)_Cropped.jpg) |
 | Hayley Williams | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:ParamoreO2200423_(58_of_88)_(52833506157)_(cropped).jpg) |
 | Heath Ledger | Howie | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Heath_Ledger.jpg) |
 | Heidi Klum | Bob Bekian from Thousand Oaks Ca., USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Heidi_Klum_(2010).jpg) |
@@ -437,30 +538,47 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Hugo Weaving | Martin Kraft | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MJK_08925_Hugo_Weaving_(Berlinale_2018)_bw.jpg) |
 | Hulk Hogan | Unknown photographer | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hulk_Hogan,_circa_1985.jpg) |
 | Humphrey Bogart | WCCO (AM), a CBS affiliate--the network where the program originated. This local | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Humphrey_Bogart_1945.JPG) |
+| Hunter Doohan | Lucas Pelizaro | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Hunter_Doohan_in_2026-2.png) |
+| Hunter Schafer | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64616_(cropped).jpg) |
+| IShowSpeed | Chin Yu Chu | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_04.jpg) |
+| Iain Armitage | Becker1999 from Grove City, OH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Iain_Armitage_and_Jane_Fonda_at_Fire_Drill_Fridays_protest_(cropped).jpg) |
 | Ian McKellen | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:McKellenRichmnd040219-5_(46275370484)_(cropped).jpg) |
 | Ian Somerhalder | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ian_Somerhalder_GalaxyCon_San_Jose_August-30-2026_761.jpg) |
 | Ian Thorpe | Doha Stadium Plus Qatar from Doha, Qatar | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ian_Thorpe_2012.jpg) |
 | Ice Cube | Adam Bielawski | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ice-Cube_2014-01-09-Chicago-photoby-Adam-Bielawski.jpg) |
+| Ice Spice | Tristanstlws | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ice_Spice_at_Vetements_SS26_(cropped).jpg) |
 | Ichiro Suzuki | Keith Allison | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ichiro_Suzuki_on_May_11,_2011.jpg) |
 | Idris Elba | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Idris_Elba-4580_(cropped).jpg) |
 | Iggy Azalea | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Iggy_Azalea_August_2015.jpg) |
 | Iker Casillas | Зайцев Антон | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Iker_Casillas_2.jpg) |
+| Iman Vellani | VOA Urdu | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Iman_Vellani_2022_(2).png) |
 | Irina Shayk | Ondine Goat | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Irina_Shayk_at_the_83rd_Venice_International_Film_Festival_(2)_(cropped).jpg) |
+| Isaac Hempstead-Wright | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Isaac_Hempstead_Wright_by_Gage_Skidmore_3.jpg) |
+| Isabela Merced | NOCD | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Isabela_Merced_in_2024_02_(cropped).jpg) |
+| Issa Rae | Bam0822 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Issa_Rae_(cropped).jpg) |
 | Ivanka Trump | Andrea Hanks/Official White House Photo | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ivanka_Trump_official_portrait_(cropped).jpg) |
 | J Balvin | Jeff Pinilla | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:J_Balvin,_Noisey_Meets;_Oct_2018.jpg) |
+| J. Cole | HOTSPOTATL | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped).jpg) |
 | J. K. Rowling | Daniel Ogren | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg) |
 | JD Vance | Emily J. Higgins | Public domain | [file page](https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg) |
 | Jack Black | NickRewind | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jack_Black_KCA_2025.png) |
 | Jack Dorsey | cellanr | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jack_Dorsey_2014.jpg) |
 | Jack Harlow | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Glasto2023_(365_of_468)_(53008938551)_(cropped).jpg) |
+| Jack Lowden | Scottish Government | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jack_Lowden_at_the_2019_Mary_Queen_of_Scots_premiere_(cropped).jpg) |
 | Jack Ma | Foundations World Economic Forum | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Enabling_eCommerce-_Small_Enterprises,_Global_Players_(39008130265)_(cropped).jpg) |
 | Jack Nicholson | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2001.jpg) |
 | Jack Nicklaus | Shealeah Craighead | Public domain | [file page](https://commons.wikimedia.org/wiki/File:JackNicklausMedalOfFreedom.jpg) |
+| Jack Quaid | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jack_Quaid_Dragon_Con_September_4_2026-3.JPG) |
 | Jackie Kennedy | Mark Shaw | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jackie_Kennedy_Color_Portrait_(3x4_cropped).jpg) |
 | Jackie Robinson | Harry Warnecke / Frank Livia / Robert F. Cranston / William Klein | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg) |
+| Jacksepticeye | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jacksepticeye_by_Gage_Skidmore.jpg) |
+| Jacob Anderson | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jacob_Anderson_at_San_Diego_Comic_Con_2026.jpg) |
 | Jacob Elordi | JoshPopov | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:JacobElordi-TIFF2025-01_(cropped_2).png) |
+| Jacob Tremblay | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jacob_Tremblay_by_Gage_Skidmore.jpg) |
 | Jacques Chirac | Christian Lambiotte | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jacques_Chirac_(1997)_(cropped).jpg) |
 | Jada Pinkett Smith | Dominick D | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jada_Pinkett_Smith_at_NY_PaleyFest_2014_for_Gotham.jpg) |
+| Jade Thirlwall | Soccer Aid for UNICEF | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jade_Thirlwall_-_Soccer_Aid_for_UNICEF_2020.jpg) |
+| Jaden Smith | Web Summit | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2019_-_Opening_Night_SM1_0502_(49014567373).jpg) |
 | Jake Gyllenhaal | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg) |
 | Jake Paul | Erik Drost | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jake_Paul_(53116882732).jpg) |
 | James Blunt | Noemi Núñez Jiménez | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:James-Blunt3_(cropped).jpg) |
@@ -472,6 +590,9 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | James Marsden | © Larry Richman | CC BY-SA 1.0 | [file page](https://commons.wikimedia.org/wiki/File:James_Marsden_at_the_World_Premiere_of_Robot_and_Frank,_January_2012.jpg) |
 | James McAvoy | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:James_McAvoy_by_Gage_Skidmore_2.jpg) |
 | James Spader | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:James_Spader_by_Gage_Skidmore.jpg) |
+| Jamie Bell | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jamie_Bell_in_2019.jpg) |
+| Jamie Campbell Bower | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jamie_Campbell_Bower_at_San_Diego_Comic_Con_2026-1.jpg) |
+| Jamie Dornan | Dublin International Film Festival | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jamie_Dornan_in_2016.png) |
 | Jamie Foxx | John Bauld from Toronto, Canada | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:TIFF_2019_jamie_foxx_(cropped).jpg) |
 | Jamie Lee Curtis | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_(cropped).jpg) |
 | Jamie Oliver | Karl Gabor | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jamie_Oliver_(cropped).jpg) |
@@ -480,6 +601,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Janet Jackson | Rich Esteban | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:JanetJacksonUnbreakableTourSanFran2015_(cropped).jpg) |
 | Janis Joplin | Grossman Glotzer Management Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Janis_Joplin_1970.JPG) |
 | Jared Leto | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jared_Leto,_San_Diego_Comic_Con_2016_(2).jpg) |
+| Jared Padalecki | Mandilea16 | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jared_Padalecki_at_Creation_Entertainment_in_Orlando_2026.jpg) |
 | Jason Alexander | flipchip / LasVegasVegas.com | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jason_Alexander_-_2009_(cropped).jpg) |
 | Jason Bateman | Colleen Sturtevant | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jason_Bateman.jpg) |
 | Jason Derulo | Amy Martin Photography | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jason_Derulo_2.0.jpg) |
@@ -498,8 +620,10 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Jeff Bezos | Seattle City Council from Seattle | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg) |
 | Jeff Bridges | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jeff_Bridges_by_Gage_Skidmore_3.jpg) |
 | Jeff Goldblum | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jeff_Goldblum_by_Gage_Skidmore.jpg) |
+| Jenna Coleman | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jenna_Coleman_GalaxyCon_Columbus_12-6-2026_0029.JPG) |
 | Jenna Fischer | TDKR Chicago 101 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jenna_Fischer_2021_(cropped).jpg) |
 | Jenna Ortega | Colleen Sturtevant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jenna_Ortega_at_the_2026_Sundance_Film_Festival_(cropped).jpg) |
+| Jennette McCurdy | IMjob322 | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jennette_McCurdy_at_the_Town_Hall_in_New_York_City_January_20,_2026.jpg) |
 | Jennie Garth | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jennie_Garth_at_CCR_Ontario_2026.jpg) |
 | Jennifer Aniston | Angela George | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:JenniferAnistonHWoFFeb2012.jpg) |
 | Jennifer Connelly | Karon Liu at https://www.flickr.com/people/32153970@N07 | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jennifer_Connelly_2010_TIFF.jpg) |
@@ -509,6 +633,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Jennifer Lawrence | Ciné Zooms 2 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg) |
 | Jennifer Lopez | Everwest | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_(cropped_3).jpg) |
 | Jennifer Love Hewitt | lukeford.net | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jennifer_Love_Hewitt_(cropped).jpg) |
+| Jenny Slate | Colleen Sturtevant | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jenny_Slate_(cropped).jpg) |
 | Jensen Huang | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jen-Hsun_Huang_2025.jpg) |
 | Jeremy Allen White | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jeremy_Allen_White_Springsteen-33_(cropped).jpg) |
 | Jeremy Lin | nikk_la | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jeremy_Lin_with_the_Knicks_and_reporters_(cropped).jpg) |
@@ -520,7 +645,9 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Jessica Biel | Aires Almeida | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jessica_Biel_2012.jpg) |
 | Jessica Chastain | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jessica_Chastain-64424_(cropped).jpg) |
 | Jessica Simpson | Mike Kaplan | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jessica_Simpson_Joining_Forces_with_the_Rockies_April_2011_(cropped).jpg) |
+| Jessie Buckley | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jessie_Buckley.jpg) |
 | Jessie J | File:Jessie J performing live at The Peppermint Club 05.jpg: Justin Higuchi deri | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jessie_J_performing_live_at_The_Peppermint_Club_05_(cropped).jpg) |
+| Jesy Nelson | marcen27 from Glasgow, UK | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Little_Mix_6_-_Jesy_Nelson_(38119717714)_(cropped_2).jpg) |
 | Jet Li | Mark_Zuckerberg,_founder_Facebook,_and_Jet_Li.jpg: Robert Scoble derivative work | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jet_Li_cropped.JPG) |
 | Jill Biden | Cheriss May | CC BY 3.0 us | [file page](https://commons.wikimedia.org/wiki/File:Jill_Biden_portrait_(cropped).jpg) |
 | Jim Carrey | SHOWTIME | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg) |
@@ -530,14 +657,20 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Jimmy Carter | Department of Defense. Department of the Navy. Naval Photographic Center | Public domain | [file page](https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg) |
 | Jimmy Fallon | Montclair Film Festival | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jimmy_Fallon,_Montclair_Film_Festival,_2013.jpg) |
 | Jimmy Kimmel | Erin Scott | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jimmy_Kimmel_June_2022.jpg) |
+| Jimmy O. Yang | Office of Vice President of the United States | Public domain | [file page](https://commons.wikimedia.org/wiki/File:20240522_Jimmy_O._Yang,_screenshot,_X.com-VP.png) |
+| JoJo | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:JoJoLevesque-byPhilipRomano_(cropped).jpg) |
+| JoJo Siwa | iHeartRadioCA | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jojo_Siwa_on_the_iHeart_Awards_2024_01.jpg) |
 | Joaquin Phoenix | Harald Krichel | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix_in_2018.jpg) |
 | Jodie Comer | https://www.flickr.com/photos/drlovell/ | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jodie_Comer_(cropped).jpeg) |
 | Jodie Foster | John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jodie_Foster_in_Baltimore_(cropped).jpg) |
 | Joe Biden | Adam Schultz | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg) |
 | Joe Burrow | The White House from Washington, DC | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LSU_Football_at_the_White_House_(49400533066)_(cropped).jpg) |
 | Joe Jonas | NotAnotherAKA | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Joe_Jonas_Raleigh_928_(cropped).jpg) |
+| Joe Keery | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:JoeKeery-byPhilipRomano3.jpg) |
 | Joe Pesci | yausser | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:JoePesci-2009.jpg) |
 | Joe Rogan | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:2026_Joe_Rogan_at_the_White_House_(cropped).jpg) |
+| Joey King | KidsPickFlicks | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Joey_King_on_KidsPickFlicks.jpg) |
+| John Boyega | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:John_Boyega_by_Gage_Skidmore.jpg) |
 | John Cena | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:John_Cena_by_Gage_Skidmore.jpg) |
 | John Cho | Aubrey Gemignani | Public domain | [file page](https://commons.wikimedia.org/wiki/File:John_Cho_in_2018.jpg) |
 | John Elway | Photograph: Staff Sergeant Bradley Lail, United States Air Force Derivative work | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:John_Elway.jpg) |
@@ -565,16 +698,21 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Jon Voight | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jon_Voight_2011.jpg) |
 | Jonah Hill | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jonah_Hill-4939_(cropped)_(cropped).jpg) |
 | Jonathan Bailey | Barbie Simons | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jonathan_Bailey_press_for_Wicked.png) |
+| Jonathan Groff | Alan Light | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jonathan_Groff.jpg) |
 | Jordan Peele | Kevin Edwards from Palo Alto | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jordan_Peele_2012.jpg) |
 | Jordan Spieth | Erik Charlton | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jordan_Spieth_February_2015_(cropped).jpg) |
 | Jordana Brewster | iDominick | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jordana_Brewster_at_PaleyFest_2013_2.jpg) |
+| Jordin Sparks | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Jordin_Sparks_by_Gage_Skidmore.jpg) |
 | Joseph Gordon-Levitt | Colleen Sturtevant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Joseph_Gordon_Levitt_Sundance_Film_Festival_2026_(cropped).jpg) |
+| Joseph Quinn | France RC - Roster Con | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Joseph_Quinn_en_2022.jpg) |
 | Josh Brolin | Max Surprenant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Brolin_TIFF_2025_(cropped).jpg) |
 | Josh Duhamel | Daniel Benavides from Austin, TX | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Duhamel_SXSW_2017_(cropped).jpg) |
 | Josh Groban | Christopher Simon from Pasadena CA, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Groban_(Cropped).jpg) |
 | Josh Hartnett | Gage Skidmore | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Hartnett_SDCC_2014.jpg) |
 | Josh Holloway | Kristin Dos Santos from Los Angeles, California, United States | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Holloway_Comic-Con_cropped.jpg) |
 | Josh Hutcherson | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Hutcherson_by_Gage_Skidmore_2.jpg) |
+| Josh O'Connor | Max Surprenant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_O%27Connor,_Toronto_International_Film_Festival_2025_3.jpg) |
+| Josh Peck | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Josh_Peck_by_Gage_Skidmore.jpg) |
 | José Mourinho | Zafer | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(1).jpg) |
 | Jude Bellingham | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg) |
 | Jude Law | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Jude_Law-7806_(cropped).jpg) |
@@ -589,14 +727,21 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Julie Andrews | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Julie_Andrews_Park_Hyatt,_Sydney,_Australia_2013.jpg) |
 | Juliette Binoche | Elena Ternovaja | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Juliette_Binoche_at_Berlinale_2026-2.jpg) |
 | Julio Iglesias | Alejandro Vilar | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Julio_Iglesias09.jpg) |
+| Juno Temple | USANA Health Sciences | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Juno_Temple_at_Sundance_2011.jpg) |
+| Justin Baldoni | SAMHSA from Rockville | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Justin_Baldoni_in_2017.jpg) |
 | Justin Bieber | Lou Stejskal | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Justin_Bieber_in_2015.jpg) |
 | Justin Long | Daniel Benavides from Austin, TX | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Justin_Long_at_Fantastic_Fest_(15096820818)_(cropped).jpg) |
 | Justin Timberlake | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Justin_Timberlake_by_Gage_Skidmore_2.jpg) |
 | Justin Trudeau | European Union | Attribution | [file page](https://commons.wikimedia.org/wiki/File:Justin_Trudeau_at_the_European_Commission_-_2025.jpg) |
 | Jürgen Klopp | Mehdi Bolourian | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg) |
+| KJ Apa | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:KJ_Apa_(48478822917)_(cropped).jpg) |
 | KSI | MILLION DOLLAZ WORTH OF GAME | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:KSI_in_2024_(2).png) |
+| Kai Cenat | MILLION DOLLAZ WORTH OF GAME | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kai_Cenat_2023.jpg) |
+| Kaia Gerber | Jay Dixit | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01_(Cropped).jpg) |
+| Kaitlyn Dever | Colleen Sturtevant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kaitlyn_Dever_at_the_Sundance_Film_Festival_(cropped).jpg) |
 | Kaká | José Cruz/ABr (cropped by tales.ebner) | CC BY 3.0 br | [file page](https://commons.wikimedia.org/wiki/File:Ricardo_Izecson_dos_Santos_Leite_(Kak%C3%A1)_01.jpg) |
 | Kaley Cuoco | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kaley_Cuoco_by_Gage_Skidmore.jpg) |
+| Kali Uchis | Ralph Arvesen | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kali_Uchis,_ACL_2015_(cropped).jpg) |
 | Kamala Harris | Lawrence Jackson | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kamala_Harris_Vice_Presidential_Portrait.jpg) |
 | Kanye West | David Shankbone | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg) |
 | Kareem Abdul-Jabbar | Steve Jenner | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kareem_Abdul-Jabbar_1975.jpeg) |
@@ -604,19 +749,29 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Karl Lagerfeld | Christopher William Adach | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Karl_Lagerfeld_2014.jpg) |
 | Karl Urban | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Karl_Urban_by_Gage_Skidmore_3.jpg) |
 | Karlie Kloss | Myles Kalus Anak Jihem | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Karlie_Kloss_Paris_Fashion_Week_Autumn_Winter_2019.jpg) |
+| Karol G | Junta de Andalucía | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_15_(cropped_2).jpg) |
+| Kat Dennings | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kat_Dennings_-_The_40-Year-Old-Virgin.jpg) |
+| Kat Graham | Collision Conf | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kat_Graham_Collision_2023_07_(cropped).jpg) |
 | Kate Beckinsale | Gerald Geronimo | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kate_Beckinsale_Comic-Con_2011_(Cropped).jpg) |
 | Kate Hudson | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kate_Hudson_-_Song_Sung_Blue.jpg) |
+| Kate Mara | Adam Chitayat | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kate_Mara_in_2024.jpg) |
 | Kate McKinnon | Sarah K Joyce | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kate_McKinnon_at_the_2026_Sundance_Film_Festival_for_In_the_Blink_of_an_Eye_(cropped).jpg) |
 | Kate Moss | Deon Maritz | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:KateMoss.jpg) |
 | Kate Upton | Agape Lataillade | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kate_Upton_in_2021_2.jpg) |
 | Kate Winslet | Colleen Sturtevant | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:KateWinslet_(cropped).jpg) |
 | Katherine Heigl | Photo from www.lukeford.net | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Katherine_Heigl_at_27_Dresses_Premiere_17_(cropped).jpg) |
+| Katherine Langford | MTV International | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Katherine_Langford_(2018).jpg) |
+| Kathryn Newton | LA LATA | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kathryn_Newton_during_an_interview,_February_2023_(cropped).jpg) |
 | Kathy Bates | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:SDCC_2015_-_Kathy_Bates_(19551149449)_(cropped).jpg) |
 | Katie Couric | PhilipRomanoPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:KatieCouric-byPhilipRomano.jpg) |
+| Katrina Kaif | PR WIRE Silverscreen Media Inc. (https://silverscreen.in) | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Katrina_Kaif_at_the_Bharat_audio_launch.jpg) |
 | Katy Perry | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:KatyPerryWestminst111224_(81_of_95)_(54206733094)_(cropped_2).jpg) |
+| Kaya Scodelario | Desmond Herzfelder | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kaya_Scodelario_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg) |
 | Ke Huy Quan | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ke_Huy_Quan_GalaxyCon_Raleigh_July,_24,_2026_724.jpg) |
 | Keanu Reeves | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg) |
+| Kehlani | New Zealand Warner Music | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kehlani-New-Zealand-Warner-Music-Interview.png) |
 | Keira Knightley | Andrea Raffin | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:KeiraKnightleyByAndreaRaffin2011_(cropped).jpg) |
+| Keke Palmer | Dominick D | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Keke_Palmer_2016_Paleyfest_original.jpg) |
 | Kelly Clarkson | Stephen Schester/Carlin Leslie | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kelly_Clarkson_2018_DoD_Warrior_Games_Opening_Ceremony_14_-_Cropped_01_(cropped).jpg) |
 | Kelly Ripa | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:KellyRipa-byPhilipRomano.jpg) |
 | Kelly Rowland | Kelly_Rowland_Walmart_Soundcheck.jpg: Lunchbox LP derivative work: Jonathas Davi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kelly_Rowland_Walmart_Soundcheck_cropped.jpg) |
@@ -634,15 +789,20 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Kevin Garnett | Keith Allison from Baltimore, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kevin_Garnett_2008-01-13.jpg) |
 | Kevin Hart | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kevin_Hart_2014_(cropped_2).jpg) |
 | Kevin James | Angela George at https://www.flickr.com/photos/sharongraphics/ | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kevin_James_2011_(Cropped).jpg) |
+| Kevin Jonas | Erik Drost | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Jonas_Brothers_4th_of_July_Show_Taping_in_Cleveland_(51277076286)_(cropped).jpg) |
 | Key | TV10 | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Key_in_November_2025.png) |
 | Khabib Nurmagomedov | Airotcivss | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Khabib_nurmagomedov.jpg) |
+| Khaby Lame | Gilzetbase | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:KhabyLame.jpg) |
+| Khalid | MTV UK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Khalid-MTV_smiling.jpg) |
 | Khloé Kardashian | Eric Longden | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Khloe_Kardashian.png) |
+| Kiara Advani | Bollywood Hungama | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kiara_Advani_promoting_Jugg_Jugg_Jeeyo.jpg) |
 | Kiefer Sutherland | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kiefer_Sutherland_2_SDCC_2014.jpg) |
 | Kieran Culkin | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:ARealPainBFILFF131024_(82_of_138)_(54065186044)_(cropped)_(cropped).jpg) |
 | Kim Cattrall | UKinUSA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kim_Cattrall_March_2024_(cropped).jpg) |
 | Kim Clijsters | User:Vegafi | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Kim_Clijsters_2011_crop2.jpg) |
 | Kimi Räikkönen | XaviYuahanda | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:F12019_Schloss_Gabelhofen_(22)_(cropped).jpg) |
 | Kirsten Dunst | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kirsten_Dunst_Cannes_2016.jpg) |
+| Kit Connor | Amy Hecht | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cast_of_A_Long_Winter_at_the_2026_New_York_Film_Festival_(1)_(cropped).jpg) |
 | Kit Harington | Sachyn | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kit_harrington_by_sachyn_mital_(cropped_2).jpg) |
 | Kobe Bryant | Keith Allison from Hanover, MD, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kobe_Bryant_2015.jpg) |
 | Kofi Annan | US Mission in Geneva | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kofi_Annan_2012_(cropped).jpg) |
@@ -653,7 +813,9 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Kristen Wiig | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kristin_Wiig_2013.jpg) |
 | Kristi Yamaguchi | John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kristi_Yamaguchi_1996.jpg) |
 | Kristin Davis | Oxfam East Africa | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kristin_Davis,_2011.jpg) |
+| Kriti Sanon | Verghese TK | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kriti_Sanon_at_Adipurush_pre_release_event_(2)_(cropped).jpg) |
 | Kurt Russell | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kurt_Russell_by_Gage_Skidmore_2.jpg) |
+| Kygo | The Come Up Show | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Kygo_(28481718120)_(2)_(cropped).jpg) |
 | Kylian Mbappé | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg) |
 | Kylie Jenner | SWinxy | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_134_(Kylie_Jenner).jpg) |
 | Kylie Minogue | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:KylieMinogue-byPhilipRomano_(cropped).jpg) |
@@ -663,21 +825,29 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Lana Condor | Jennifer 8. Lee/WikiPortraits | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lana_Condor_at_2026_APEX_Gala_in_NYC_02_(cropped).jpg) |
 | Lana Del Rey | Mike Monaghan from Seattle, United States | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lana_Del_Rey_Seattle.jpg) |
 | Lando Norris | Steffen Prößdorf, crop by Cerebral726 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_4016_by_Stepro_(cropped).jpg) |
+| Lara Raj | David Lee | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Katseye_Lara_in_Seattle_(cropped).jpg) |
 | Larry Bird | Kurt Shimala | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Larrybird.jpg) |
 | Larry King | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Larry_King_by_Gage_Skidmore_2.jpg) |
+| Laufey | Foundations Management | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Laufey_Lin.jpg) |
 | Laura Dern | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Laura_Dern_2025_(facecrop).jpg) |
 | Laurence Fishburne | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Laurence_Fishburne_at_53rd_Saturn_Awards_2026.jpg) |
 | Lauryn Hill | Birgit Fostervold | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ms._Lauryn_Hill_08.jpg) |
 | LeBron James | Erik Drost | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg) |
+| Lea Michele | Gage Skidmore | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lea_Michele_Comic_Con_by_Gage_Skidmore.jpg) |
+| Leigh Anne Pinnock | Rustyleigh | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Leigh-Anne_Pinnock_(2022)_(cropped).jpg) |
 | Leighton Meester | Daniel Batalles | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Leighton_Meester_2017.jpg) |
+| Lena Dunham | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lena_Dunham_2012_(facecrop).JPG) |
 | Lennox Lewis | -nikkon- | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lenox_Lewis_2010_cropped.jpg) |
 | Lenny Kravitz | unknown | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Untold_2024_-_Lenny_Kravitz_14_(cropped).jpg) |
+| Leo Woodall | HBO | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Leo_Woodall_2024_Emmys_05_(cropped).png) |
 | Leona Lewis | File:Leona Lewis - Mercy For Animals 20414.jpg: Mercy For Animals MFA from Los A | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Leona_Lewis_2014.jpg) |
 | Leonard Nimoy | CBS Television | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Leonard_Nimoy_Mission_Impossible.jpg) |
 | Leonardo DiCaprio | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_-_BFI_Southbank_3_(crop).jpg) |
 | Lester Holt | CPJ Photos | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lester_Holt_2022.jpg) |
+| Letitia Wright | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Letitia_Wright_by_Gage_Skidmore.jpg) |
 | Lewis Capaldi | Harald Krichel | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lewis_Capaldi-8116.jpg) |
 | Lewis Hamilton | Governo do Estado de São Paulo | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_(52498120773)_(cropped).jpg) |
+| Lewis Pullman | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lewis_Pullman_at_San_Diego_Comic_Con_2026-2.jpg) |
 | Li Na | Tourism Victoria from Australia | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Li_Na_(China)_(24364518991).jpg) |
 | Liam Gallagher | Thesupermat | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2018_-_Liam_Gallagher_-_013.jpg) |
 | Liam Hemsworth | Gage Skidmore | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Liam_Hemsworth_SDCC_2015_(file).jpg) |
@@ -685,24 +855,34 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Liam Payne | Soccer Aid for UNICEF | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Liam_Payne_for_UNICEF_2023.png) |
 | Lil Nas X | Fabebk | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019.jpg) |
 | Lil Wayne | Chris Allmeid | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lil_Wayne_Feb._2020.jpg) |
+| Lili Reinhart | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lili_Reinhart_-_Forbidden_Fruits.jpg) |
+| Lilly Singh | PMO Barbados | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lilly_Singh_SDG_2025.jpg) |
 | Lily Allen | Justin Higuchi from Los Angeles, CA, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:El_Rey_Theatre_-_Lily_Allen_04_25_2018_-4_(28125957447)_(cropped).jpg) |
 | Lily Collins | Montclair Film | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tolkien_(33926801908)_(cropped).jpg) |
 | Lily James | K6ka | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lily_James_portrait_from_TIFF_2026_(cropped).jpg) |
+| Lily-Rose Depp | Sarran Hamilton | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lily-Rose_Depp_-_ALPHAGANG_-_TIFF_2026-23.jpg) |
 | Lin-Manuel Miranda | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda_%26_James_McAvoy_(48383681926)_(cropped).jpg) |
 | Lindsay Lohan | Gage Skidmore from Surprise, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lindsay_Lohan_(54464682616)_(cropped).jpg) |
 | Lindsey Vonn | Stefan Brending (2eight) | CC BY-SA 3.0 de | [file page](https://commons.wikimedia.org/wiki/File:2017_Audi_FIS_Ski_Weltcup_Garmisch-Partenkirchen_Damen_-_Lindsey_Vonn_-_by_2eight_-_8SC8048.jpg) |
 | Lionel Messi | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg) |
 | Lionel Richie | U.S. State Department | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lionel_Richie_2017.jpg) |
 | Lisa Kudrow | Lan Bui | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lisa_Kudrow_2.jpg) |
+| Liu Yifei | 刘亦菲吧官方 | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Liu_Yifei_at_the_2016_BAZAAR_Stars%E2%80%99_Charity_Night.jpg) |
 | Liv Tyler | Walterlan Papetti | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Liv_Tyler_(2016)_(cropped).jpg) |
+| Liza Koshy | Ashley Graham | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:20200303%E2%80%94Liza_Koshy,_interview,_%22Pretty_Big_Deal%22_screenshot_(01m11s).jpg) |
 | Liza Minnelli | John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:LIZA_MINELLI_1997.jpg) |
 | Lizzo | MILLION DOLLAZ WORTH OF GAME | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lizzo_September_2025.png) |
 | Lleyton Hewitt | Tourism Victoria from Australia | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Melbourne_Cup_2015_(22775261371).jpg) |
+| Logan Lerman | Kerosene Photography | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Logan_Lerman.jpg) |
 | Logan Paul | Erik Drost | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Logan_Paul_(48086619418).jpg) |
+| Lola Tung | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lola_Tung_-_Forbidden_Fruits.jpg) |
+| Lola Young | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:LolaYoungKings170925_(11_of_26)_-_54793834792_(cropped).jpg) |
 | Lorde | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Lorde_Glasto2025-9_(cropped).jpg) |
 | Louis Tomlinson | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Louis_Tomlinson_November_2014.jpg) |
+| Lucas Bravo | am730 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lucas_Bravo.png) |
 | Luciano Pavarotti | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg) |
 | Lucille Ball | CBS Television | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LDBALL1950s.jpg) |
+| Lucy Boynton | Patrick L. | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Lucy_Boynton_by_Patrick_Lovell,_September_2019_(cropped).jpg) |
 | Lucy Hale | MTV UK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lucy_Hale_during_interview_in_April_2018_(cropped).jpg) |
 | Lucy Lawless | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lucy_Lawless_in_2016.jpg) |
 | Ludacris | Toglenn | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ludacris_2008_(cropped).jpg) |
@@ -717,7 +897,11 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Léa Seydoux | Sarran Hamilton | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:L%C3%A9a_Seydoux_-_ALPHAGANG_-_TIFF_2026-40.jpg) |
 | Mac Miller | Nicolas Völcker | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mac_Miller_2017.jpg) |
 | Macaulay Culkin | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Macaulay_Culkin_-_Home_Alone_35th.jpg) |
+| Machine Gun Kelly | Paulien Zomer | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Machine_Gun_Kelly_(rapper)_03.jpg) |
 | Macklemore | Selbymay | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:P2N2022Macklemore_1.jpg) |
+| Maddie Ziegler | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Maddie_Ziegler_at_WWD_Style_Awards_2026-04.jpg) |
+| Madelaine Petsch | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Madelaine_Petsch_by_Gage_Skidmore_2.jpg) |
+| Madelyn Cline | AMFM STUDIOS LLC | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Madelyn_cline_2022_4.jpg) |
 | Madonna | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg) |
 | Mads Mikkelsen | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mads_Mikkelsen_Cannes_2013_2.jpg) |
 | Maggie Cheung | Roger Wo | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Maggie_Cheung_(cropped).jpg) |
@@ -726,12 +910,15 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Magnus Carlsen | Andreas Kontokanis from Piraeus, Greece | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Carlsen_Magnus_(30238051906).jpg) |
 | Mahatma Gandhi | Elliott & Fry | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg) |
 | Mahershala Ali | Gordon Correll | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mahershala_Ali_(29953410761).jpg) |
+| Maika Monroe | Dick Thomas Johnson from Tokyo, Japan | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Maika_Monroe_June_2016.jpg) |
 | Maisie Williams | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Maisie_Williams_by_Gage_Skidmore_3.jpg) |
+| Maitreyi Ramakrishnan | TAG TV | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Maitreyi_Ramakrishnan_during_an_interview,_August_2021.png) |
 | Malala Yousafzai | DFID - UK Department for International Development | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Malala_Yousafzai_2015.jpg) |
 | Malcolm X | Marion S. Trikosko | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Malcolm_X_in_1964.jpg) |
 | Maluma | Teca Lamboglia from São Paulo, Brasil | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Maluma_-_Espa%C3%A7o_das_Am%C3%A9ricas_(37591053894).jpg) |
 | Mandy Moore | Daniel Benavides from Austin, TX | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mandy_Moore_at_SXSW_2018_(25904503147)_(cropped).jpg) |
 | Manny Pacquiao | SC Ryan A on Picasa Web Albums | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Manny_Pacman_Pacquiao_1.jpg) |
+| Manon Bannerman | GRAMMY Museum LA | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Manon_Bannerman_2025_(cropped).jpeg) |
 | Manu Ginóbili | Mike | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Manu_Ginobili_Spurs-Magic011_(cropped).jpg) |
 | Manuel Neuer | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg) |
 | Mao Asada | David W. Carmichael | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mao_Asada_Podium_2014_World_Championships.jpg) |
@@ -740,6 +927,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Marcia Cross | Manfred Werner - Tsui | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Life_Ball_2014_red_carpet_080_Marcia_Cross.jpg) |
 | Marco Rubio | U.S. Department of State | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio.jpg) |
 | Margaret Cho | Derek Nicoletto | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Margaret_Cho_2009.jpg) |
+| Margaret Qualley | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg) |
 | Margot Robbie | Eva Rinaldi from Sydney Australia | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:SYDNEY,_AUSTRALIA_-_JANUARY_23_Margot_Robbie_arrives_at_the_Australian_Premiere_of_%27I,_Tonya%27_on_January_23,_2018_in_Sydney,_Australia_(25980753838)_(cropped).jpg) |
 | Maria Sharapova | Tourism Victoria | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sharapova2016.jpg) |
 | Mariah Carey | Shawn Miller | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mariah_Carey_Library_of_Congress_2023_2_(cropped)02.jpg) |
@@ -756,9 +944,11 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Mark Wahlberg | U.S. Marine Corps photo by Sgt. Jorge A. Rosales | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mark_Wahlberg_2021.jpg) |
 | Mark Zuckerberg | Anthony Quintano from Westminster, United States | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg) |
 | Mark-Paul Gosselaar | Super Festivals from Ft. Lauderdale, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mark-Paul_Gosselaar_Photo_Op_GalaxyCon_Raleigh_2022.jpg) |
+| Markiplier | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Markiplier_by_Gage_Skidmore.jpg) |
 | Marlon Brando | None visible/Paramount Pictures | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png) |
 | Martha Stewart | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Martha_Stewart_2011_Shankbone.JPG) |
 | Martin Freeman | Harald Krichel | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Martin_Freeman-5341.jpg) |
+| Martin Garrix | Moiyeah | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Martin_Garrix_-_Superbloom_Festival_2023_-_DSC2689_(cropped).jpg) |
 | Martin Lawrence | Angela George | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:MartinLawrenceHWOFJune2013.jpg) |
 | Martin Luther King Jr. | Associated Press | Public domain | [file page](https://commons.wikimedia.org/wiki/File:The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_(high_quality).jpg) |
 | Martin Scorsese | Montclair Film | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Martin_Scorsese_MFF_2023.jpg) |
@@ -768,33 +958,46 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Mary J. Blige | Angela George at https://www.flickr.com/photos/sharongraphics/ | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:MaryJBligeJan10.jpg) |
 | Mary Lou Retton | US Health and Human Services. No specific photo credit is given by the source. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Retton-m.jpg) |
 | Mary-Kate Olsen | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mary-Kate_Olsen_at_the_Tribeca_Film_Festival.jpg) |
+| Mason Thames | Our Movie Guide | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mason_Thames_2025.jpg) |
 | Matt Damon | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg) |
 | Matt LeBlanc | Richard Goldschmidt, www.piqtured.com | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Matt_LeBlanc,_Arqiva_British_Academy_Television_Awards,_2013.jpg) |
+| Matt Rife | OVERNIGHT | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Matt_Rife,_2021.jpg) |
+| Matt Smith | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Matt_Smith_GalaxyCon_Columbus_12-5-2026_0078.JPG) |
 | Matthew Fox | anna Hanks from Austin, Texas, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Matthew_Fox_actor_(cropped).jpg) |
+| Matthew Lewis | Joella Marano | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Matthew_Lewis_in_June_2011.jpg) |
 | Matthew McConaughey | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_2025.jpg) |
 | Matthew Perry | Valerie Jarrett / @vj44 via X (Twitter) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Matthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg) |
+| Maude Apatow | Daniel Benavides from Austin, TX | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Maude_Apatow_at_SXSW_Red_Carpet_premiere_of_BLOCKERS_(26876897268)_(cropped)_(cropped2).jpg) |
 | Max Verstappen | Steffen Prößdorf | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(portrait_cropped).jpg) |
+| Maya Hawke | Justin Higuchi | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg) |
 | Maya Rudolph | PhilipRomanoPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MayaRudolph-byPhilipRomano2.jpg) |
 | Mayim Bialik | Mark Neyman | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mayim_Bialik,_March_2018_(4116)_(cropped).jpg) |
+| Mckenna Grace | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg) |
 | Meg Ryan | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Meg_Ryan_2009_portrait.jpg) |
 | Megan Fox | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Megan_Fox_-_Jennifer%27s_Body.jpg) |
 | Megan Thee Stallion | ADWEEK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Megan_Thee_Stallion_Adweek_02.jpg) |
 | Meghan Markle | Fuzheado | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:SXSW-2024-OB7A9986-alih-Meghan,_Duchess_of_Sussex_(cropped).jpg) |
 | Meghan Trainor | Ashley Graham | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Meghan_Trainor_Alt._2020_(cropped).png) |
+| Meghann Fahy | Niko Vermeer | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Meghann_Fahy_cropped.jpg) |
 | Mel Gibson | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg) |
 | Melania Trump | FLOTUS – Melania Trump | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Melania_Trump%E2%80%99s_Official_White_House_Portrait_(2025)_(much_further_cropped).jpg) |
 | Melanie Brown | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mel_B_(6330979387).jpg) |
 | Melanie C | The Academy | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Melanie_Chisholm_2019.jpg) |
+| Melissa Benoist | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Melissa_Benoist_(48477063086)_(cropped).jpg) |
 | Melissa Joan Hart | https://www.flickr.com/photos/greg2600/ | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Melissa_Joan_Hart_(36726572364)_(cropped_and_rotated).jpg) |
 | Melissa McCarthy | https://www.flickr.com/photos/greg2600 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Melissa_McCarthy_in_2018_(cropped).jpg) |
+| Mena Massoud | Daniel Benavides from Austin, TX | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Run_This_Town_cast_-_Mena_Massoud_(33463322988).jpg) |
 | Meryl Streep | Ministry of culture, sports and Tourism- Lee Jeong-woo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg) |
 | Mesut Özil | Amir Hosseini | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg) |
+| Mia Goth | LucaFazPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mia_Goth_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg) |
 | Mia Hamm | Rob Poetsch on Flickr; cropped by Blackcat | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mia_Hamm_2010_cropped.jpg) |
+| Mia Wasikowska | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mia_Wasikowska_2012.jpg) |
 | Michael B. Jordan | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners_(cropped).jpg) |
 | Michael Bloomberg | Bloomberg Philanthropies | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Mike_Bloomberg_Headshot.jpg) |
 | Michael Bublé | Gage Skidmore from Surprise, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Michael_Bubl%C3%A9_(53695559289)_(cropped).jpg) |
 | Michael Caine | Manfred Werner / Tsui | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_a_(cropped).jpg) |
 | Michael Cera | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Michael_Cera_2012_(Cropped).jpg) |
+| Michael Che | Arturo Pardavila III on Flickr; cropped and contrast adjusted by 0xF8E8 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Michael_Che_at_Citi_Field,_2015.jpg) |
 | Michael Douglas | Jan Beránek | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Michael_Douglas_07_(cropped).jpg) |
 | Michael Fassbender | Ondine Goat | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Michael_Fassbender_at_the_83rd_Venice_International_Film_Festival_(3).jpg) |
 | Michael J. Fox | Chuck Kennedy (Pete for America) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Michael_J_Fox_2020.jpg) |
@@ -813,6 +1016,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Michelle Williams | Patrick L. | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Michelle_Williams_UK_Manchester_By_the_Sea_Premiere.jpg) |
 | Michelle Yeoh | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Michelle_Yeoh-2268.jpg) |
 | Mikaela Shiffrin | Manfred Werner (Tsui) | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mikaela_Shiffrin_(Portrait).jpg) |
+| Mike Faist | Sam Rubin | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mike_Faist_2024_(cropped-J1).jpg) |
 | Mike Myers | DoD News | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mike_Myers_2017_(37220071326)_(cropped).jpg) |
 | Mike Pence | D. Myles Cullen | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mike_Pence_official_Vice_Presidential_portrait.jpg) |
 | Mike Shinoda | Warner Records | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III_(Mike_Shinoda).jpg) |
@@ -825,9 +1029,12 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Miley Cyrus | Raphael Pour-Hashemi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_(48986293772)_(cropped).jpg) |
 | Milla Jovovich | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Milla_Jovovich_-_Protector.jpg) |
 | Millie Bobby Brown | Laviru Koruwakankanamge | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_-_MBB_-_4_-_SFM5_-_July_10,_2022_at_Stranger_Fan_Meet_5_People_Convention_(cropped).jpg) |
+| Milly Alcock | Margaret Gardiner | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Milly_alcock_2026_1.jpg) |
 | Mindy Kaling | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mindy_Kaling_at_WWD_Style_Awards_2026.jpg) |
+| Miranda Cosgrove | NickRewind | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Miranda_Cosgrove_2021_(2)_(cropped).jpg) |
 | Miranda Kerr | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Miranda_Kerr_-_Abbot_Kinney_2025.jpg) |
 | Missy Elliott | Atlantic Records | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Missy_Elliot.jpg) |
+| Mitski | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:MitskiUnionChap111023_(13_of_30)_(53252051563)_(cropped).jpg) |
 | Mitt Romney | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Mitt_Romney_by_Gage_Skidmore_7.jpg) |
 | Moby | Uncensored Interview | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Moby_1.jpg) |
 | Mohamed Salah | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg) |
@@ -841,10 +1048,14 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Nancy Pelosi | John Harrington | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg) |
 | Naomi Campbell | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Naomi_Campbell_Cannes_2017.jpg) |
 | Naomi Osaka | si.robi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Naomi_Osaka_2017_Wimbledon.jpg) |
+| Naomi Scott | iDominick | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Naomi_Scott.jpg) |
 | Narendra Modi | Prime Minister's Office | GODL-India | [file page](https://commons.wikimedia.org/wiki/File:Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png) |
+| Natalie Dormer | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Natalie_Dormer_by_Gage_Skidmore_2.jpg) |
 | Natalie Imbruglia | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Natalie_Imbruglia_2011.jpg) |
 | Natalie Portman | Colleen Sturtevant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:NataliePortman.jpg) |
 | Natasha Bedingfield | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Natasha_Bedingfield_2012_Shankbone_3.JPG) |
+| Nathalie Emmanuel | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Nathalie_Emmanuel_by_Gage_Skidmore_2_(cropped).jpg) |
+| Ncuti Gatwa | Doctor Who | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ncuti_Gatwa_3_cropped.png) |
 | Ne-Yo | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:P20230704CS-0962_(53235069464)_(cropped).jpg) |
 | Neil Armstrong | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg) |
 | Neil Patrick Harris | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:NeilPatrickHarris-byPhilipRomano.jpg) |
@@ -854,12 +1065,15 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Nelson Mandela | Kingkongphoto & www.celebrity-photos.com from Laurel | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg) |
 | Neymar | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg) |
 | Niall Horan | Office of the President of the United States | Public domain | [file page](https://commons.wikimedia.org/wiki/File:President_Biden_celebrates_2023_Saint_Patrick%27s_Day_at_the_White_House_(4)_(cropped).jpg) |
+| Nicholas Galitzine | Dulce Osuna | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicholas_Galitzine_on_Dulce_Osuna.jpg) |
 | Nicholas Hoult | Fred Trauerts | CC0 | [file page](https://commons.wikimedia.org/wiki/File:NicholasHoultTolkien2.jpg) |
 | Nick Frost | Paul Hudson | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nick_Frost_SXSW_2011.jpg) |
 | Nick Jonas | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Nick_Jonas_Cannes_2019_(cropped).jpg) |
 | Nick Lachey | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nick_Lachey_3.jpg) |
 | Nick Offerman | UMBC Student Events Board | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nick_Offerman_2013_Headshot_(cropped).jpg) |
+| Nick Robinson | MTV International | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Nick_Robinson_in_an_interview_in_2018.png) |
 | Nicki Minaj | Gage Skidmore from Surprise, AZ, United States of America | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_(3x4_cropped).jpg) |
+| Nicola Coughlan | US Luxury | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicola_Coughlan_in_2024.png) |
 | Nicolas Cage | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicolas_Cage_Deauville_2013_2.jpg) |
 | Nicolas Sarkozy | European People's Party | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_in_2010.jpg) |
 | Nicole Kidman | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicole_Kidman-66060_(cropped).jpg) |
@@ -869,15 +1083,23 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Nikola Jokić | All-Pro Reels | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg) |
 | Nikola Tesla | Napoleon Sarony | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg) |
 | Nina Dobrev | JoshPopov | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:NinaDobrev-TIFF2025-01.png) |
+| Ninja | State Farm | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Krystalogy,_Jess,_Ninja,_and_Typical_Gamer_relaxing_in_the_State_Farm_Gamerhood_(52899874282)_(cropped)_3.jpg) |
+| Noah Centineo | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Noah_Centineo_by_Gage_Skidmore_(cropped).jpg) |
+| Noah Kahan | u/no_thoughts_kurapika | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Noah_Kahan_2024_01_(cropped).jpg) |
+| Noah Schnapp | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Noah_Schnapp_-_NBFF_2025.jpg) |
 | Noel Gallagher | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Glastonbury2022_(235_of_413)_(52181386307)_(cropped).jpg) |
 | Norah Jones | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:NorahJones-byPhilipRomano.jpg) |
 | Norman Reedus | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Norman_Reedus_at_53rd_Saturn_Awards_2026-02.jpg) |
+| Normani | NewYorkMADE | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Normani_BTS_2019.jpg) |
 | Novak Djokovic | Andymiah | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg) |
 | Octavia Spencer | Aubrey Gemignani | Public domain | [file page](https://commons.wikimedia.org/wiki/File:%22Hidden_Figures%22_Screening_at_the_White_House_(NHQ201612150008)_(cropped).jpg) |
 | Oliver Kahn | Steffen Prößdorf | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3179_by_Stepro.jpg) |
 | Olivia Colman | Soccer Aid for UNICEF | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Olivia_Colman_Soccer_Aid_for_UNICEF_2024.jpg) |
+| Olivia Cooke | Patrick.suechan | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Olivia_Cooke_at_the_2026_Toronto_International_Film_Festival_(cropped).jpg) |
+| Olivia Dean | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_110_(cropped).jpg) |
 | Olivia Newton-John | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Olivia_Newton_John_(6707495311)_(cropped_to_look_large).jpg) |
 | Olivia Rodrigo | Raph_PH | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Glasto2025-546_(cropped_2).jpg) |
+| Olivia Wilde | Colleen Sturtevant | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Olivia_Wilde_at_the_2026_Sundance_Film_Festival_(cropped).jpg) |
 | Omar Sy | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Omar_Sy_avp_Samba_2014.jpg) |
 | Oprah Winfrey | Maryland GovPics | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Pre_Inaugural_Reception_(52639556983)_(cropped).jpg) |
 | Orlando Bloom | Kevin Payravi | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Orlando_Bloom_at_the_2024_Toronto_International_Film_Festival_(cropped2).jpg) |
@@ -892,8 +1114,10 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Patrick Dempsey | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Patrick_Dempsey_2016.jpg) |
 | Patrick Ewing | Patrick_Ewing_Magic.jpg: Mike derivative work: Lpdrew | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Patrick_Ewing_Magic_cropped.jpg) |
 | Patrick Mahomes | U.S. Air National Guard Master Sgt. Michael Crane | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_military_appreciation2018_(cropped).jpg) |
+| Patrick Schwarzenegger | LucaFazPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Patrick_Schwarzenegger_at_83rd_Venice_International_Film_Festival-2_(cropped).jpg) |
 | Patrick Stewart | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Patrick_Stewart_1999.jpg) |
 | Patrick Swayze | Alan Light | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Patrick_Swayze_-_1990_Grammy_Awards_(cropped).jpg) |
+| Paul Dano | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Paul_Dano_Deauville_2012.jpg) |
 | Paul Mescal | Jay Dixit | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_(cropped_2).jpg) |
 | Paul Newman | Unknown authorUnknown author, dedicated to Bettmann Archive | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Paul_Newman_-_1958.jpg) |
 | Paul Pierce | Keith Allison from Baltimore, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Paul_Pierce_2008-01-13_(cropped).jpg) |
@@ -909,6 +1133,9 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Penny Hardaway | 2C2K Photography from Houston, TX, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:HBCUAllstarBasketball4223-118_(52802377149)_(cropped).jpg) |
 | Penélope Cruz | Pedro J Pacheco | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Goyas_2024_-_Pen%C3%A9lope_Cruz-2_(cropped).jpg) |
 | Pep Guardiola | Steffen Prößdorf | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Josep_Guardiola_2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2797_(cropped).jpg) |
+| Percy Hynes White | Raboe001 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Stuttgart_2023_-Comic_Con_Germany-_Percy_Hynes_White-_by-RaBoe_007.jpg) |
+| Perrie Edwards | InfoGibraltar | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Perrie_Edwards_in_2015.jpg) |
+| Peso Pluma | Villa Records México | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:PESO_PLUMA_-_2024.09.24_(3).jpg) |
 | Pete Buttigieg | United States Department of Transportation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Pete_Buttigieg,_Secretary_of_Transportation.jpg) |
 | Pete Davidson | LaVar James | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pete_Davidson_portrait_(cropped).png) |
 | Peter Dinklage | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Peter_Dinklage_by_Gage_Skidmore_2.jpg) |
@@ -919,12 +1146,18 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Phil Foden | Steffen Prößdorf | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2613,_Phil_Foden.jpg) |
 | Phil McGraw | Angela George | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Dr.Phil2013.jpg) |
 | Phil Murphy | Montclair Film | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Phil_Murphy_Montclair_2025.jpg) |
+| Phoebe Bridgers | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:BoygeniusKingstonEarly240823_(29_of_45)_(53138924957)_Cropped.jpg) |
+| Phoebe Dynevor | Margaret Gardiner | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Phoebe_Dynevor_Interview_2023_(cropped).jpg) |
+| Phoebe Waller-Bridge | Scottish Government | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Nicola_Benedetti_Humza_Yousaf_Phoebe_Waller-Bridge_-_All_Festivals_Reception_(Waller-Bridge_cropped)_(cropped).jpg) |
 | Pierce Brosnan | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:PierceBrosnan-byPhilipRomano.jpg) |
 | Piers Morgan | DavidPMaynard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Piers_Morgan_at_2026_SXSW_London_(cropped).jpg) |
 | Pink | Andemaya | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pink_2019-07-27_Munich_(cropped).jpg) |
+| PinkPantheress | CamilaAlves.raf | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:PinkPantheress_at_2026_Montreux_Jazz_Festival-9.jpg) |
 | Pitbull | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Pitbull,_2012_(2).jpg) |
+| Pom Klementieff | Gabriel Hutchinson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pom_Klementieff_at_the_2025_Cannes_Film_Festival_03.jpg) |
 | Pope Francis | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19.jpg) |
 | Pope Leo XIV | Ricardo Stuckert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Leo_XIV_(13_October_2025).jpg) |
+| Priah Ferguson | German Comic Con | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Priah_Ferguson_in_2019.png) |
 | Prince Harry | File:Prince Harry arrives at the UK-Africa Investment Summit in London 20 Januar | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Prince_Harry,_Duke_of_Sussex_2020_cropped_02.jpg) |
 | Prince William | European Union | Attribution | [file page](https://commons.wikimedia.org/wiki/File:Prince_of_Wales_in_Normandy_2024.jpg) |
 | Princess Diana | John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA (Arch | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Diana,_Princess_of_Wales_1997_(2)_(cropped).jpg) |
@@ -932,9 +1165,11 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Queen Latifah | Affiliate Summit | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Queen_Latifah.jpg) |
 | Quentin Tarantino | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg) |
 | Quincy Jones | Canadian Film Centre | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Quincy_Jones_May_2014.jpg) |
+| Quinta Brunson | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Quinta_Brunson_at_Televerse_2026.jpg) |
 | RM | K-POPIT 케이팝잇 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W,_November_2023.jpg) |
 | Rachael Ray | John Edwards | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rachel_Ray_2007_(facecrop).jpg) |
 | Rachel Bilson | Anjaagnieszka | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rachel_Bilson.png) |
+| Rachel Brosnahan | Erik Drost | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rachel_Brosnahan_(2024).jpg) |
 | Rachel McAdams | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rachel_McAdams_-_Walk_of_Fame.jpg) |
 | Rachel Weisz | Montclair Film | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rachel_Weisz_2018.jpg) |
 | Rachel Zegler | PhilipRomanoPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:RachelZegler-byPhilipRomano4crop.jpg) |
@@ -945,6 +1180,8 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Ralph Macchio | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:RalphMacchio-byPhilipRomano.jpg) |
 | Rami Malek | Dominick D | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rami_Malek_in_2015_(2)_(cropped).jpg) |
 | Randall Park | Sarran Hamilton | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Randall_Park_-_Girl_Group_-_TIFF_2026.jpg) |
+| Ranveer Singh | Bollywood Hungama | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ranveer_Singh_in_2023_(1)_(cropped).jpg) |
+| Rauw Alejandro | Junta de Andalucía | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_13_(cropped).jpg) |
 | Raven-Symoné | W!ZARD Radio Media | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Raven-Symone_2019.jpg) |
 | Ray Allen | Keith Allison | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ray_Allen_2008-01-13.jpg) |
 | Ray Lewis | Bobby Jones | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ray_Lewis_at_Andrews_AFB_070821-F-0000J-002_crop.jpg) |
@@ -952,15 +1189,19 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Raye | Genesis7777777 | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Raye8888.jpg) |
 | Raúl | Doha Stadium Plus Qatar | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Raul_Gonzalez_2012_2.jpg) |
 | Reba McEntire | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Reba_McEntire_by_Gage_Skidmore_3.jpg) |
+| Rebecca Black | Justin Higuchi | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rebecca_Black_@_El_Rey_05_20_2023_(53047678286)_(cropped).jpg) |
 | Rebecca Romijn | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Rebecca_Romijn_by_Gage_Skidmore.jpg) |
 | Rebel Wilson | Sarran Hamilton | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rebel_Wilson_-_Girl_Group_-_TIFF_2026.jpg) |
 | Recep Tayyip Erdoğan | PRESIDENT OF UKRAINE VOLODYMYR ZELENSKYY Official website | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdogan_in_Ukraine.jpg) |
 | Reese Witherspoon | dtstuff9 | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Reese_Witherspoon_at_TIFF_2014.jpg) |
 | Regis Philbin | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Regis_Philbin_at_the_2009_Tribeca_Film_Festival.jpg) |
+| Regé-Jean Page | Jura Watches | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Reg%C3%A9-Jean_Page,_Jura_Watches_Aug_9,_2023.jpg) |
+| Reneé Rapp | NickRewind | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Renee_Rapp_at_KCAs_2024.jpg) |
 | Renée Zellweger | Siebbi | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Zellweger_Berlinale_2010_(cropped).jpg) |
 | Richard Branson | User:David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:5.3.10RichardBransonByDavidShankbone.jpg) |
 | Richard Feynman | Copyright Tamiko Thiel 1984 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:RichardFeynman-PaineMansionWoods1984_copyrightTamikoThiel_bw.jpg) |
 | Richard Gere | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Richard_Gere-69101.jpg) |
+| Richard Madden | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Richard_Madden_by_Gage_Skidmore_2.jpg) |
 | Richard Nixon | Department of Defense. Department of the Army. Office of the Deputy Chief of Sta | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait.jpg) |
 | Rick Astley | JaceMerlyn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rick_Astley_at_BAFTAs_2026_03_(cropped).jpg) |
 | Ricky Martin | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ricky_Martin-4262_(cropped).jpg) |
@@ -976,6 +1217,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Robert De Niro | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Robert_De_Niro_Cannes_2016.jpg) |
 | Robert Downey Jr. | Gage Skidmore | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Robert_Downey_Jr_2014_Comic_Con_(cropped).jpg) |
 | Robert F. Kennedy Jr. | U.S. Department of Health and Human Services | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4).jpg) |
+| Robert Irwin | World Travel & Tourism Council | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:WTTC_-_2JB09838_(54056477863).jpg) |
 | Robert Lewandowski | Светлана Бекетова | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_2018,_JAP-POL_(cropped).jpg) |
 | Robert Pattinson | Colleen Sturtevant | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg) |
 | Robert Redford | NBC Television | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg) |
@@ -986,6 +1228,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Rod Stewart | Helge Øverås | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Rod_stewart_05111976_12_400.jpg) |
 | Roger Federer | si.robi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Federer_WM16_(37)_(28136155830).jpg) |
 | Roger Moore | Allan warren | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sir_Roger_Moore_Allan_Warren.jpg) |
+| Role Model | Heynmynameisemily | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tucker_Pillsbury_(edited)_(cropped).jpg) |
 | Ron DeSantis | United States Congress | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ron_DeSantis_113th_Congress.jpg) |
 | Ron Howard | Jay Dixit | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_(cropped).jpg) |
 | Ronald Reagan | Michael Evans | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1981_presidential_portrait.jpg) |
@@ -993,13 +1236,17 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Ronaldo | Web Summit | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg) |
 | Ronan Keating | Sven Mandel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ronan_Keating_-_2016-11-25_Night_of_the_Proms_(cropped).jpg) |
 | Ronda Rousey | Shared Account | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rousey_HOF_2018_(cropped).jpg) |
+| Ronny Chieng | FUNG BROS. | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ronny_Chieng_2018.png) |
+| Rooney Mara | Elena Ternovaja | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Rooney_Mara_at_Berlinale_2024.jpg) |
 | Rosalía | Junta de Andalucía | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_27_(cropped).jpg) |
 | Rosamund Pike | gdcgraphics at https://www.flickr.com/photos/gdcgraphics/ | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:RosamundPike10TIFF.jpg) |
 | Rosario Dawson | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rosario_Dawson_2025.jpg) |
 | Rose McGowan | Miguel Discart | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rose_McGowan_(52922963283)~2.jpg) |
 | Rosie Huntington-Whiteley | LucaFazPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rosie_Huntington-Whiteley_at_82nd_Venice_International_Film_Festival-2_(cropped2).jpg) |
+| Ross Lynch | Ana Rivas | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ross_Lynch_2013.jpg) |
 | Rowan Atkinson | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rowan_Atkinson,_2011.jpg) |
 | RuPaul | https://www.flickr.com/photos/dvsross/ | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:RuPaul_at_Dragcon_2019_by_dvsross_(cropped).jpg) |
+| Rudy Pankow | רודי פאנקו | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:RUDY_PANKWO.jpg) |
 | Rupert Grint | User:Celestinesucess | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rupert_Grint_at_Berlin_Film_Festival_2026,_(P1230675)_(cropped).jpg) |
 | Russell Crowe | Quejaytee | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Russell_Crowe_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_06_(cropped).jpg) |
 | Ruth Bader Ginsburg | Steve Petteway, Collection of the Supreme Court of the United States | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_official_SCOTUS_portrait_(cropped).jpg) |
@@ -1018,8 +1265,10 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Sally Field | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sally_Field_-_Grauman%27s_Egyptian_Theatre_-_Norma_Rae.jpg) |
 | Salma Hayek | Martin Kraft | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MKr383631_Salma_Hayek_(Women_In_Motion,_Cannes_2025)_crop.jpg) |
 | Sam Altman | Steve Jurvetson | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg) |
+| Sam Claflin | Unknown authorUnknown author | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sam_Claflin.jpg) |
 | Sam Smith | PhilipRomanoPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:SamSmith-byPhilipRomano.jpg) |
 | Sam Worthington | Dick Thomas Johnson from Tokyo, Japan | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Avatar_The_Way_of_Water_Tokyo_Press_Conference_Sam_Worthington_(52563252594)_(cropped).jpg) |
+| Samara Weaving | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Samara_Weaving_2015_(cropped).jpg) |
 | Samuel Eto'o | BACHELOR45 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sammuel_Eto%27o_Fils_02.jpg) |
 | Samuel L. Jackson | Philip Romano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg) |
 | Sanae Takaichi | Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabine | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg) |
@@ -1027,9 +1276,12 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Sandra Oh | Peabody Awards | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sandra_Oh_Peabody_Awards,_June_2021.png) |
 | Saoirse Ronan | Scottish Government | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Mary_Queen_of_Scots_premiere_(31825261767)_(cropped).jpg) |
 | Sarah Brightman | Bill Ingalls | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Sarah_Brightman_(cropped).jpg) |
+| Sarah Hyland | SAMHSA from Rockville | Public domain | [file page](https://commons.wikimedia.org/wiki/File:2013_Voice_Awards_Sarah_Hyland_(19730398524)_(cropped).jpg) |
 | Sarah Jessica Parker | Library of Congress Life | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Sarah_Jessica_Parker_2022.jpg) |
 | Sarah Michelle Gellar | Rach | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sarah_Michelle_Gellar_Comic-Con_2,_2011.jpg) |
+| Sarah Snook | PhilipRomanoPhoto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:SarahSnook-byPhilipRomano1.jpg) |
 | Satya Nadella | Brian Smale and Microsoft | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg) |
+| Saweetie | Amywesson | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Saweetie_(cropped).jpg) |
 | Scarlett Johansson | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg) |
 | Scottie Pippen | Copyright by Steve Lipofsky Basketballphoto.com | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Lipofsky_Pippen.jpg) |
 | Scottie Scheffler | Bryan Berlin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Scottie_Scheffler_Ryder_Cup_2025_(cropped).jpg) |
@@ -1055,6 +1307,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Sharon Stone | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sharon_Stone_(33374127422)_(cropped).jpg) |
 | Shaun White | Chairman of the Joint Chiefs of Staff from Washington D.C, United States | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Shaun_White_in_2018_181222-D-PB383-014_(46423162561)_(cropped).jpg) |
 | Shawn Mendes | Cosmopolitan UK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:191125_Shawn_Mendes_at_the_2019_American_Music_Awards.png) |
+| Shay Mitchell | Ashley Graham | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Shay_Mitchell_in_2020.jpg) |
 | Sheryl Crow | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:SherlCrowBourbon220918-37_(40902712813)_(cropped).jpg) |
 | Shia LaBeouf | DoD News Features | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Shia_Labeouf_2014.jpg) |
 | Shohei Ohtani | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:2026_Shohei_Ohtani_(cropped).jpg) |
@@ -1063,11 +1316,16 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Silvio Berlusconi | European People’s Party | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi_2018.jpg) |
 | Simon Cowell | Alison Martin of SimonCowellOnline.com | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Simon_Cowell_in_December_2011.jpg) |
 | Simon Pegg | Gage Skidmore from Surprise, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Simon_Pegg_(54585791866)_(cropped).jpg) |
+| Simone Ashley | France RC - Roster Con | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Simone_Ashley_en_2022.jpg) |
 | Simone Biles | Ocoudis | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg) |
 | Simu Liu | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Simu_Liu_by_Gage_Skidmore.jpg) |
+| Skrillex | Carl Pocket | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_(cropped).jpg) |
 | Snoop Dogg | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Snoop_Dogg_2019_by_Glenn_Francis.jpg) |
+| Sofia Carson | 96.5 TDY | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sofia_Carson_2022.jpg) |
+| Sofia Wylie | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sofia_Wylie,_Milana_Vayntrub_%26_Kathreen_Khavari_(47531922961)_(cropped).png) |
 | Sofía Vergara | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sof%C3%ADa_Vergara_2019_by_Glenn_Francis.jpg) |
 | Solange Knowles | Tore Sætre | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Solange_(220707).jpg) |
+| Sophia Lillis | Martin Kraft | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MKr22394_Sophia_Lillis_The_Adults_(Berlinale_2023)_(cropped).jpg) |
 | Sophia Loren | Unknown. Photo by Mondadori Portfolio via Getty Images | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Sophia_Loren_1962.jpg) |
 | Sophie Marceau | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sophie_Marceau_taularde_2016_2.jpg) |
 | Sophie Turner | Gage Skidmore from Peoria, AZ, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sophie_Turner_(40553144273)_(cropped).jpg) |
@@ -1081,6 +1339,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Steve Carell | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg) |
 | Steve Irwin | Richard Giles, aka User rich115 on Flickr | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Irwin.jpg) |
 | Steve Jobs | MetalGearLiquid, based on File:Steve_Jobs_Headshot_2010-CROP.jpg made by Matt Yo | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP2.jpg) |
+| Steve Lacy | Moyopoyo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Lacy_at_Icebox_in_2019.jpg) |
 | Steve Martin | David Shankbone | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Martin_by_David_Shankbone.jpg) |
 | Steve Nash | Scott L from Los Angeles, United States of America | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:SteveNash2014.jpg) |
 | Steve Wozniak | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg) |
@@ -1092,6 +1351,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Stevie Wonder | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Stevie_Wonder_1994.jpg) |
 | Sting | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sting_in_April_2018.jpg) |
 | Stone Cold Steve Austin | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Steve_Austin_by_Gage_Skidmore.jpg) |
+| Suki Waterhouse | Xfranksun | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Suki_Waterhouse_2015_(crop).jpg) |
 | Sundar Pichai | Photographer: Lukasz Kobus (European Commission) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_(cropped).jpg) |
 | Susan Boyle | Deborah Wilbanks | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Susan_Boyle_Nov_2009.jpg) |
 | Susan Sarandon | Pedro J Pacheco | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_Susan_Sarandon_(cropped).jpg) |
@@ -1105,16 +1365,20 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Tate McRae | Krainagrzybow | CC0 | [file page](https://commons.wikimedia.org/wiki/File:TMRKiaForum_(cropped).jpg) |
 | Taylor Lautner | [2] | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Taylor_Lautner_Comic-Con_2012.jpg) |
 | Taylor Swift | iHeartRadioCA | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png) |
+| Teddy Swims | Warner Records | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Teddy_Swims_Warner_Records.jpg) |
 | Teri Hatcher | hyku | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Teri_Hatcher-_World_of_Color_Premiere_21.jpg) |
 | Terrence Howard | Frantogian | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Terrence_Howard_-_Monte-Carlo.jpg) |
 | Terry Crews | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Terry_Crews_by_Gage_Skidmore_5.jpg) |
 | Tessa Thompson | Sara Komatsu | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tessa_Thompson_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg) |
 | The Edge | Martin Kraft | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:MKr381361_The_Edge_(Cannes_2025).jpg) |
+| The Kid Laroi | Sony Music Entertainment | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:LEAD_PRESS_PC_ADAMKARGENIAN_(cropped).tif) |
 | The Undertaker | Pfc. Hilario Martinez | Public domain | [file page](https://commons.wikimedia.org/wiki/File:The_Undertaker_US_Marine_Visit_2019_(cropped)2.jpg) |
 | The Weeknd | Brian Ziff | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg) |
+| Theo James | Christopher William Adach from London, UK | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Theo_James_Divergent_premiere.jpg) |
 | Theodore Roosevelt | Adam Cuerden | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros.jpg) |
 | Theresa May | Roger Harris | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg) |
 | Thierry Henry | Web Summit | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg) |
+| Thomas Brodie-Sangster | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Thomas_Brodie-Sangster_by_Gage_Skidmore_2.jpg) |
 | Thomas Edison | Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Thomas_Edison2-crop.jpg) |
 | Tiffani Thiessen | greg2600 | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Tiffani_Thiessen_(2018).jpg) |
 | Tiger Woods | The White House from Washington, DC | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tiger_Woods_in_May_2019.jpg) |
@@ -1129,7 +1393,9 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Timothée Chalamet | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63541_(cropped).jpg) |
 | Tina Fey | PhilipRomanoPhoto | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:TinaFey-byPhilipRomano2.jpg) |
 | Tina Turner | HBO | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tina_Turner_Breaks_All_the_Rules.png) |
+| Tinashe | Tiffany Frances | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Tinashe_2020_Vogue_1.jpg) |
 | Tobey Maguire | gdcgraphics | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tobey_Maguire_2014.jpg) |
+| Tom Blyth | AMFM STUDIOS LLC | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Tom_blyth_2022_2.jpg) |
 | Tom Brady | Congressman Charlie Crist | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tom_Brady_2021.png) |
 | Tom Cruise | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg) |
 | Tom Felton | Desmond Herzfelder | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tom_Felton_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg) |
@@ -1140,6 +1406,7 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Tom Jones | Raph_PH | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sir_Tom_Jones_at_The_Queen%27s_Birthday_Party_(cropped-2).jpg) |
 | Tom Selleck | Luis Ochea | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tom_Selleck_at_Los_Angeles_Times_Festival_of_Books_2026_05.jpg) |
 | Tommy Lee Jones | Dick Thomas Johnson from Tokyo, Japan | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tommy_Lee_Jones_2017.jpg) |
+| Tones and I | Fred Gasch (Mr. Rossi) | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tones_and_I_-_Southside_Festival_2022_-_IMG_3984_(cropped).jpg) |
 | Toni Braxton | The Heart Truth | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Toni_Braxton_2013.jpg) |
 | Toni Kroos | https://www.youtube.com/@realmadrid | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Toni_Kroos_Real_Madrid_2021.jpg) |
 | Tony Bennett | Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tony_Bennett_National_Italian_American_Gala.jpg) |
@@ -1149,12 +1416,15 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Topher Grace | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Topher_Grace_2019_by_Glenn_Francis.jpg) |
 | Tori Spelling | Gage Skidmore | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:ToriSpelling2018.jpg) |
 | Tracy McGrady | Keith Allison from Baltimore, USA | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tracy_McGrady_1.jpg) |
+| Travis Scott | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano.jpg) |
 | Trevor Noah | Web Summit Qatar | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Trevor_Noah_(53554114243)_(portrait_crop).jpg) |
 | Triple H | Web Summit | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Triple_H_November_2017.jpg) |
 | Troye Sivan | PURE HONEY | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Troye_Sivan_-_1999_-_Primavera_Sound_Barcelona_-_2024.jpg) |
 | Tupac Shakur | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:2pac_edit_cropped_further.jpg) |
 | Ty Burrell | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Ty_Burrell_3_2014.jpg) |
 | Tyla | SWinxy | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_384_(Tyla_facecrop).jpg) |
+| Tyler James Williams | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tyler_James_Williams_at_Televerse_2026.jpg) |
+| Tyler Posey | John Manard | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tyler_Posey_at_Galaxy_Con_Richmond_(55176418792)_(cropped).jpg) |
 | Tyler, the Creator | Incase from California, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tyler,_The_Creator_(8048745695)_(cropped).jpg) |
 | Tyra Banks | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tyra_Banks_2011.jpg) |
 | Tyrese Gibson | Shaun Dawson from New York, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tyrese_Gibson_(21479937550)_(cropped).jpg) |
@@ -1164,10 +1434,12 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Usher | US Embassy Italy | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Usher_Milan_2026.jpg) |
 | Valentino Rossi | RaúlBlancoRueda | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Valentino_Rossi_2017.jpg) |
 | Vanessa Hudgens | Toglenn | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Vanessa_Hudgens_-_2019_by_Glenn_Francis.jpg) |
+| Vanessa Kirby | Jay Dixit | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Vanessa_Kirby_at_the_2024_Toronto_International_Film_Festival_08_(Cropped).jpg) |
 | Vanna White | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Vanna_White_USMC-10361_(cropped).jpg) |
 | Venus Williams | Tatiana from Moscow, Russia | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Venus_Williams_(14948553428).jpg) |
 | Vera Wang | David Shankbone | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Vera_Wang_2009_portrait_Tribeca.jpg) |
 | Victoria Beckham | Owl Bridge Media | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:VictoriaBeckham2018-2-Crop.jpg) |
+| Victoria Justice | Glenn Francis | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Victoria_Justice_2013.jpg) |
 | Viggo Mortensen | Joost Pauwels | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Viggo_Mortensen_B_(2020).jpg) |
 | Vince Carter | Danny Bollinger | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Vince_Carter_2013-03-25_(1).jpg) |
 | Vince Vaughn | Gage Skidmore | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Vince_Vaughn_in_Los_Angeles,_California_(2015)_-_1.jpg) |
@@ -1186,34 +1458,46 @@ Photos from Wikimedia Commons, used under the licence shown. Each was resized to
 | Whitney Houston | PH2 Mark Kettenhofen | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Whitney_Houston_(cropped3).JPEG) |
 | Whoopi Goldberg | Photographer is Daniel Langer, dlanger on flickr.com. Copyright is held by Danie | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Whoopi_Comic_Relief_cropped.jpg) |
 | Will Ferrell | Eva Rinaldi | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Will_Ferrell_2012.jpg) |
+| Will Poulter | Janeirohy | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Will_Poulter_Sundance_2026.jpg) |
 | Will Smith | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Will_Smith_by_Gage_Skidmore_2.jpg) |
 | Willem Dafoe | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Willem_Dafoe_Cannes_2019.jpg) |
+| William Moseley | Mingle Media TV | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:William_Moseley_2015_TCA_Press_Tour_(cropped).jpg) |
 | William Shatner | Super Festivals from Ft. Lauderdale, USA | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:William_Shatner_Photo_Op_GalaxyCon_Richmond_2026.jpg) |
 | Willie Nelson | Robbiework at English Wikipedia (Original text: Robbiework (talk)) | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Willie_UK2K7_2.JPG) |
+| Willow Smith | JD Sports | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Willow_Smith_October_2024.png) |
+| Winnie Harlow | Owl Bridge Media | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Winnie_Harlow_2018.jpg) |
 | Winona Ryder | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Winona_Ryder-63849.jpg) |
 | Winston Churchill | unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg) |
+| Winston Duke | Gage Skidmore | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Winston_Duke_by_Gage_Skidmore.jpg) |
 | Wiz Khalifa | Rickmunroe01 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Wiz_Khalifa_2023.jpg) |
 | Wladimir Klitschko | Fuzheado | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Klitschko-gesf-2018-7931_(cropped).jpg) |
 | Woody Allen | Georges Biard | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2011.jpg) |
 | Woody Harrelson | Mass Communication Specialist 2nd Class Justin R. Pacheco | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Woody_Harrelson_191020-N-NU281-1028_(cropped).jpg) |
 | Xi Jinping | Presidencia de la República del Ecuador | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Xi_Jinping_on_August_18,_2026_(cropped).jpg) |
+| Xochitl Gomez | The White House | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Xochitl_Gomez_-_2024_(cropped).jpg) |
 | Yao Ming | Keith Allison from Baltimore, USA | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:YaoMingonoffense2.jpg) |
+| Yara Shahidi | ColliderVideo | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Yara_Shahidi_in_2018.png) |
 | Yayoi Kusama | Garry Knight | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_wax_model_at_Louis_Vitton.jpg) |
 | Yo-Yo Ma | Joi Ito | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Yo-Yo_Ma_in_2018_(cropped).jpg) |
+| Yungblud | Moiyeah | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Yungblud_-_Taubertal-Festival_2025_-_DSC5716_(cropped).jpg) |
 | Yuzuru Hanyū | David W. Carmichael | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Hanyu_-_2018_Olympics_(cropped).jpg) |
 | Zac Efron | Eva Rinaldi from Sydney Australia | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Zac_Efron,_Eva_Rinaldi_Photography_(10)_(34732926735).jpg) |
 | Zach Galifianakis | CleftClips from Los Angeles, CA, United States of America | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Zach_Galifianakis_2012_(cropped).jpg) |
 | Zachary Quinto | Sara Komatsu | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zachary_Quinto_at_the_2025_Toronto_International_Film_Festival.jpg) |
+| Zara Larsson | Hellomoto100 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zara_Larsson_Midnight_Sun_European_Tour_(cropped)_(cropped).jpg) |
 | Zayn Malik | First Access Entertainment | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Zayn_Wiki_(cropped).jpg) |
+| Zedd | Mingle Media TV | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Zedd_2014_Divergent_Premiere_(cropped).jpg) |
 | Zendaya | PhilipRomano | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg) |
 | Zhang Ziyi | Dick Thomas Johnson from Tokyo, Japan | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Zhang_Ziyi_the_Jury_President_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013444988)_(cropped).jpg) |
 | Zinedine Zidane | Hadi Abyar | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg) |
 | Zlatan Ibrahimović | Colleen Sturtevant | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg) |
 | Zoe Saldaña | Kevin Payravi | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg) |
+| Zoey Deutch | Cosmopolitan UK | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Zoey_Deutch_at_Golden_Globes_Red_Carpet_2020_(cropped).png) |
 | Zohran Mamdani | Dmitryshein | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b).jpg) |
 | Zooey Deschanel | Kevin Paul | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Zooey_Deschanel_-_Song_Sung_Blue.jpg) |
 | Zoë Kravitz | dvna creative agency: https://www.dvna.fr/ | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Zoe_Kravitz_2020_dvna_studio.jpg) |
 | will.i.am | Aubrey Gemignani | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Will.i.am_in_2018.jpg) |
+| Úrsula Corberó | Harald Krichel | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:%C3%9Arsula_Corber%C3%B3-65339.jpg) |
 | 감우성 | WIP | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:%EA%B0%90%EC%9A%B0%EC%84%B1.png) |
 | 강다니엘 | K-POPIT 케이팝잇 | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:KANG_DANIEL_220719.jpg) |
 | 강동원 | Moritania (안주) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:140802_%EA%B5%B0%EB%8F%84_%EB%B6%80%EC%82%B0_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_%EA%B0%95%EB%8F%99%EC%9B%90.jpg) |

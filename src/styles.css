@@ -1578,9 +1578,14 @@ a.q-credit { text-decoration: none; color: #4a2fc0; font-weight: 650; }
   .q-seg.five button { grid-column: span 2; padding-inline: 8px; }
   .q-seg.five button:nth-child(n+4) { grid-column: span 3; }
 }
+/* the artist list: smaller chips, so the whole list and Start stay close together */
+.q-seg.chips { gap: 7px; }
+.q-seg.chips button { flex: 0 1 auto; min-height: 44px; padding: 8px 12px; font-size: 14px; }
+.q-pick-go { display: grid; gap: 12px; }
 .q-pick-count { margin: 0; font: 650 14px var(--sans); color: var(--q-muted); }
 @media (min-width: 700px) {
   .q-pick { max-width: 620px; width: 100%; margin: 24px auto 0; padding: 30px 28px 26px; gap: 22px; }
   .q-pick-title { font-size: 34px; }
   .q-seg button { min-height: 58px; font-size: 18px; }
+  .q-seg.chips button { min-height: 48px; font-size: 16px; }
 }
