@@ -137,7 +137,8 @@ TROT_TAG_OK = {'나미', '이광조', '박혜성', '정수라', '조용필', '�
 clean_t = lambda r: re.sub(r'\s*[\(\[].*$', '', r.get('trackName', '')).strip()
 first_artist = lambda r: r.get('artistName', '').split(' & ')[0].split(',')[0]
 # odd second copies found in review: a demo, a remix, a live take, a duplicate
-DROP_IDS = {'1441147029', '1445011795', '1569744609', '975964426'}
+DROP_IDS = {'1441147029', '1445011795', '1569744609', '975964426',
+            '290303003', '331060347'}  # last two: adult titles (Sara 2026-12-25)
 songs, seen, by_key, dropped = [], set(), {}, {'explicit': 0, 'country': 0, 'no preview': 0, 'not found': 0, 'duplicate': 0}
 for sid in allid:
     us, kr = info['us'].get(sid), info['kr'].get(sid)
