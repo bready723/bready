@@ -49,13 +49,13 @@ function GlobeArt() {
 
 // Before Who Is This? and Guess the Song: which faces / songs to play with
 const GROUP_LABEL = { face: { mix: 'Mix', kr: 'Korean', world: 'Not Korean' }, song: { mix: 'Mix', kr: 'Korean', world: 'Pop' } }
-const ERA_LABEL = { all: 'All', '80s': '80s–90s', '00s': '2000s', '10s': '2010s–now' }
+const ERA_LABEL = { all: 'All', '80s': '80s–90s', '00s': '2000s', '10s': '2010s', '20s': '2020s–now' }
 
 function Seg({ label, options, value, onChange }) {
   return (
     <div className="q-seg-wrap">
       <p className="q-eyebrow">{label}</p>
-      <div className="q-seg" role="radiogroup" aria-label={label}>
+      <div className={`q-seg${Object.keys(options).length === 5 ? ' five' : ''}`} role="radiogroup" aria-label={label}>
         {Object.entries(options).map(([k, text]) => (
           <button key={k} role="radio" aria-checked={value === k} className={value === k ? 'on' : ''} onClick={() => onChange(k)}>
             {text}

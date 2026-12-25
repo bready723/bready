@@ -342,8 +342,8 @@ describe('choosing the pool', () => {
   ]
   const ids = (l) => l.map((x) => x.id).join('')
   it('puts a song in the period it was a hit', () => {
-    expect([eraOf('1975'), eraOf('1980'), eraOf(1999), eraOf('2000'), eraOf('2009'), eraOf('2010'), eraOf('2025')])
-      .toEqual(['old', '80s', '80s', '00s', '00s', '10s', '10s'])
+    expect([eraOf('1975'), eraOf('1980'), eraOf(1999), eraOf('2000'), eraOf('2009'), eraOf('2010'), eraOf('2019'), eraOf('2020'), eraOf('2026')])
+      .toEqual(['old', '80s', '80s', '00s', '00s', '10s', '10s', '20s', '20s'])
     expect(eraOf('')).toBe(null)
     expect(eraOf(undefined)).toBe(null)
   })
@@ -354,6 +354,7 @@ describe('choosing the pool', () => {
     expect(ids(choosePool(pool, { group: 'mix', era: '80s' }))).toBe('ad')
     expect(ids(choosePool(pool, { group: 'world', era: '00s' }))).toBe('e')
     expect(ids(choosePool(pool, { group: 'kr', era: '10s' }))).toBe('c')
+    expect(ids(choosePool([...pool, { id: 'z', year: '2020' }], { era: '20s' }))).toBe('z')
   })
   it('a mix is drawn half and half; one group plainly', () => {
     expect(pickerFor('mix')).toBe(pickMixed)
@@ -396,6 +397,15 @@ describe('withFavs (half of each song round from the playlist)', () => {
     const r = withFavs(pickMixed)(pool, 20)
     expect(r.filter((x) => x.fav && x.kr)).toHaveLength(5)
     expect(r.filter((x) => !x.fav && x.kr)).toHaveLength(5)
+  })
+  it('in a mix, a small set of Korean favourites is not replayed every game', () => {
+    const old = [...mk(7, { fav: true, kr: true }), ...mk(26, { fav: true }), ...mk(100, { kr: true }), ...mk(100, {})]
+    const r = withFavs(pickMixed)(old, 20)
+    expect(r).toHaveLength(20)
+    expect(r.filter((x) => x.kr)).toHaveLength(10)
+    expect(r.filter((x) => x.fav && x.kr)).toHaveLength(3)
+    expect(withFavs(pickMixed)([...mk(4, { kr: true }), ...mk(40, {})], 20).filter((x) => x.kr)).toHaveLength(4)
+    expect(withFavs(pickMixed)([...mk(40, { kr: true }), ...mk(4, {})], 20)).toHaveLength(20)
   })
   it('fills from the other side when one runs short', () => {
     expect(withFavs(pickRound)([...mk(3, { fav: true }), ...mk(40, {})], 20).filter((x) => x.fav)).toHaveLength(1)

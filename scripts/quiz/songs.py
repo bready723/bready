@@ -56,8 +56,10 @@ missing, kr_wait = [], []
 # songs-charts.csv: Billboard year-end top 12 (1980-2025; top 30 for 2000-2009) and Korea's Circle/Gaon chart
 # number ones (2010-2025), both from Wikipedia; songs-korean-oldies.csv: Korean hits before 2010
 # (no official chart then). Both carry the hit year.
+# songs-more.csv (2026-12-25): more pop for every period (400+ each) from the Billboard year-end
+# top 100 (big stars first), plus hand-picked film songs, teen favourites and recent K-pop.
 def rows():
-    for f in ('songs-classics.csv', 'songs-charts.csv', 'songs-korean-oldies.csv'):
+    for f in ('songs-classics.csv', 'songs-charts.csv', 'songs-korean-oldies.csv', 'songs-more.csv'):
         yield from csv.DictReader(open(os.path.join(HERE, f), encoding='utf-8'))
 def found(sid, row):
     if row.get('year'):
@@ -122,7 +124,8 @@ NOT_KOREAN = {'Lady Gaga', 'Leona Lewis', 'Sting', 'Louis Armstrong', 'Barry Man
               'Kenny Loggins', 'Tom Hanks', 'Frank Sinatra', 'back number', 'Robert Palmer', 'Vangelis', 'Eddie Murphy',
               'Jon Bon Jovi', 'Tiffany', 'The Kid LAROI'}
 # country acts the store files under another genre
-COUNTRY_ARTISTS = {'Morgan Wallen', 'Zach Bryan', 'Ella Langley', 'Cody Johnson', 'Kane Brown x blackbear', 'Chris Stapleton', 'Dolly Parton', 'Whiskey Myers'}
+COUNTRY_ARTISTS = {'Morgan Wallen', 'Zach Bryan', 'Ella Langley', 'Cody Johnson', 'Kane Brown x blackbear', 'Chris Stapleton', 'Dolly Parton', 'Whiskey Myers',
+                   'Rascal Flatts', 'Carrie Underwood', 'Maren Morris', 'Uncle Kracker'}
 POP_OK = {'Taylor Swift'}  # country-pop crossover hits stay
 # Sara 2026-11-25: no 트로트. The store tags trot as 'Trot'/'트로트' but also files most trot
 # singers under K-Pop, so trot singers are listed by name too. Some 80s pop hits carry the
@@ -133,11 +136,14 @@ TROT_SONGS = {('임영웅', '이제 나만 믿어요'), ('임영웅', '별빛 �
 TROT_TAG_OK = {'나미', '이광조', '박혜성', '정수라', '조용필', '김흥국'}
 clean_t = lambda r: re.sub(r'\s*[\(\[].*$', '', r.get('trackName', '')).strip()
 first_artist = lambda r: r.get('artistName', '').split(' & ')[0].split(',')[0]
+# odd second copies found in review: a demo, a remix, a live take, a duplicate
+DROP_IDS = {'1441147029', '1445011795', '1569744609', '975964426'}
 songs, seen, by_key, dropped = [], set(), {}, {'explicit': 0, 'country': 0, 'no preview': 0, 'not found': 0, 'duplicate': 0}
 for sid in allid:
     us, kr = info['us'].get(sid), info['kr'].get(sid)
     base = us or kr
     if not base: dropped['not found'] += 1; continue
+    if sid in DROP_IDS: dropped['duplicate'] += 1; continue
     if base.get('trackExplicitness') == 'explicit': dropped['explicit'] += 1; continue
     # Sara 2026-11-21: no country music
     if ('Country' in (us or {}).get('primaryGenreName', '') + (kr or {}).get('primaryGenreName', '') or first_artist(base) in COUNTRY_ARTISTS) and first_artist(base) not in POP_OK:

@@ -224,7 +224,7 @@ export function playedLabel(at, now = new Date()) {
 // Who Is This? and Guess the Song can be played as a mix, Korean only, or not Korean;
 // songs can also be narrowed to the period they were a hit.
 export const GROUPS = ['mix', 'kr', 'world']
-export const ERAS = ['all', '80s', '00s', '10s']
+export const ERAS = ['all', '80s', '00s', '10s', '20s']
 
 export function eraOf(year) {
   const y = parseInt(year, 10)
@@ -232,7 +232,8 @@ export function eraOf(year) {
   if (y < 1980) return 'old'
   if (y < 2000) return '80s'
   if (y < 2010) return '00s'
-  return '10s'
+  if (y < 2020) return '10s'
+  return '20s'
 }
 
 // `rare` marks faces too little known for the game (kept in the file, never drawn)
@@ -250,8 +251,17 @@ export const pickerFor = (group) => (group === 'mix' ? pickMixed : pickRound)
 // mix stays half Korean. At most a third of the favourites play in one round, so a period
 // with only a few of them (Korean 80s) does not repeat the same songs every game.
 // When the others run short the favourites fill the round.
+// A mix draws its Korean and its other half separately, so that limit holds for each half
+// (2026-12-25: the 7 Korean 80s-90s favourites were coming up in nearly every mix).
 export function withFavs(pick) {
   return (pool, n = ROUND_SIZE, rng = Math.random) => {
+    if (pick === pickMixed) {
+      const kr = pool.filter((x) => x.kr)
+      const world = pool.filter((x) => !x.kr)
+      const nKr = Math.min(kr.length, Math.max(Math.round(n / 2), n - world.length))
+      const draw = withFavs(pickRound)
+      return shuffle([...draw(kr, nKr, rng), ...draw(world, n - nKr, rng)], rng)
+    }
     const favs = pool.filter((x) => x.fav)
     const rest = pool.filter((x) => !x.fav)
     const half = Math.ceil(n / 2)
