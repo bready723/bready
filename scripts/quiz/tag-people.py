@@ -9,6 +9,8 @@ the file). Always played: her original deck (characters), famous one-name stars 
 Wikipedia lookup fails, K-pop groups and their members, and faces added after the scoring.
 Sara (2026-12-25) asked for more non-Korean celebrities under about 45, no athletes, nobody
 removed: young-people.json {id: name} lists the faces below the cut that are played again.
+Later that day she set the size: 500 Korean and 1,100 non-Korean, celebrities rather than
+athletes, so the same file also lists the best-known actors, singers and TV faces added for that.
 """
 import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))

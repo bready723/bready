@@ -1578,9 +1578,13 @@ a.q-credit { text-decoration: none; color: #4a2fc0; font-weight: 650; }
   .q-seg.five button { grid-column: span 2; padding-inline: 8px; }
   .q-seg.five button:nth-child(n+4) { grid-column: span 3; }
 }
-/* the artist list: smaller chips, so the whole list and Start stay close together */
-.q-seg.chips { gap: 7px; }
-.q-seg.chips button { flex: 0 1 auto; min-height: 44px; padding: 8px 12px; font-size: 14px; }
+/* the long lists (artists, ages, work): even columns, so every row fills the line */
+.q-seg.chips { display: grid; gap: 7px; }
+.q-seg.thirds { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.q-seg.four-three { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.q-seg.four-three button { grid-column: span 3; }
+.q-seg.four-three button:nth-child(n+5) { grid-column: span 4; }
+.q-seg.chips button { min-width: 0; min-height: 46px; padding: 5px 4px; font-size: 14px; line-height: 1.15; letter-spacing: -.01em; }
 .q-pick-go { display: grid; gap: 12px; }
 .q-pick-count { margin: 0; font: 650 14px var(--sans); color: var(--q-muted); }
 /* small phones: closer together, so Start stays above the tab bar */
@@ -1588,7 +1592,7 @@ a.q-credit { text-decoration: none; color: #4a2fc0; font-weight: 650; }
   .q-pick { gap: 11px; padding: 16px 18px 14px; margin-top: 0; }
   .q-seg-wrap, .q-pick-go { gap: 6px; }
   .q-seg.chips { gap: 6px; }
-  .q-seg.chips button { min-height: 40px; padding: 6px 11px; }
+  .q-seg.chips button { min-height: 40px; padding: 4px 3px; font-size: 13px; }
 }
 @media (min-width: 700px) {
   .q-pick { max-width: 620px; width: 100%; margin: 24px auto 0; padding: 30px 28px 26px; gap: 22px; }

@@ -531,8 +531,9 @@ describe('faces by age and work, logos by country', () => {
     for (const w of WORKS) expect([w, choosePool(faces, { works: [w] }).length >= ROUND_SIZE]).toEqual([w, true])
     for (const g of ['kr', 'world']) expect(choosePool(logos, { group: g }).length).toBeGreaterThanOrEqual(ROUND_SIZE)
   })
-  it('1,500 faces and 1,500 movies, each once', () => {
-    expect(choosePool(faces).length).toBe(1500)
+  it('500 Korean and 1,100 other faces, 1,500 movies, each once', () => {
+    expect(choosePool(faces, { group: 'kr' }).length).toBe(500)
+    expect(choosePool(faces, { group: 'world' }).length).toBe(1100)
     expect(new Set(movies.map((m) => m.id)).size).toBe(1500)
     expect(choosePool(faces).filter((x) => !x.work)).toEqual([])
   })

@@ -55,6 +55,10 @@ const WORK_LABEL = { all: 'All', screen: 'Actors', music: 'Singers', sport: 'Ath
 const BY_LABEL = { period: 'By period', artist: 'By artist', rap: 'Rap' }
 // shown in English; the songs themselves are listed under the Korean name
 const ARTIST_LABEL = { ...Object.fromEntries(ARTISTS.map((a) => [a, a])), 아이유: 'IU', 뉴진스: 'NewJeans' }
+// two groups that each fill whole rows of three: 21 pop and rap artists, 6 K-pop
+const KPOP = ['BTS', 'BLACKPINK', '아이유', 'BIGBANG', 'TWICE', '뉴진스']
+const artistRow = (kpop) => Object.fromEntries(ARTISTS.filter((a) => KPOP.includes(a) === kpop).map((a) => [a, ARTIST_LABEL[a]]))
+const POP_LABEL = artistRow(false), KPOP_LABEL = artistRow(true)
 const RAP_LABEL = { all: 'All', ...Object.fromEntries(RAP_ERAS.map((e) => [e, ERA_LABEL[e]])) }
 const PICK = {
   face: { title: 'Who Is This?', label: 'Faces', what: 'faces', pool: people, traits: true },
@@ -64,13 +68,13 @@ const PICK = {
 }
 
 // one choice (value is a key), or several at once (value is a list; empty = 'all')
-function Seg({ label, options, value, onChange, small }) {
+function Seg({ label, options, value, onChange, grid }) {
   const multi = Array.isArray(value)
   const on = (k) => (multi ? (value.length ? value.includes(k) : k === 'all') : value === k)
   return (
     <div className="q-seg-wrap">
       <p className="q-eyebrow">{label}</p>
-      <div className={`q-seg${Object.keys(options).length === 5 ? ' five' : ''}${small ? ' chips' : ''}`} role={multi ? 'group' : 'radiogroup'} aria-label={label}>
+      <div className={`q-seg${Object.keys(options).length === 5 ? ' five' : ''}${grid ? ` chips ${grid}` : ''}`} role={multi ? 'group' : 'radiogroup'} aria-label={label}>
         {Object.entries(options).map(([k, text]) => (
           <button key={k} role={multi ? 'checkbox' : 'radio'} aria-checked={on(k)} className={on(k) ? 'on' : ''} onClick={() => onChange(k)}>
             {text}
@@ -105,12 +109,13 @@ function PoolPicker({ kind, onStart, onBack }) {
         <h2 className="q-pick-title">{title}</h2>
         {artists && <Seg label="Play" options={BY_LABEL} value={choice.by} onChange={(by) => set({ by })} />}
         {byArtist && go}
-        {byArtist && <Seg label="Artists · pick one or more" options={ARTIST_LABEL} value={choice.artists} small onChange={(a) => set({ artists: toggleArtist(choice.artists, a) })} />}
+        {byArtist && <Seg label="Pop & rap · pick one or more" options={POP_LABEL} value={choice.artists} grid="thirds" onChange={(a) => set({ artists: toggleArtist(choice.artists, a) })} />}
+        {byArtist && <Seg label="K-pop" options={KPOP_LABEL} value={choice.artists} grid="thirds" onChange={(a) => set({ artists: toggleArtist(choice.artists, a) })} />}
         {rap && <Seg label="Period · pick one or more" options={RAP_LABEL} value={choice.rapEras} onChange={(era) => set({ rapEras: toggleRapEra(choice.rapEras, era) })} />}
         {!byArtist && !rap && <Seg label={label} options={GROUP_LABEL[kind]} value={choice.group} onChange={(group) => set({ group })} />}
         {periods && !byArtist && !rap && <Seg label="Period · pick one or more" options={ERA_LABEL} value={choice.eras} onChange={(era) => set({ eras: toggleEra(choice.eras, era) })} />}
-        {traits && <Seg label="Age · pick one or more" options={AGE_LABEL} value={choice.ages} small onChange={(a) => set({ ages: toggleIn(AGES, choice.ages, a) })} />}
-        {traits && <Seg label="Work · pick one or more" options={WORK_LABEL} value={choice.works} small onChange={(w) => set({ works: toggleIn(WORKS, choice.works, w) })} />}
+        {traits && <Seg label="Age · pick one or more" options={AGE_LABEL} value={choice.ages} grid="thirds" onChange={(a) => set({ ages: toggleIn(AGES, choice.ages, a) })} />}
+        {traits && <Seg label="Work · pick one or more" options={WORK_LABEL} value={choice.works} grid="four-three" onChange={(w) => set({ works: toggleIn(WORKS, choice.works, w) })} />}
         {!byArtist && go}
       </section>
     </main>
