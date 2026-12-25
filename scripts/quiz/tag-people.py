@@ -38,6 +38,9 @@ for kr, top in ((True, KOREAN_TOP), (False, NOT_KOREAN_TOP)):
     ranked = sorted((x for x in people if bool(x.get('kr')) == kr and x['id'] in fame), key=lambda x: -fame[x['id']])
     for x in ranked[top:]:
         if not always(x): x['rare'] = True
+facts = json.load(open(os.path.join(HERE, 'people-facts.json')))  # {id: {born, work}} from Wikidata, checked by hand 2026-12-25
+for x in people:
+    x.pop('born', None); x.pop('work', None); x.update(facts.get(x['id'], {}))
 json.dump(people, open(p_path, 'w'), ensure_ascii=False, indent=0)
 play = [x for x in people if not x.get('rare')]
 k = sum(1 for x in play if x.get('kr'))

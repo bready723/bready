@@ -38,3 +38,19 @@ The song picker SHALL offer "Rap", with the 2000s, 2010s and 2020s as decades, o
 #### Scenario: One decade
 - **WHEN** the player picks Rap and 2010s
 - **THEN** only songs marked rap from 2010-2019 are drawn
+
+### Requirement: Faces by age and work, logos by country
+Who Is This? SHALL offer age groups (under 30, 30s, 40s, 50s, 60+) and work types (actors, singers,
+athletes, TV & online, world figures, characters), several at a time, next to Mix / Korean / Not Korean.
+The Logo Quiz SHALL open with All / Korean / Global and show how many logos will be played.
+
+#### Scenario: Age and work together
+- **WHEN** Under 30 and Singers are picked
+- **THEN** only singers who are under 30 today are played, and characters are left out
+
+### Requirement: Start over during a game
+Every quiz SHALL have a back arrow during play.
+
+#### Scenario: Arrow
+- **WHEN** the arrow is tapped during a game
+- **THEN** the quiz's options appear, or a new round starts in the two country quizzes, and the unfinished game is not scored

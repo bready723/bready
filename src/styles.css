@@ -1583,6 +1583,13 @@ a.q-credit { text-decoration: none; color: #4a2fc0; font-weight: 650; }
 .q-seg.chips button { flex: 0 1 auto; min-height: 44px; padding: 8px 12px; font-size: 14px; }
 .q-pick-go { display: grid; gap: 12px; }
 .q-pick-count { margin: 0; font: 650 14px var(--sans); color: var(--q-muted); }
+/* small phones: closer together, so Start stays above the tab bar */
+@media (max-width: 699px) and (max-height: 700px) {
+  .q-pick { gap: 11px; padding: 16px 18px 14px; margin-top: 0; }
+  .q-seg-wrap, .q-pick-go { gap: 6px; }
+  .q-seg.chips { gap: 6px; }
+  .q-seg.chips button { min-height: 40px; padding: 6px 11px; }
+}
 @media (min-width: 700px) {
   .q-pick { max-width: 620px; width: 100%; margin: 24px auto 0; padding: 30px 28px 26px; gap: 22px; }
   .q-pick-title { font-size: 34px; }

@@ -136,7 +136,7 @@ function Disc({ spinning }) {
   )
 }
 
-export default function FaceGame({ pool, dir = 'quiz', storeKey, kind = 'face', pick = pickRound, seconds, onExit }) {
+export default function FaceGame({ pool, dir = 'quiz', storeKey, kind = 'face', pick = pickRound, seconds, onExit, onBack }) {
   const logo = kind === 'logo', song = kind === 'song'
   const fresh = () => pick(pool, ROUND_SIZE)
   const [s, dispatch] = useReducer(quizReducer, initialState, () => quizReducer(initialState, { type: 'start', round: fresh(), seconds }))
@@ -298,6 +298,7 @@ export default function FaceGame({ pool, dir = 'quiz', storeKey, kind = 'face', 
       <Backdrop />
       <section className="q-play" key="play" ref={play}>
         <div className="q-top">
+          <button className="q-quit" onClick={onBack} aria-label="Back to the start of this quiz">←</button>
           <span className="q-chip strong">{s.index + 1} / {s.round.length}</span>
           <div className="q-progress" aria-hidden="true">
             <i style={{ transform: `scaleX(${s.index / s.round.length})` }} />

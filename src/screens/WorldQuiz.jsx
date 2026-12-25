@@ -20,7 +20,7 @@ const LABEL = { capital: 'capital', flag: 'flag' }
 
 const freshRound = (kind) => makeRound(bank, kind, loadMissed(kind))
 
-export default function WorldQuiz({ kind, onExit }) {
+export default function WorldQuiz({ kind, onExit, onBack }) {
   const [s, dispatch] = useReducer(worldReducer, worldInitial, () => ({ ...worldInitial, round: freshRound(kind) }))
   const q = s.round[s.index]
   const pick = s.picks[s.index]
@@ -161,6 +161,7 @@ export default function WorldQuiz({ kind, onExit }) {
       <Backdrop />
       <section className="w-play" key="play">
         <div className="q-top">
+          <button className="q-quit" onClick={onBack} aria-label="Back to the start of this quiz">←</button>
           <span className="q-chip strong">{s.index + 1} / {s.round.length}</span>
           <div className="q-progress" aria-hidden="true">
             <i style={{ transform: `scaleX(${s.index / s.round.length})` }} />

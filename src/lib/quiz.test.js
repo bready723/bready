@@ -4,9 +4,12 @@ import {
   HISTORY_KEY, LOGO_HISTORY_KEY, renameAll, bestLabel, sampleArt, HISTORY_MAX, loadHistory, addResult, saveHistory, summarize, isNewBest, playedLabel,
   NAME_MAX, DEFAULT_NAME, cleanName, nameOf, recentNames, renameLast, bestRow, loadName, saveName,
   pickMixed, withFavs, subLine, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
-  eraOf, toggleEra, ARTISTS, byArtists, toggleArtist, chooseSongs, RAP_ERAS, toggleRapEra, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
+  eraOf, toggleEra, AGES, WORKS, ageOf, ageGroupOf, toggleIn, ARTISTS, byArtists, toggleArtist, chooseSongs, RAP_ERAS, toggleRapEra, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
 } from './quiz.js'
 import songs from './songs.json'
+import faces from './people.json'
+import logos from './logos.json'
+import movies from './movies.json'
 
 // a tiny deterministic random source: cycles through the given values
 const seq = (...vals) => { let i = 0; return () => vals[i++ % vals.length] }
@@ -384,11 +387,11 @@ describe('choosing the pool', () => {
     expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'period', artists: [], rapEras: [] })
     expect(savePoolChoice('song', { group: 'kr', eras: ['00s'] }, st)).toBe(true)
     expect(loadPoolChoice('song', st)).toMatchObject({ group: 'kr', eras: ['00s'], by: 'period' })
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [], ages: [], works: [] })
     st.setItem('bready.quiz.pool.face', '{"group":"martian","era":"1700s"}')
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [], ages: [], works: [] })
     st.setItem('bready.quiz.pool.face', '{oops')
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [], ages: [], works: [] })
     expect(savePoolChoice('face', {}, null)).toBe(false)
     expect(savePoolChoice('face', {}, { setItem: () => { throw new Error('full') } })).toBe(false)
   })
@@ -461,7 +464,7 @@ describe('songs by artist', () => {
   it('remembers the picked artists and drops unknown names', () => {
     const st = { getItem: () => '{"by":"artist","artists":["Nobody","Drake"]}' }
     expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'artist', artists: ['Drake'], rapEras: [] })
-    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
+    expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [], ages: [], works: [] })
   })
   it('every listed artist can fill a game', () => {
     for (const a of ARTISTS) expect([a, byArtists(songs, [a]).length >= ROUND_SIZE]).toEqual([a, true])
@@ -488,5 +491,49 @@ describe('rap songs', () => {
   it('every decade can fill many games, and none is before 2000', () => {
     for (const e of RAP_ERAS) expect([e, chooseSongs(songs, { by: 'rap', rapEras: [e] }).length >= 80]).toEqual([e, true])
     expect(songs.filter((x) => x.rap && +x.year < 2000)).toEqual([])
+  })
+})
+
+describe('faces by age and work, logos by country', () => {
+  const now = new Date(2026, 11, 25)
+  it('counts birthdays, not just years', () => {
+    expect(ageOf('1996-12-25', now)).toBe(30)
+    expect(ageOf('1996-12-26', now)).toBe(29)
+    expect(ageOf('1996-11-30', now)).toBe(30)
+    expect(ageOf(undefined, now)).toBe(null)
+  })
+  it('sorts ages into groups', () => {
+    const g = (y) => ageGroupOf(`${y}-01-01`, now)
+    expect([2012, 1997, 1996, 1980, 1970, 1966, 1809].map(g)).toEqual(['u30', 'u30', '30s', '40s', '50s', '60s', '60s'])
+    expect(ageGroupOf(undefined, now)).toBe(null)
+  })
+  it('narrows by both at once, and leaves out the ageless when an age is picked', () => {
+    const y = new Date().getFullYear()
+    const list = [{ id: 'a', born: `${y - 25}-01-01`, work: 'music' }, { id: 'b', born: `${y - 25}-01-01`, work: 'screen' }, { id: 'c', work: 'char' }]
+    const ids = (c) => choosePool(list, c).map((x) => x.id).join('')
+    expect(ids({})).toBe('abc')
+    expect(ids({ ages: ['u30'] })).toBe('ab')
+    expect(ids({ ages: ['u30'], works: ['music'] })).toBe('a')
+    expect(ids({ works: ['char', 'screen'] })).toBe('bc')
+  })
+  it('several can be on; all or every one clears', () => {
+    expect(toggleIn(AGES, ['40s'], 'u30')).toEqual(['u30', '40s'])
+    expect(toggleIn(AGES, ['40s'], '40s')).toEqual([])
+    expect(toggleIn(AGES, ['40s'], 'all')).toEqual([])
+    expect(toggleIn(WORKS, WORKS.slice(1), 'screen')).toEqual([])
+  })
+  it('remembers them and drops unknown ones', () => {
+    const st = { getItem: () => '{"ages":["30s","9s"],"works":["tv","spy"]}' }
+    expect(loadPoolChoice('face', st)).toMatchObject({ ages: ['30s'], works: ['tv'] })
+  })
+  it('every single choice can fill a game', () => {
+    for (const a of AGES) expect([a, choosePool(faces, { ages: [a] }).length >= ROUND_SIZE]).toEqual([a, true])
+    for (const w of WORKS) expect([w, choosePool(faces, { works: [w] }).length >= ROUND_SIZE]).toEqual([w, true])
+    for (const g of ['kr', 'world']) expect(choosePool(logos, { group: g }).length).toBeGreaterThanOrEqual(ROUND_SIZE)
+  })
+  it('1,500 faces and 1,500 movies, each once', () => {
+    expect(choosePool(faces).length).toBe(1500)
+    expect(new Set(movies.map((m) => m.id)).size).toBe(1500)
+    expect(choosePool(faces).filter((x) => !x.work)).toEqual([])
   })
 })

@@ -7,7 +7,7 @@ import bank from '../lib/world-bank.json'
 import {
   HISTORY_KEY, LOGO_HISTORY_KEY, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
   loadHistory, bestLabel, sampleArt, photoUrl, ROUND_SIZE,
-  choosePool, pickerFor, pickRound, withFavs, toggleEra, ARTISTS, toggleArtist, RAP_ERAS, toggleRapEra, chooseSongs, loadPoolChoice, savePoolChoice,
+  choosePool, pickerFor, pickRound, withFavs, toggleEra, AGES, WORKS, toggleIn, ARTISTS, toggleArtist, RAP_ERAS, toggleRapEra, chooseSongs, loadPoolChoice, savePoolChoice,
 } from '../lib/quiz.js'
 import { historyKey, flagUrl } from '../lib/world.js'
 import { Backdrop } from '../components/QuizParts.jsx'
@@ -48,13 +48,16 @@ function GlobeArt() {
 }
 
 // Before Who Is This?, Guess the Song and Guess the Movie: what to play with
-const GROUP_LABEL = { face: { mix: 'Mix', kr: 'Korean', world: 'Not Korean' }, song: { mix: 'Mix', kr: 'Korean', world: 'Pop' }, movie: { mix: 'All', kr: 'Korean', world: 'Not Korean' } }
+const GROUP_LABEL = { logo: { mix: 'All', kr: 'Korean', world: 'Global' }, face: { mix: 'Mix', kr: 'Korean', world: 'Not Korean' }, song: { mix: 'Mix', kr: 'Korean', world: 'Pop' }, movie: { mix: 'All', kr: 'Korean', world: 'Not Korean' } }
 const ERA_LABEL = { all: 'All', '80s': '80s–90s', '00s': '2000s', '10s': '2010s', '20s': '2020s–now' }
+const AGE_LABEL = { all: 'All', u30: 'Under 30', '30s': '30s', '40s': '40s', '50s': '50s', '60s': '60+' }
+const WORK_LABEL = { all: 'All', screen: 'Actors', music: 'Singers', sport: 'Athletes', tv: 'TV & online', world: 'World figures', char: 'Characters' }
 const BY_LABEL = { period: 'By period', artist: 'By artist', rap: 'Rap' }
 const ARTIST_LABEL = Object.fromEntries(ARTISTS.map((a) => [a, a]))
 const RAP_LABEL = { all: 'All', ...Object.fromEntries(RAP_ERAS.map((e) => [e, ERA_LABEL[e]])) }
 const PICK = {
-  face: { title: 'Who Is This?', label: 'Faces', what: 'faces', pool: people },
+  face: { title: 'Who Is This?', label: 'Faces', what: 'faces', pool: people, traits: true },
+  logo: { title: 'Logo Quiz', label: 'Logos', what: 'logos', pool: logos },
   song: { title: 'Guess the Song', label: 'Songs', what: 'songs', pool: songs, periods: true, artists: true },
   movie: { title: 'Guess the Movie', label: 'Movies', what: 'movies', pool: movies, periods: true },
 }
@@ -78,12 +81,12 @@ function Seg({ label, options, value, onChange, small }) {
 }
 
 function PoolPicker({ kind, onStart, onBack }) {
-  const { title, label, what, pool, periods, artists } = PICK[kind]
+  const { title, label, what, pool, periods, artists, traits } = PICK[kind]
   const [choice, setChoice] = useState(() => loadPoolChoice(kind))
   const set = (patch) => setChoice((c) => { const next = { ...c, ...patch }; savePoolChoice(kind, next); return next })
   const byArtist = artists && choice.by === 'artist'
   const rap = artists && choice.by === 'rap'
-  const n = artists ? chooseSongs(pool, choice).length : choosePool(pool, periods ? choice : { group: choice.group }).length
+  const n = artists ? chooseSongs(pool, choice).length : choosePool(pool, periods || traits ? choice : { group: choice.group }).length
   // the artist list is taller than a small phone, so there Start sits above it and stays in view
   const go = (
       <div className="q-pick-go">
@@ -105,6 +108,8 @@ function PoolPicker({ kind, onStart, onBack }) {
         {rap && <Seg label="Period · pick one or more" options={RAP_LABEL} value={choice.rapEras} onChange={(era) => set({ rapEras: toggleRapEra(choice.rapEras, era) })} />}
         {!byArtist && !rap && <Seg label={label} options={GROUP_LABEL[kind]} value={choice.group} onChange={(group) => set({ group })} />}
         {periods && !byArtist && !rap && <Seg label="Period · pick one or more" options={ERA_LABEL} value={choice.eras} onChange={(era) => set({ eras: toggleEra(choice.eras, era) })} />}
+        {traits && <Seg label="Age · pick one or more" options={AGE_LABEL} value={choice.ages} small onChange={(a) => set({ ages: toggleIn(AGES, choice.ages, a) })} />}
+        {traits && <Seg label="Work · pick one or more" options={WORK_LABEL} value={choice.works} small onChange={(w) => set({ works: toggleIn(WORKS, choice.works, w) })} />}
         {!byArtist && go}
       </section>
     </main>
@@ -127,6 +132,9 @@ export default function Quiz() {
   const [open, setOpen] = useState(null) // 'face' | 'logo' | 'capital' | 'flag' | 'song' | 'movie' | 'pick-face' | 'pick-song' | 'pick-movie'
   const [choice, setChoice] = useState(null) // the pool picked before a face, song or movie game
   const back = useCallback(() => setOpen(null), [])
+  // the arrow during a game: back to that quiz's options, or a new round where there are none
+  const [run, setRun] = useState(0)
+  const restart = () => { if (PICK[open]) setOpen('pick-' + open); else setRun((n) => n + 1) }
   const root = useRef(null)
   const hub = useRef(null)
   useTilt(root)
@@ -152,18 +160,19 @@ export default function Quiz() {
     )
   }
   if (open === 'face') {
-    const c = { group: choice?.group || 'mix' }
-    return <FaceGame pool={choosePool(people, c)} pick={pickerFor(c.group)} storeKey={HISTORY_KEY} onExit={back} />
+    const c = choice || { group: 'mix' }
+    return <FaceGame onBack={restart} pool={choosePool(people, c)} pick={pickerFor(c.group)} storeKey={HISTORY_KEY} onExit={back} />
   }
-  if (open === 'logo') return <FaceGame pool={logos} dir="logos" storeKey={LOGO_HISTORY_KEY} kind="logo" onExit={back} />
+  // like movies, 'All' logos are drawn plainly, not half Korean
+  if (open === 'logo') return <FaceGame onBack={restart} pool={choosePool(logos, choice || {})} dir="logos" storeKey={LOGO_HISTORY_KEY} kind="logo" onExit={back} />
   if (open === 'song') {
     const c = choice || { group: 'mix' }
     // by artist and rap: a plain draw, so a game is not half favourites or half Korean
-    return <FaceGame pool={chooseSongs(songs, c)} storeKey={SONG_HISTORY_KEY} kind="song" pick={c.by !== 'period' ? pickRound : withFavs(pickerFor(c.group))} seconds={SONG_SECONDS} onExit={back} />
+    return <FaceGame onBack={restart} pool={chooseSongs(songs, c)} storeKey={SONG_HISTORY_KEY} kind="song" pick={c.by !== 'period' ? pickRound : withFavs(pickerFor(c.group))} seconds={SONG_SECONDS} onExit={back} />
   }
   // 'All' movies are drawn plainly, not half Korean like faces and songs
-  if (open === 'movie') return <FaceGame pool={choosePool(movies, choice || {})} pick={pickRound} storeKey={MOVIE_HISTORY_KEY} kind="movie" onExit={back} />
-  if (open === 'capital' || open === 'flag') return <WorldQuiz kind={open} onExit={back} />
+  if (open === 'movie') return <FaceGame onBack={restart} pool={choosePool(movies, choice || {})} pick={pickRound} storeKey={MOVIE_HISTORY_KEY} kind="movie" onExit={back} />
+  if (open === 'capital' || open === 'flag') return <WorldQuiz key={run} onBack={restart} kind={open} onExit={back} />
 
   const tiles = [
     { id: 'face', title: 'Who Is This?', key: HISTORY_KEY, off: !people.length, art: <Stack srcs={art.face} kind="face" /> },

@@ -240,10 +240,35 @@ export function eraOf(year) {
 
 // `rare` marks faces too little known for the game (kept in the file, never drawn)
 // `eras` lists the periods to play; none = every period
-export function choosePool(pool, { group = 'mix', eras = [] } = {}) {
+// Who Is This? can be narrowed by age and by work (Sara, 2026-12-25). The birth date is
+// stored, not the age, so people move up a group on their birthday. Someone who has died
+// counts as the age they would be now. K-pop groups and characters have no age.
+export const AGES = ['u30', '30s', '40s', '50s', '60s']
+export const WORKS = ['screen', 'music', 'sport', 'tv', 'world', 'char']
+export function ageOf(born, now = new Date()) {
+  if (!born) return null
+  const [y, m, d] = born.split('-').map(Number)
+  const before = now.getMonth() + 1 < m || (now.getMonth() + 1 === m && now.getDate() < d)
+  return now.getFullYear() - y - (before ? 1 : 0)
+}
+export function ageGroupOf(born, now) {
+  const age = ageOf(born, now)
+  if (age === null) return null
+  return AGES[Math.min(4, Math.max(0, Math.floor(age / 10) - 2))]
+}
+// tapping one adds it or takes it away; 'all' clears the list, and so does picking every one
+export function toggleIn(all, list, one) {
+  if (one === 'all') return []
+  const next = all.filter((x) => (x === one) !== list.includes(x))
+  return next.length === all.length ? [] : next
+}
+
+export function choosePool(pool, { group = 'mix', eras = [], ages = [], works = [] } = {}) {
   return pool.filter((x) => !x.rare
     && (group === 'mix' || (group === 'kr') === !!x.kr)
-    && (!eras.length || eras.includes(eraOf(x.year))))
+    && (!eras.length || eras.includes(eraOf(x.year)))
+    && (!ages.length || ages.includes(ageGroupOf(x.born)))
+    && (!works.length || works.includes(x.work)))
 }
 
 // tapping a period adds it or takes it away; 'all' clears the list, and so does picking every one
@@ -322,11 +347,13 @@ export function loadPoolChoice(kind, store = defaultStore()) {
     const v = JSON.parse(store?.getItem(poolKey(kind)) || '{}')
     const saved = Array.isArray(v.eras) ? v.eras : [v.era] // before 2026-12-25: one `era`
     const choice = { group: GROUPS.includes(v.group) ? v.group : 'mix', eras: ERAS.filter((e) => saved.includes(e)) }
+    const known = (all, list) => all.filter((x) => Array.isArray(list) && list.includes(x))
+    if (kind === 'face') return { ...choice, ages: known(AGES, v.ages), works: known(WORKS, v.works) }
     if (kind !== 'song') return choice
     const artists = Array.isArray(v.artists) ? v.artists : []
     return { ...choice, by: ['artist', 'rap'].includes(v.by) ? v.by : 'period', artists: ARTISTS.filter((a) => artists.includes(a)), rapEras: RAP_ERAS.filter((e) => Array.isArray(v.rapEras) && v.rapEras.includes(e)) }
   } catch {
-    return kind === 'song' ? { group: 'mix', eras: [], by: 'period', artists: [], rapEras: [] } : { group: 'mix', eras: [] }
+    return kind === 'song' ? { group: 'mix', eras: [], by: 'period', artists: [], rapEras: [] } : { group: 'mix', eras: [], ...(kind === 'face' ? { ages: [], works: [] } : {}) }
   }
 }
 export function savePoolChoice(kind, choice, store = defaultStore()) {
