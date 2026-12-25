@@ -56,7 +56,7 @@ missing, kr_wait = [], []
 # songs-charts.csv: Billboard year-end top 12 (1980-2025; top 30 for 2000-2009) and Korea's Circle/Gaon chart
 # number ones (2010-2025), both from Wikipedia; songs-korean-oldies.csv: Korean hits before 2010
 # (no official chart then). Both carry the hit year.
-# `deep: true` in songs.json = played only in a by-artist game (set by hand 2026-12-25; keep it on a rebuild)
+# `deep: true` in songs.json = played only in artist and rap games; `rap: true` = in the Rap section (both set by hand 2026-12-25; keep them on a rebuild)
 # songs-more.csv (2026-12-25): more pop for every period (400+ each) from the Billboard year-end
 # top 100 (big stars first), plus hand-picked film songs, teen favourites and recent K-pop.
 def rows():

@@ -299,10 +299,20 @@ export function byArtists(songs, artists) {
 
 export const toggleArtist = (list, a) => ARTISTS.filter((x) => (x === a) !== list.includes(x))
 
-// the songs for a choice: by artist, or by Korean / Pop and period.
-// `deep` marks lesser-known songs that only an artist game plays, so mixed rounds stay guessable.
+// Rap (Sara 2026-12-25): songs marked `rap`, from the 2000s on, about 100 for each decade
+export const RAP_ERAS = ['00s', '10s', '20s']
+export const toggleRapEra = (eras, era) => {
+  if (era === 'all') return []
+  const next = RAP_ERAS.filter((e) => (e === era) !== eras.includes(e))
+  return next.length === RAP_ERAS.length ? [] : next
+}
+const rapSongs = (songs, eras) => songs.filter((x) => x.rap && (!eras.length || eras.includes(eraOf(x.year))))
+
+// the songs for a choice: by artist, rap, or by Korean / Pop and period.
+// `deep` marks lesser-known songs that only artist and rap games play, so mixed rounds stay guessable.
 export const chooseSongs = (songs, choice) =>
-  (choice.by === 'artist' ? byArtists(songs, choice.artists || []) : choosePool(songs.filter((x) => !x.deep), choice))
+  (choice.by === 'rap' ? rapSongs(songs, choice.rapEras || [])
+    : choice.by === 'artist' ? byArtists(songs, choice.artists || []) : choosePool(songs.filter((x) => !x.deep), choice))
 
 const poolKey = (kind) => `bready.quiz.pool.${kind}`
 export function loadPoolChoice(kind, store = defaultStore()) {
@@ -312,9 +322,9 @@ export function loadPoolChoice(kind, store = defaultStore()) {
     const choice = { group: GROUPS.includes(v.group) ? v.group : 'mix', eras: ERAS.filter((e) => saved.includes(e)) }
     if (kind !== 'song') return choice
     const artists = Array.isArray(v.artists) ? v.artists : []
-    return { ...choice, by: v.by === 'artist' ? 'artist' : 'period', artists: ARTISTS.filter((a) => artists.includes(a)) }
+    return { ...choice, by: ['artist', 'rap'].includes(v.by) ? v.by : 'period', artists: ARTISTS.filter((a) => artists.includes(a)), rapEras: RAP_ERAS.filter((e) => Array.isArray(v.rapEras) && v.rapEras.includes(e)) }
   } catch {
-    return kind === 'song' ? { group: 'mix', eras: [], by: 'period', artists: [] } : { group: 'mix', eras: [] }
+    return kind === 'song' ? { group: 'mix', eras: [], by: 'period', artists: [], rapEras: [] } : { group: 'mix', eras: [] }
   }
 }
 export function savePoolChoice(kind, choice, store = defaultStore()) {

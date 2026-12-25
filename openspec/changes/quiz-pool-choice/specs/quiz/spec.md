@@ -31,3 +31,10 @@ The song picker SHALL offer "By artist", where one or more artists can be select
 #### Scenario: No artist picked
 - **WHEN** no artist is selected
 - **THEN** Start is disabled and the picker says "Pick an artist to start"
+
+### Requirement: Rap section
+The song picker SHALL offer "Rap", with the 2000s, 2010s and 2020s as decades, one or more at a time. It SHALL use non-explicit versions only and leave out songs unsuitable for a child.
+
+#### Scenario: One decade
+- **WHEN** the player picks Rap and 2010s
+- **THEN** only songs marked rap from 2010-2019 are drawn

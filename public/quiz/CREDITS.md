@@ -2080,6 +2080,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | 7-Eleven | Seven & I Holdings | Public domain | [file page](https://commons.wikimedia.org/wiki/File:7-Eleven_logo_2021.svg) |
 | A&W | A&W Root Beer | Public domain | [file page](https://commons.wikimedia.org/wiki/File:A%26W_Root_Beer_logo.svg) |
 | AC Milan | A.C. Milan Uploaded by Vargklo at en.wikipedia | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg) |
+| AMD | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-amd_(CoreUI_Icons_v1.0.0).svg) |
 | ASICS | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Asics_Logo.svg) |
 | AT&T | AT&T | Public domain | [file page](https://commons.wikimedia.org/wiki/File:AT%26T_logo_2016.svg) |
 | Absolut | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo-absolut.svg) |
@@ -2104,16 +2105,20 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Android | Android | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Android_2023_3D_logo_and_wordmark.svg) |
 | Animal Planet | Animal Planet | Public domain | [file page](https://commons.wikimedia.org/wiki/File:2018_Animal_Planet_logo.svg) |
 | Apple | Apple | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Apple_Music_Logo_(2026).svg) |
+| Apple Podcasts | Apple Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Podcasts_(iOS).svg) |
 | Apple TV | Apple Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Apple_TV_logo.svg) |
 | Applebee's | Applebees Restaurant LLC | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:AB_Brand_Refresh_Logo_R.png) |
 | Aquafina | Aquafina | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Aquafina_Logo.svg) |
 | Arby's | Arby's | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Arby%27s_logo.svg) |
+| Arduino | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-arduino_(CoreUI_Icons_v1.0.0).svg) |
 | Arizona Diamondbacks | Arizona Diamondbacks | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Arizona_Diamondbacks_logo_teal.svg) |
 | Atari | Atari | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Atari_Games_logo.png) |
 | Atlanta Braves | The original uploader was Kalel2007 at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Atlanta_Braves_Insignia.svg) |
+| Atlassian | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-atlassian_(CoreUI_Icons_v1.0.0).svg) |
 | Audi | Strichpunkt / KMS Team | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg) |
 | Avis | Avis | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Avis_logo.svg) |
 | BP | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bp_logo89.svg) |
+| Bank of America | Bank of America | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bank_of_America_logo.svg) |
 | Barbie | Mattel, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Barbie_Logo.svg) |
 | Baskin-Robbins | Baskin-Robbins | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Baskin-Robbins_logo_2022.svg) |
 | Batman | DC Comics | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Batman_yellow_oval_logo_with_DC_copyright.svg) |
@@ -2124,6 +2129,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Bitcoin | Grayliptrot | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bitcoin.svg) |
 | Blizzard | Blizzard Entertainment - Stu Rose | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Blizzard_Entertainment_Logo_2015.svg) |
 | Bluesky | Eric Bailey | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bluesky_Logo.svg) |
+| Bluetooth | Bluetooth SIG | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Bluetooth_Figure_Mark_Logo.svg) |
 | Boeing | Boeing, Richard Burch Eiber | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg) |
 | Booking.com | Booking.com B.V. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Booking.com_Logo.svg) |
 | Borussia Dortmund | Lispir (Lispir) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg) |
@@ -2131,18 +2137,22 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Bose | The original uploader was Vargklo at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bose_logo.svg) |
 | Boston Bruins | Boston Professional Hockey Association, Inc. / NHL Enterprises, L.P. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Boston_Bruins_100th_anniversary_logo.svg) |
 | Boston Red Sox | SixFourThree at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:BostonRedSox_CapLogo.svg) |
+| Brave | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-brave_(CoreUI_Icons_v1.0.0).svg) |
 | Bridgestone | Bridgestone | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bridgestone_logo.svg) |
 | Buffalo Bills | Logo by Stevens Wright, vectorization by Based5290 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Buffalo_Bills_logo_1974-present.svg) |
 | Buick | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Buick_logo_1980.png) |
 | Burberry | Burberry Group Plc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Burberry_02.svg) |
 | Burger King | Burger King | Public domain | [file page](https://commons.wikimedia.org/wiki/File:BurgerKingLogoOld.svg) |
+| CBS | CBS Broadcasting Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:CBS_Eyemark.svg) |
 | CJ | CJ Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:CJ_logo.svg) |
 | CU | BGF리테일 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:CU_BI_(2012).svg) |
 | Cadillac | Cadillac | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cadillac_Logo_2021.svg) |
 | Calvin Klein | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:CK_Calvin_Klein_logo.svg) |
 | Campbell's | Campbell's | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Campbell%27s_2021.svg) |
 | Canon | unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Canon_wordmark.svg) |
+| Capcom | User:JohnnyMrNinja & User:Nessa los | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Capcom_logo_icon.svg) |
 | Carhartt | Carhartt | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg) |
+| Carl's Jr. | ™/®CKE Restaurants Holdings | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Carl%27s_Jr_logo.svg) |
 | Cash App | Square, Inc | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Square_Cash_app_logo.svg) |
 | Castrol | Castrol | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Castrol_logo_2023.svg) |
 | Cathay Pacific | Cathay Pacific | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Ltd._logo.svg) |
@@ -2152,6 +2162,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Cheerios | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cheerios_brand_logo.svg) |
 | Cheetos | Frito-Lay | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cheetos_logo.svg) |
 | Chevrolet | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Chevrolet_simple_logo.svg) |
+| Chevron | Chevron Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Chevron_Logo.svg) |
 | Chicago Bears | Chicago Bears Uploaded by Opertinicy at en.wikipedia | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Chicago_Bears_logo.svg) |
 | Chicago White Sox | Chicago White Sox | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Chicago_White_Sox_logo.svg) |
 | Chick-fil-A | Chick-fil-A | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg) |
@@ -2166,6 +2177,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Cisco | Cisco | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cisco_logo.svg) |
 | Citgo | Citgo | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Citgo_logo.svg) |
 | Citroën | Citroën | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Citroen_2022.svg) |
+| Claude | Usertoop | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Claude-ai-icon.svg) |
 | Cleveland Browns | Moe Epsilon | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cleveland_Browns_B.svg) |
 | Cleveland Guardians | TomahawkBRAWLSVG conversion by Jbarta | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Cleveland_Indians_primary_logo.svg) |
 | Coca-Cola | The Coca-Cola Company | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg) |
@@ -2176,11 +2188,13 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Comedy Central | Comedy Partners - Skydance Corporation, Skydance | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Comedy_Central_2018.svg) |
 | Converse | Converse?; Bernardo Pereira; Quibik | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Converse_logo.svg) |
 | Costco | Costco Wholesale Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Costco_old_logo.svg) |
+| Crunchyroll | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-crunchyroll_(CoreUI_Icons_v1.0.0).svg) |
 | DC Comics | Skydance Corporation, Skydance | Public domain | [file page](https://commons.wikimedia.org/wiki/File:DC_Comics_2024.svg) |
 | DHL | Presumably DHL | Public domain | [file page](https://commons.wikimedia.org/wiki/File:DHL_Logo.svg) |
 | Dairy Queen | Dairy Queen | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dairy_Queen_Bahamas.png) |
 | Dallas Cowboys | Opertinicy | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dallas_Cowboys.svg) |
 | Dasani | Zeebeethedog | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Dasani_(2024).svg) |
+| DeepSeek | Usertoop | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Deepseek-logo-icon.png) |
 | Deezer | Deezer | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Deezer_Icon.svg) |
 | Dell | Brand Union Studio (NY)[1] | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dell_logo_2016.svg) |
 | Delta | Delta Air Lines | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Delta_logo.svg) |
@@ -2192,27 +2206,33 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Disney+ | Disney Enterprises, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Disney%2B_2024.svg) |
 | Docker | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-docker_(CoreUI_Icons_v1.0.0).svg) |
 | Dogecoin | Linux Mint-Y-Icon-Theme: The Linux Mint-Team Moka-Icon-Theme: Sam Hewitt Paper-I | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Linux_Mint-Y-Icons_%E2%80%93_dogecoin.svg) |
+| Dolby | Dolby | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dolby_logo_2019.svg) |
 | Domino's | Domino's Pizza Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Domino%27s_2025.svg) |
 | DoorDash | DoorDash | Public domain | [file page](https://commons.wikimedia.org/wiki/File:DoorDash_Logo.svg) |
 | Dropbox | Dropbox, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dropbox_logo_2017.svg) |
+| Ducati | Original by Ducati Motor HoldingVectorized by ReneeWrites | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ducati_red_logo.svg) |
 | Dunkin' | Basrizal Abdullah | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Dunkin_Donuts.png) |
 | Duolingo | Duolingo, Inc. / Johnson Banks / Fontsmith (Monotype) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Duolingo_logo_(2019).svg) |
 | Dyson | Dyson, Vectorized by Kyle the hacker | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Dyson_logo.svg) |
 | EA (Electronic Arts) | Electronic Arts - Skylight Collective | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Electronic_Arts_2020.svg) |
 | ESPN | ESPN | Public domain | [file page](https://commons.wikimedia.org/wiki/File:ESPN_E_icon.svg) |
 | EVA Air | EVA Air | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_EVA_Air_02.svg) |
+| Emirates | Emirates | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Emirates_logo.svg) |
 | Enterprise | Original: Unknown Vector: Kopiersperre | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Enterprise_Rent-A-Car_Logo.svg) |
 | Epic Games | Epic Games | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Epic_Games_logo.svg) |
 | Ericsson | Original: Ericsson Vectorization: Fishbulb - Powered by PogoBox | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ericsson_(2018).svg) |
 | Ethereum | GitR0n1n | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ethereum-icon-purple.svg) |
+| Etsy | SuperTinyIcons project | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Etsy_-_SuperTinyIcons.svg) |
 | Evernote | User:ZyMOS | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Evernote.svg) |
 | Evian | TeoWing (talk) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Evian_Logo.png) |
 | Expedia | Expedia Group, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Expedia_Logo_2023.svg) |
 | ExxonMobil | The original uploader was KUsam at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Exxon_Mobil_Logo.svg) |
 | FC Barcelona | HAMDANI 72 | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Football_Club_Barcelona_Color_Update.png) |
 | FIFA World Cup | Djuradj Vujcic | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg) |
+| FaceTime | Chabe01 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:FaceTime_iOS.svg) |
 | Facebook | Original: Facebook, Inc. Vector: Tkgd2007 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:F_icon.svg) |
 | Fanta | Paul Nahverkehr | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Fanta_logo_(2018).png) |
+| Fantastic Four | Marvel Comics | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Fantastic_Four_logo.svg) |
 | FedEx | Logo: FedEx File: The original uploader was Tkgd2007 at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:FedEx_Corporation_-_2016_Logo.svg) |
 | Fendi | Fendi | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Fendi_logo.svg) |
 | Ferrari | Ferrari | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg) |
@@ -2222,6 +2242,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Finnair | Finnair Oyj | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Finnair_F_emblem.svg) |
 | Firefox | Mozilla Corporation | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Firefox_logo,_2017.svg) |
 | Fitbit | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Fitbit_logo16.svg) |
+| Flickr | SmugMug, recreated in Inkscape by Philip Terry Graham | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Flickr_dots.svg) |
 | Ford | Ford Motor Company | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ford_logo_flat.svg) |
 | Formula 1 | Liberty Media | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Formula_One_logo.svg) |
 | Fortnite | Epic Games | Public domain | [file page](https://commons.wikimedia.org/wiki/File:FortniteLogo.svg) |
@@ -2238,10 +2259,17 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Givenchy | Paul Barnes | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Givenchy_-_logo_(France,_2003).svg) |
 | Gmail | Google | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Gmail_icon_(2026).svg) |
 | Google | Google LLC | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Nest_logo.svg) |
+| Google Calendar | Google Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_(2020).svg) |
 | Google Chrome | Google | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Chrome_icon_(February_2022).svg) |
+| Google Classroom | Google | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Classroom_Logo.svg) |
 | Google Drive | Google | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Drive_icon_(2026).svg) |
+| Google Gemini | Google LLC | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Gemini_icon_2025.svg) |
 | Google Maps | Google Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Maps_icon_(2026).svg) |
+| Google Meet | Google | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Meet_icon_(2020).svg) |
+| Google Photos | Original: Google Vector: Designism | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Photos_(2025,_no_background).svg) |
+| Google Play | Google | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Google_Play_2022_icon.svg) |
 | Green Bay Packers | This vector image was created with Adobe Illustrator by Daris Bayliss, and then  | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Green_Bay_Packers_logo.svg) |
+| Green Lantern | DHLarson ; eldonisto: Eugenio Hansen, OFS | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Green_lantern.svg) |
 | Gucci | Tsange | Public domain | [file page](https://commons.wikimedia.org/wiki/File:1960s_Gucci_Logo.svg) |
 | Gulf | Gulf Oil | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Gulf_Oil_logo.svg) |
 | H&M | H & M Hennes & Mauritz AB | Public domain | [file page](https://commons.wikimedia.org/wiki/File:H%26M_old_logo.svg) |
@@ -2257,9 +2285,12 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Heineken | Heineken | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Heineken_logo_(1).png) |
 | Heinz | H. J. Heinz Company | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Heinz_logo.svg) |
 | Hertz | Hertz Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hertz_Car_Rental_logo.svg) |
+| History Channel | A&E Networks | Public domain | [file page](https://commons.wikimedia.org/wiki/File:History_(2021).svg) |
+| Holiday Inn | Holiday Inn | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Holiday_Inn_by_IHG_logo.svg) |
 | Honda | Honda Motor Co., Ltd. and its subsidiaries and affiliates. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Honda_auto_logo.svg) |
 | Houston Astros | Houston-Astros-Logo.svg: Houston Astros derivative work: Trlkly | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Houston_Astros_cap_logo.svg) |
 | Hublot | HUBLOT SA | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hublot_logo.svg) |
+| Hugging Face | Victor (Hugging Face Staff) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hf-logo-with-title.svg) |
 | Hulu | Hulu, LLC | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hulu_logo_(2018).svg) |
 | Häagen-Dazs | Häagen-Dazs | Public domain | [file page](https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs_Logo.svg) |
 | IBM | Paul Rand | Public domain | [file page](https://commons.wikimedia.org/wiki/File:IBM_logo.svg) |
@@ -2276,6 +2307,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | JTBC | Enaeq1489 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:JTBC_logo.svg) |
 | Jack Wolfskin | Jack Wolfskin | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Jack_Wolfskin_2022.png) |
 | Jack in the Box | Jack in the Box | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jack_in_the_Box_Logo.svg) |
+| JavaScript | Omed Habib | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Javascript-shield.png) |
 | Jeep | de:Benutzer:Gaspard | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jeep.svg) |
 | Jell-O | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jello_brand_logo.png) |
 | Jollibee | Jolibee Foods Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Jollibee_2011_wordmark.svg) |
@@ -2287,11 +2319,13 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | KIA 타이거즈 | Kia Tigers | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kia_Tigers_insignia.svg) |
 | KLM | 京市 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:KLM_crown_logo.svg) |
 | KT | KT Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:KT_Corp_2D_logo.svg) |
+| KT 위즈 | KT Wiz | Public domain | [file page](https://commons.wikimedia.org/wiki/File:KT_Wiz_insignia.svg) |
 | KTX | KTX | Public domain | [file page](https://commons.wikimedia.org/wiki/File:KTX_logo.svg) |
 | Kansas City Chiefs | Kansas City Chiefs | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kansas_City_Chiefs_logo.svg) |
 | Kansas City Royals | Kansas City Royals | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kansas_City_Royals_Primary_Logo.svg) |
 | Kawasaki | SVG by HHE99 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kawasaki_K_Logo.svg) |
 | Kellogg's | Interbrand | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kellogg%27s-Logo.svg) |
+| Khan Academy | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Khan_Academy_logo_(2018).svg) |
 | Kikkoman | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kikkoman-Logo.svg) |
 | Kinder | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Kinder_(Wortmarke)_logo.svg) |
 | Kit Kat | Anonykitten | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_of_the_KitKat.svg) |
@@ -2301,6 +2335,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Krispy Kreme | Krispy Kreme | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Logo.KrispyKreme.svg) |
 | LATAM | Sao Paolo, Santiago and Madrid offices of Interbrand [1] vector file: Mliu92 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Latam-logo_-v_(Indigo).svg) |
 | LG | LG Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LG_logo_(2014).svg) |
+| LG 트윈스 | LG Twins | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LG_Twins_insignia.svg) |
 | LaLiga | LaLiga | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LaLiga_EA_Sports_2023_Vertical_Logo.svg) |
 | Lacoste | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Lacoste_2026.svg) |
 | Lamborghini | Fuhdge | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Lambologo.png) |
@@ -2316,6 +2351,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Los Angeles Angels | Los Angeles Angels | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Los_Angeles_Angels_logo.svg) |
 | Los Angeles Chargers | Los Angeles Chargers | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Los_Angeles_Chargers_logo.svg) |
 | Los Angeles Dodgers | The original uploader was King of Hearts at English Wikipedia.Converted by me to | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LA_Dodgers.svg) |
+| Lotto | Lotto Sport Italia S.p.A. - upload: Giov.c | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lotto_Sport_Italia_Logo_colors.svg) |
 | Louis Vuitton | Louis Vuitton | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LV_Monogram.svg) |
 | Lufthansa | Lufthansa Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg) |
 | Lululemon | Lululemon Athletica. The original uploader was Esrever at English Wikipedia.. La | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg) |
@@ -2332,6 +2368,8 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Mastodon | SimpleIcon http://www.simpleicon.com/ | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Simpleicons_Interface_mastodon.svg) |
 | Mazda | Mazda | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mazda_logo_2024_(vertical).svg) |
 | McDonald's | ProTheGoodGuy | Public domain | [file page](https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg) |
+| McLaren | https://www.mclaren.com/ | Public domain | [file page](https://commons.wikimedia.org/wiki/File:McLaren_Racing_logo.png) |
+| Medium | A Medium Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Medium_(website)_logo.svg) |
 | Mentos | Perfetti Van Melle | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mentos_logo_(NO_R).svg) |
 | Mercedes-Benz | Mercedes-Benz | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg) |
 | Merriam-Webster | unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:MW_Favicon.svg) |
@@ -2339,11 +2377,19 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Meta | Meta Platforms | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg) |
 | Michelin | Trademarked by Michelin/Registrado por Michelin. Upload by: Spider_pig | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg) |
 | Microsoft | Microsoft Corporation — Jason Wells | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg) |
+| Microsoft Excel | Microsoft Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Microsoft_Office_Excel_(2019%E2%80%932025).svg) |
+| Microsoft Outlook | Microsoft | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Microsoft_Outlook_Icon_(2025%E2%80%93present).svg) |
+| Microsoft Teams | Microsoft | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Microsoft_Office_Teams_(2025%E2%80%93present).svg) |
+| Microsoft Word | Microsoft Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Microsoft_Office_Word_(2019%E2%80%932025).svg) |
+| Midjourney | Original: Unknown authorUnknown author Vector: Aerra Carnicom | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Midjourney_Emblem_%E2%80%94_Discord.svg) |
 | Milka | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Milka_Logo_(crop).svg) |
+| Minecraft | MCGAMER YOUTUBE | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Minecraft-creeper-face.svg) |
 | Minnesota Twins | Minnesota Twins | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Minnesota_Twins_New_Logo.svg) |
 | Mitsubishi | Mitsubishi Motors Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mitsubishi_motors_new_logo.svg) |
+| Mizuno | Original: Mizuno Corporation Vector: Goo16 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:MIZUNO_logo.svg) |
 | Mnet | Mnet | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mnet_logo.svg) |
 | Mobil | The original uploader was Cheeselouise at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mobil_logo.svg) |
+| Montblanc | Original image: Mont Blanc. SVG version: Angelus | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Montblanc_logo.svg) |
 | Montreal Canadiens | Montreal Canadiens | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Montreal_Canadiens.svg) |
 | Motorola | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Motorola-Logo.svg) |
 | Mountain Dew | PepsiCo | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mountain_Dew_2025_logo.svg) |
@@ -2355,6 +2401,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Nespresso | Nespresso | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Monogramme_Nespresso.png) |
 | Nestlé | Société des Produits Nestlé S.A. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nestl%C3%A9_textlogo.svg) |
 | Netflix | TM/®Netflix Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg) |
+| New Balance | New Balance | Public domain | [file page](https://commons.wikimedia.org/wiki/File:New_Balance_logo.svg) |
 | New Orleans Saints | New Orleans Saints | Public domain | [file page](https://commons.wikimedia.org/wiki/File:New_Orleans_Saints_logo.svg) |
 | New York Giants | Opertinicy at en.wikipedia | Public domain | [file page](https://commons.wikimedia.org/wiki/File:New_York_Giants_logo.svg) |
 | New York Mets | The New York Mets | Public domain | [file page](https://commons.wikimedia.org/wiki/File:New_York_Mets_Insignia.svg) |
@@ -2362,8 +2409,10 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Nike | Carolyn Davidson, Nike | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg) |
 | Nikon | Nikon Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nikon_Logo.svg) |
 | Nintendo | Nintendo | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nintendo.svg) |
+| Nintendo Switch | Nintendo Co., Ltd. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nintendo-switch-icon.png) |
 | Nivea | BDF MEXICO SA DE CV | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Brandmark_NIVEA_RGB_600px_transp.png) |
 | Nokia | Nokia Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nokia_wordmark.svg) |
+| Notion | Notion Labs, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Notion-logo.svg) |
 | Nutella | Ferrero | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Nutella.svg) |
 | Oakland Athletics | Oakland Athletics | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Oakland_Athletics_logo.svg) |
 | Oakley | Oakley, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Oakley_logo.svg) |
@@ -2371,22 +2420,28 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Olympics | Antonsusi | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Olympic_Rings_Icon.svg) |
 | Omega | Omega | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Omega_Logo.svg) |
 | On | On AG | Public domain | [file page](https://commons.wikimedia.org/wiki/File:On-cloud-logo-white-background.svg) |
+| OnePlus | OnePlus | Public domain | [file page](https://commons.wikimedia.org/wiki/File:OP_LU_Reg_1L_RGB_red_copy-01.svg) |
 | Opel | Opel | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Opel_logo_2023.svg) |
 | OpenAI | OpenAI | Public domain | [file page](https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg) |
 | Opera | Opera | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Opera_2015_icon.svg) |
 | Oracle | Oracle Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Oracle_logo.svg) |
 | Oreo | Mondelēz International | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Oreo_2026.svg) |
+| PBS | Public Broadcasting Service | Public domain | [file page](https://commons.wikimedia.org/wiki/File:PBS_(2025).png) |
 | Panasonic | Panasonic Holdings Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Panasonic_Group_logo.svg) |
 | Panera | Panera Bread | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Panera_Bread_wordmark.svg) |
 | Papa John's | Papa Johns | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Papa_Johns_logo.svg) |
 | Paralympics | International Paralympic Committee | Public domain | [file page](https://commons.wikimedia.org/wiki/File:IPC_logo_(2019).svg) |
 | Paramount+ | Paramount Global | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Paramount%2B_favicon.svg) |
+| Patreon | Patreon | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Patreon_logomark_2023.svg) |
 | PayPal | PayPal (Original design by Pentagram) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:PayPal_2024_(Icon).svg) |
 | Peacock | NBCUniversal | Public domain | [file page](https://commons.wikimedia.org/wiki/File:NBCUniversal_Peacock_Logo_(2026;_icon).svg) |
+| Peloton | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Peloton_(Unternehmen)_logo.svg) |
 | Pepsi | ™/®PepsiCo, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Pepsi_2023.svg) |
+| Perplexity | Original: Perplexity AI Vector: Alisperic | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Perplexity_AI_logo.svg) |
 | Perrier | The original uploader was Vargklo at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Perrier_logo.svg) |
 | Petronas | Petronas | Public domain | [file page](https://commons.wikimedia.org/wiki/File:PETRONAS-logo.svg) |
 | Peugeot | A.BourgeoisP | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:2021_-_Peugeot_308_III_(C)_-_42.jpg) |
+| Pfizer | Pfizer, Team | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg) |
 | Philadelphia Flyers | Sam Ciccone | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Philadelphia_Flyers.svg) |
 | Philadelphia Phillies | The original uploader was Kalel2007 at English Wikipedia. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Philadelphia_Phillies_Insignia.svg) |
 | Philips | Koninklijke Philips N.V. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Philips_shield_(2013).svg) |
@@ -2408,22 +2463,32 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Pringles | Pringles | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Pringles_logo.png) |
 | Prudential | Prudential do Brasil Seguros de Vida S.A. | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Logo-prudential-do-brasil.png) |
 | Publix | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Publix_Retail_Logo.png) |
+| Python | www.python.org | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg) |
 | Qualcomm | Original: Qualcomm | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Qualcomm-Logo.svg) |
+| Quora | Quora | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Quora_Q_icon_2015.svg) |
+| Raspberry Pi | Liwirya | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Raspberrry_pi_logo.png) |
+| React | Facebook | Public domain | [file page](https://commons.wikimedia.org/wiki/File:React-icon.svg) |
 | Red Bull | Red Bull GmbH | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_of_Red_bull.svg) |
 | Red Cross | International Red Cross and Red Crescent Movement | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Red_Cross,_Red_Crescent,_Red_Crystal_logo.svg) |
 | Reddit | Reddit Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Reddit_wordmark.svg) |
 | Reebok | Reebok | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Reebok_red_logo.svg) |
 | Reese's | The Hershey Company | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Reese%27s_logo.svg) |
+| Repsol | Repsol | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Repsol_2025.svg) |
 | Ritz | Mondelēz International | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ritz_logo_2006.svg) |
 | Rivian | Rivian Automotive | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Rivian_Logo_Mark_Gold.png) |
+| Robinhood | Robinhood Markets | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Robinhood_Markets_logo.png) |
 | Roblox | Roblox Corporation | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Roblox_2022_Logo.png) |
 | Rockstar Games | Take-Two Interativa de | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Rockstar_Games_Logo.svg) |
 | Rolex | Hans Wilsdorf | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_da_Rolex.png) |
 | Rolls-Royce | unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Rolls-Royce_Motor_Cars_logo.svg) |
 | Rubik's Cube | This image was created by me, Booyabazooka | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg) |
+| S-OIL | S-OIL | Public domain | [file page](https://commons.wikimedia.org/wiki/File:S-OIL_Logo.svg) |
 | SBS | Seoul Broadcasting System | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Seoul_Broadcasting_System_logo.svg) |
+| SEAT | Interbrand Studio, per source (1), source (2) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SEAT_S.A._logo.svg) |
 | SK | SK Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SK_logo.svg) |
+| SK텔레콤 | SK Telecom | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SK_Telecom_Logo.svg) |
 | SM 엔터테인먼트 | Original: SM Entertainment Vectorization: Wefk423 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SM_Entertainment_Logo.svg) |
+| SSG 랜더스 | SSG Landers | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SSG_Landers_insignia.png) |
 | Safari | Font Awesome | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Font_Awesome_5_brands_safari.svg) |
 | Salomon | SALOMON S.A.S. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Salomon_logo.svg) |
 | Sam's Club | Walmart | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Sam%27s_Club_2026_(symbol).svg) |
@@ -2439,6 +2504,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Shopify | [[:w:/]] | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Shopify_logo_2018.svg) |
 | Siemens | Siemens AG. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Siemens_AG_logo.svg) |
 | Signal | Signal Technology Foundation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Signal-Lockup-Ultramarine_(2024).svg) |
+| Siri | Apple Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_Apple_Siri_iOS_2024.svg) |
 | Skechers | SKECHERS | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SKECHERS_logo.png) |
 | Skype | Skype Technologies | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Skype_logo_(2019%E2%80%93present).svg) |
 | Slack | Slack Technologies | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Slack_Technologies_Logo.svg) |
@@ -2475,6 +2541,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Tesla | Tesla | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg) |
 | Texaco | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Texacologo.svg) |
 | Thai Airways | Thai Airways | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Thai_Airways_logo.svg) |
+| The Flash | Unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:The_flash_classic_logo_whiteback.png) |
 | The Home Depot | The Hone Depot | Public domain | [file page](https://commons.wikimedia.org/wiki/File:The_Home_Depot_logo_(Quebec).svg) |
 | The North Face | VF Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:The_North_Face_logo.svg) |
 | Threads | Meta Platforms, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Threads_2026_logo.svg) |
@@ -2491,10 +2558,13 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Trello | CoreUI | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Cib-trello_(CoreUI_Icons_v1.0.0).svg) |
 | Tripadvisor | Tripadvisor / Koto | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tripadvisor_2025_Logo.svg) |
 | Tropicana | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tropicana_brand_logo.svg) |
+| Tumblr | Tumblr, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tumblr_icon.png) |
 | Turkish Airlines | Turkish Airlines | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Turkish_Airlines_logo_2019_compact.svg) |
 | Twitch | Twitch Interactive, Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Twitch_Glitch_Logo_Purple.svg) |
 | Twix | Mars | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Twix_logo_2025.svg) |
 | UBS | UBS | Public domain | [file page](https://commons.wikimedia.org/wiki/File:UBS_Logo.png) |
+| UNICEF | United Nations | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_of_UNICEF_(cropped).svg) |
+| USB | Hksikk | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:USB_icon.png) |
 | USPS | United States Postal Service | Public domain | [file page](https://commons.wikimedia.org/wiki/File:USPS_-_Eagle_Icon.svg) |
 | Uber | Uber Technologies Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Uber_App_Icon.svg) |
 | Ubisoft | Ubisoft | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ubisoft_logo.svg) |
@@ -2509,6 +2579,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Verizon | Verizon Communications, Turner Duckworth | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Verizon_2024.svg) |
 | Versace | Viceryion | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Versace-3.svg) |
 | Vespa | Piaggio | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Vespa-logo.svg) |
+| Viber | Viber Media S.à r.l. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Viber_icon.svg) |
 | Visa | Visa Inc., Nikon1803, Gameposo, and Tokyoship | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Visa_Inc._logo_(2021%E2%80%93present).svg) |
 | Vodafone | Vodafone Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Vodafone_logo_2017.svg) |
 | Volcom | FireDragonValo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Volcom_Circle_Stone.svg) |
@@ -2523,10 +2594,14 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Wendy's | Wendy's | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Wendy%27s_logo_black.jpg) |
 | Whataburger | Whataburger | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Whataburger_logo.svg) |
 | WhatsApp | WhatsApp | Public domain | [file page](https://commons.wikimedia.org/wiki/File:WhatsApp_Logo_green.svg) |
+| Wi-Fi | Canopus49 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:WIFI_icon.svg) |
 | Wikipedia | Version 1 by Nohat (concept by Paullusmagnus); Wikimedia. | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg) |
 | Windows | Original work: Microsoft Corporation Windows 11 logo.svg: Multiple editors; see  | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Windows_logo_and_wordmark_-_2021.svg) |
+| Wonder Woman | Unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Wonder_woman_golden_logo.png) |
+| WordPress | wordpress.org | Public domain | [file page](https://commons.wikimedia.org/wiki/File:WordPress_W_Mark.svg) |
 | World Health Organization | Font: Adrian Frutiger Logotype: The World Health Organization | Public domain | [file page](https://commons.wikimedia.org/wiki/File:World_Health_Organization_emblem_(cropped).svg) |
 | X (Twitter) | Sawyer Merritt on Twitter | Public domain | [file page](https://commons.wikimedia.org/wiki/File:X_logo_2023.svg) |
+| X-Men | Marvel Comics | Public domain | [file page](https://commons.wikimedia.org/wiki/File:X_symbol_from_X-Men_logo.svg) |
 | Xbox | Microsoft Corporation. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Xbox_Logo.svg) |
 | Xerox | Xerox Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Xerox_logo.svg) |
 | Xfinity | Xfinity | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Xfinity_2025.svg) |
@@ -2536,11 +2611,14 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | Yakult | Yakult | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Yakult-Logo.svg) |
 | Yamaha | Yamaha | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Yamaha_Motor_Co_logo.svg) |
 | YouTube | Original: YouTube Vector: Jarould | Public domain | [file page](https://commons.wikimedia.org/wiki/File:YouTube_dark_logo_2017.svg) |
+| YouTube Music | YouTube | Public domain | [file page](https://commons.wikimedia.org/wiki/File:YouTube_Music_icon_2024.svg) |
 | Zara | Vector version: Anonymous contributor at brandsoftheworld.com Original: Zara | Public domain | [file page](https://commons.wikimedia.org/wiki/File:ZARA.svg) |
 | Zillow | Zillow | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Zillow_2024.svg) |
 | Zoom | Zoom Video Communications | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Zoom_Communications_Logo.svg) |
 | eBay | Lippincott Studio/Adrian Frutiger (typeface). | Public domain | [file page](https://commons.wikimedia.org/wiki/File:EBay_logo.svg) |
+| iMessage | Apple Inc. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:IMessage_logo_(Apple_Inc.).png) |
 | tvN | Stöger Florian D. M. | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_tvN.svg) |
+| Škoda | Skoda Auto | Public domain | [file page](https://commons.wikimedia.org/wiki/File:%C5%A0koda_nieuw.png) |
 | 기아 | Kia Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:KIA_logo3.svg) |
 | 네이버 | Gapo | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Naver_logo_initial.svg) |
 | 넥슨 | Nexon Corporation | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Nexon.svg) |
@@ -2548,6 +2626,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | 대한항공 | Korean Air (designed by Lippincott) | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Korean_Air_2025.svg) |
 | 두산 베어스 | Doosan Bears | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Doosan_Bears_insignia.svg) |
 | 롯데 | Lotte Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lotte_%22Value_Line%22_logo.svg) |
+| 롯데 자이언츠 | Lotte Giants | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lotte_Giants_insignia.svg) |
 | 르노 | Renault | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Renault_2021.svg) |
 | 빙그레 | (주)빙그레 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Binggrae_logo_(Korean).svg) |
 | 삼성 | Samsung | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg) |
@@ -2557,6 +2636,7 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | 신세계 | Shinsegae Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Shinsegae_logo.svg) |
 | 신한은행 | Shinhan Bank | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Shinhan_Bank_Logo_(ENG).svg) |
 | 쌍용자동차 | Unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Ssangyong_company_logo.svg) |
+| 아시아나항공 | Asiana Airlines | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg) |
 | 엔씨소프트 | NCSOFT | Public domain | [file page](https://commons.wikimedia.org/wiki/File:NCSOFT_logo.svg) |
 | 우리은행 | Original: Woori Bank Vector: Nahian | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Logo_of_Woori_Bank.svg) |
 | 이마트 | E-Mart | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Emart_Logo.svg) |
@@ -2570,7 +2650,10 @@ Logos from Wikimedia Commons, used under the licence shown; the brands are trade
 | 포스코 | Unknown authorUnknown author | Public domain | [file page](https://commons.wikimedia.org/wiki/File:POSCO_logo.svg) |
 | 핑크퐁 | Pinkfong | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Pinkfong_logo.svg) |
 | 하나은행 | Hana Bank | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hana_Bank_Logo_(eng).svg) |
+| 한국은행 | Bank of Korea | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo.svg) |
+| 한국전력 | Kepco123 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Kepco_logo_ko-en.svg) |
 | 한화 | Hanwha Group | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hanwha_logo.svg) |
+| 현대오일뱅크 | Hyundai Oilbank | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hyundai_Oilbank_Logo.svg) |
 | 현대자동차 | Hyundai Motor Company | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg) |
 | 홈플러스 | by the Homeplus Co., Ltd | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Homeplus_BI.png) |
 

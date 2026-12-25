@@ -7,7 +7,7 @@ import bank from '../lib/world-bank.json'
 import {
   HISTORY_KEY, LOGO_HISTORY_KEY, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
   loadHistory, bestLabel, sampleArt, photoUrl, ROUND_SIZE,
-  choosePool, pickerFor, pickRound, withFavs, toggleEra, ARTISTS, toggleArtist, chooseSongs, loadPoolChoice, savePoolChoice,
+  choosePool, pickerFor, pickRound, withFavs, toggleEra, ARTISTS, toggleArtist, RAP_ERAS, toggleRapEra, chooseSongs, loadPoolChoice, savePoolChoice,
 } from '../lib/quiz.js'
 import { historyKey, flagUrl } from '../lib/world.js'
 import { Backdrop } from '../components/QuizParts.jsx'
@@ -50,8 +50,9 @@ function GlobeArt() {
 // Before Who Is This?, Guess the Song and Guess the Movie: what to play with
 const GROUP_LABEL = { face: { mix: 'Mix', kr: 'Korean', world: 'Not Korean' }, song: { mix: 'Mix', kr: 'Korean', world: 'Pop' }, movie: { mix: 'All', kr: 'Korean', world: 'Not Korean' } }
 const ERA_LABEL = { all: 'All', '80s': '80s–90s', '00s': '2000s', '10s': '2010s', '20s': '2020s–now' }
-const BY_LABEL = { period: 'By period', artist: 'By artist' }
+const BY_LABEL = { period: 'By period', artist: 'By artist', rap: 'Rap' }
 const ARTIST_LABEL = Object.fromEntries(ARTISTS.map((a) => [a, a]))
+const RAP_LABEL = { all: 'All', ...Object.fromEntries(RAP_ERAS.map((e) => [e, ERA_LABEL[e]])) }
 const PICK = {
   face: { title: 'Who Is This?', label: 'Faces', what: 'faces', pool: people },
   song: { title: 'Guess the Song', label: 'Songs', what: 'songs', pool: songs, periods: true, artists: true },
@@ -81,6 +82,7 @@ function PoolPicker({ kind, onStart, onBack }) {
   const [choice, setChoice] = useState(() => loadPoolChoice(kind))
   const set = (patch) => setChoice((c) => { const next = { ...c, ...patch }; savePoolChoice(kind, next); return next })
   const byArtist = artists && choice.by === 'artist'
+  const rap = artists && choice.by === 'rap'
   const n = artists ? chooseSongs(pool, choice).length : choosePool(pool, periods ? choice : { group: choice.group }).length
   // the artist list is taller than a small phone, so there Start sits above it and stays in view
   const go = (
@@ -100,8 +102,9 @@ function PoolPicker({ kind, onStart, onBack }) {
         {artists && <Seg label="Play" options={BY_LABEL} value={choice.by} onChange={(by) => set({ by })} />}
         {byArtist && go}
         {byArtist && <Seg label="Artists · pick one or more" options={ARTIST_LABEL} value={choice.artists} small onChange={(a) => set({ artists: toggleArtist(choice.artists, a) })} />}
-        {!byArtist && <Seg label={label} options={GROUP_LABEL[kind]} value={choice.group} onChange={(group) => set({ group })} />}
-        {periods && !byArtist && <Seg label="Period · pick one or more" options={ERA_LABEL} value={choice.eras} onChange={(era) => set({ eras: toggleEra(choice.eras, era) })} />}
+        {rap && <Seg label="Period · pick one or more" options={RAP_LABEL} value={choice.rapEras} onChange={(era) => set({ rapEras: toggleRapEra(choice.rapEras, era) })} />}
+        {!byArtist && !rap && <Seg label={label} options={GROUP_LABEL[kind]} value={choice.group} onChange={(group) => set({ group })} />}
+        {periods && !byArtist && !rap && <Seg label="Period · pick one or more" options={ERA_LABEL} value={choice.eras} onChange={(era) => set({ eras: toggleEra(choice.eras, era) })} />}
         {!byArtist && go}
       </section>
     </main>
@@ -155,8 +158,8 @@ export default function Quiz() {
   if (open === 'logo') return <FaceGame pool={logos} dir="logos" storeKey={LOGO_HISTORY_KEY} kind="logo" onExit={back} />
   if (open === 'song') {
     const c = choice || { group: 'mix' }
-    // by artist: a plain draw, so a game is not half favourites or half Korean
-    return <FaceGame pool={chooseSongs(songs, c)} storeKey={SONG_HISTORY_KEY} kind="song" pick={c.by === 'artist' ? pickRound : withFavs(pickerFor(c.group))} seconds={SONG_SECONDS} onExit={back} />
+    // by artist and rap: a plain draw, so a game is not half favourites or half Korean
+    return <FaceGame pool={chooseSongs(songs, c)} storeKey={SONG_HISTORY_KEY} kind="song" pick={c.by !== 'period' ? pickRound : withFavs(pickerFor(c.group))} seconds={SONG_SECONDS} onExit={back} />
   }
   // 'All' movies are drawn plainly, not half Korean like faces and songs
   if (open === 'movie') return <FaceGame pool={choosePool(movies, choice || {})} pick={pickRound} storeKey={MOVIE_HISTORY_KEY} kind="movie" onExit={back} />

@@ -4,7 +4,7 @@ import {
   HISTORY_KEY, LOGO_HISTORY_KEY, renameAll, bestLabel, sampleArt, HISTORY_MAX, loadHistory, addResult, saveHistory, summarize, isNewBest, playedLabel,
   NAME_MAX, DEFAULT_NAME, cleanName, nameOf, recentNames, renameLast, bestRow, loadName, saveName,
   pickMixed, withFavs, subLine, SONG_HISTORY_KEY, MOVIE_HISTORY_KEY, SONG_SECONDS,
-  eraOf, toggleEra, ARTISTS, byArtists, toggleArtist, chooseSongs, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
+  eraOf, toggleEra, ARTISTS, byArtists, toggleArtist, chooseSongs, RAP_ERAS, toggleRapEra, choosePool, pickerFor, loadPoolChoice, savePoolChoice,
 } from './quiz.js'
 import songs from './songs.json'
 
@@ -381,7 +381,7 @@ describe('choosing the pool', () => {
   it('remembers the last choice per game and survives bad data', () => {
     const m = new Map()
     const st = { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) }
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'period', artists: [] })
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'period', artists: [], rapEras: [] })
     expect(savePoolChoice('song', { group: 'kr', eras: ['00s'] }, st)).toBe(true)
     expect(loadPoolChoice('song', st)).toMatchObject({ group: 'kr', eras: ['00s'], by: 'period' })
     expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
@@ -460,10 +460,33 @@ describe('songs by artist', () => {
   })
   it('remembers the picked artists and drops unknown names', () => {
     const st = { getItem: () => '{"by":"artist","artists":["Nobody","Drake"]}' }
-    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'artist', artists: ['Drake'] })
+    expect(loadPoolChoice('song', st)).toEqual({ group: 'mix', eras: [], by: 'artist', artists: ['Drake'], rapEras: [] })
     expect(loadPoolChoice('face', st)).toEqual({ group: 'mix', eras: [] })
   })
   it('every listed artist can fill a game', () => {
     for (const a of ARTISTS) expect([a, byArtists(songs, [a]).length >= ROUND_SIZE]).toEqual([a, true])
+  })
+})
+
+describe('rap songs', () => {
+  const list = [{ id: 'a', rap: true, year: '2004' }, { id: 'b', rap: true, year: '2015' }, { id: 'c', rap: true, year: '2024' }, { id: 'd', year: '2004' }]
+  const ids = (rapEras) => chooseSongs(list, { by: 'rap', rapEras }).map((x) => x.id).join('')
+  it('plays only rap, from the picked decades', () => {
+    expect(ids([])).toBe('abc')
+    expect(ids(['00s', '20s'])).toBe('ac')
+    expect(chooseSongs(list, { by: 'rap' })).toHaveLength(3)
+  })
+  it('several decades can be picked; all three is the same as All', () => {
+    expect(toggleRapEra([], '10s')).toEqual(['10s'])
+    expect(toggleRapEra(['10s', '20s'], '00s')).toEqual([])
+    expect(toggleRapEra(['10s'], 'all')).toEqual([])
+  })
+  it('remembers the picked decades', () => {
+    const st = { getItem: () => '{"by":"rap","rapEras":["20s","80s"]}' }
+    expect(loadPoolChoice('song', st)).toMatchObject({ by: 'rap', rapEras: ['20s'] })
+  })
+  it('every decade can fill many games, and none is before 2000', () => {
+    for (const e of RAP_ERAS) expect([e, chooseSongs(songs, { by: 'rap', rapEras: [e] }).length >= 80]).toEqual([e, true])
+    expect(songs.filter((x) => x.rap && +x.year < 2000)).toEqual([])
   })
 })

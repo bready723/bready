@@ -4604,5 +4604,771 @@
 "credit": "Unknown authorUnknown author",
 "license": "Public domain",
 "url": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_2022_logo.svg"
+},
+{
+"id": "lq49740",
+"name": "Minecraft",
+"file": "lq49740.png",
+"source": "commons",
+"credit": "MCGAMER YOUTUBE",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Minecraft-creeper-face.svg"
+},
+{
+"id": "lq128452",
+"name": "X-Men",
+"file": "lq128452.png",
+"source": "commons",
+"credit": "Marvel Comics",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:X_symbol_from_X-Men_logo.svg"
+},
+{
+"id": "lq152098",
+"name": "Fantastic Four",
+"file": "lq152098.png",
+"source": "commons",
+"credit": "Marvel Comics",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Fantastic_Four_logo.svg",
+"alt": "The Fantastic Four"
+},
+{
+"id": "lq338430",
+"name": "Wonder Woman",
+"file": "lq338430.png",
+"source": "commons",
+"credit": "Unknown",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Wonder_woman_golden_logo.png"
+},
+{
+"id": "lq180784",
+"name": "The Flash",
+"file": "lq180784.png",
+"source": "commons",
+"credit": "Unknown",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:The_flash_classic_logo_whiteback.png",
+"alt": "Flash"
+},
+{
+"id": "lq32884",
+"name": "Green Lantern",
+"file": "lq32884.png",
+"source": "commons",
+"credit": "DHLarson ; eldonisto: Eugenio Hansen, OFS",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Green_lantern.svg"
+},
+{
+"id": "lq740308",
+"name": "UNICEF",
+"file": "lq740308.png",
+"source": "commons",
+"credit": "United Nations",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Logo_of_UNICEF_(cropped).svg"
+},
+{
+"id": "lq39531",
+"name": "Bluetooth",
+"file": "lq39531.png",
+"source": "commons",
+"credit": "Bluetooth SIG",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Bluetooth_Figure_Mark_Logo.svg"
+},
+{
+"id": "lq29643",
+"name": "Wi-Fi",
+"file": "lq29643.png",
+"source": "commons",
+"credit": "Canopus49",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:WIFI_icon.svg"
+},
+{
+"id": "lq42378",
+"name": "USB",
+"file": "lq42378.png",
+"source": "commons",
+"credit": "Hksikk",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:USB_icon.png"
+},
+{
+"id": "lq60747998",
+"name": "Notion",
+"file": "lq60747998.png",
+"source": "commons",
+"credit": "Notion Labs, Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Notion-logo.svg"
+},
+{
+"id": "lq118876059",
+"name": "Claude",
+"file": "lq118876059.png",
+"source": "commons",
+"credit": "Usertoop",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Claude-ai-icon.svg"
+},
+{
+"id": "lq124333951",
+"name": "Perplexity",
+"file": "lq124333951.png",
+"source": "commons",
+"credit": "Original: Perplexity AI Vector: Alisperic",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Perplexity_AI_logo.svg",
+"alt": "Perplexity AI"
+},
+{
+"id": "lq113070628",
+"name": "Midjourney",
+"file": "lq113070628.png",
+"source": "commons",
+"credit": "Original: Unknown authorUnknown author Vector: Aerra Carnicom",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Midjourney_Emblem_%E2%80%94_Discord.svg"
+},
+{
+"id": "lq28406404",
+"name": "Microsoft Teams",
+"file": "lq28406404.png",
+"source": "commons",
+"credit": "Microsoft",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Teams_(2025%E2%80%93present).svg"
+},
+{
+"id": "lq11261",
+"name": "Microsoft Word",
+"file": "lq11261.png",
+"source": "commons",
+"credit": "Microsoft Corporation",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Word_(2019%E2%80%932025).svg"
+},
+{
+"id": "lq11272",
+"name": "Microsoft Excel",
+"file": "lq11272.png",
+"source": "commons",
+"credit": "Microsoft Corporation",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Excel_(2019%E2%80%932025).svg"
+},
+{
+"id": "lq80911",
+"name": "Microsoft Outlook",
+"file": "lq80911.png",
+"source": "commons",
+"credit": "Microsoft",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Microsoft_Outlook_Icon_(2025%E2%80%93present).svg"
+},
+{
+"id": "lq20007086",
+"name": "Google Photos",
+"file": "lq20007086.png",
+"source": "commons",
+"credit": "Original: Google Vector: Designism",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Google_Photos_(2025,_no_background).svg"
+},
+{
+"id": "lq56669074",
+"name": "Google Meet",
+"file": "lq56669074.png",
+"source": "commons",
+"credit": "Google",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Google_Meet_icon_(2020).svg"
+},
+{
+"id": "lq223563",
+"name": "Google Calendar",
+"file": "lq223563.png",
+"source": "commons",
+"credit": "Google Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_(2020).svg"
+},
+{
+"id": "lq79576",
+"name": "Google Play",
+"file": "lq79576.png",
+"source": "commons",
+"credit": "Google",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Google_Play_2022_icon.svg"
+},
+{
+"id": "lq16927658",
+"name": "Google Classroom",
+"file": "lq16927658.png",
+"source": "commons",
+"credit": "Google",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Google_Classroom_Logo.svg"
+},
+{
+"id": "lq290267",
+"name": "iMessage",
+"file": "lq290267.png",
+"source": "commons",
+"credit": "Apple Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:IMessage_logo_(Apple_Inc.).png"
+},
+{
+"id": "lq648357",
+"name": "FaceTime",
+"file": "lq648357.png",
+"source": "commons",
+"credit": "Chabe01",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:FaceTime_iOS.svg"
+},
+{
+"id": "lq582159",
+"name": "Siri",
+"file": "lq582159.png",
+"source": "commons",
+"credit": "Apple Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Logo_Apple_Siri_iOS_2024.svg"
+},
+{
+"id": "lq70058728",
+"name": "Apple Podcasts",
+"file": "lq70058728.png",
+"source": "commons",
+"credit": "Apple Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Podcasts_(iOS).svg"
+},
+{
+"id": "lq28404534",
+"name": "YouTube Music",
+"file": "lq28404534.png",
+"source": "commons",
+"credit": "YouTube",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:YouTube_Music_icon_2024.svg"
+},
+{
+"id": "lq332707",
+"name": "Viber",
+"file": "lq332707.png",
+"source": "commons",
+"credit": "Viber Media S.à r.l.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Viber_icon.svg"
+},
+{
+"id": "lq103204",
+"name": "Flickr",
+"file": "lq103204.png",
+"source": "commons",
+"credit": "SmugMug, recreated in Inkscape by Philip Terry Graham",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Flickr_dots.svg"
+},
+{
+"id": "lq16186120",
+"name": "Medium",
+"file": "lq16186120.png",
+"source": "commons",
+"credit": "A Medium Corporation",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Medium_(website)_logo.svg"
+},
+{
+"id": "lq51711",
+"name": "Quora",
+"file": "lq51711.png",
+"source": "commons",
+"credit": "Quora",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Quora_Q_icon_2015.svg"
+},
+{
+"id": "lq15861362",
+"name": "Patreon",
+"file": "lq15861362.png",
+"source": "commons",
+"credit": "Patreon",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Patreon_logomark_2023.svg"
+},
+{
+"id": "lq18155123",
+"name": "Robinhood",
+"file": "lq18155123.png",
+"source": "commons",
+"credit": "Robinhood Markets",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Robinhood_Markets_logo.png"
+},
+{
+"id": "lq131577453",
+"name": "DeepSeek",
+"file": "lq131577453.png",
+"source": "commons",
+"credit": "Usertoop",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Deepseek-logo-icon.png"
+},
+{
+"id": "lq108943604",
+"name": "Hugging Face",
+"file": "lq108943604.png",
+"source": "commons",
+"credit": "Victor (Hugging Face Staff)",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Hf-logo-with-title.svg"
+},
+{
+"id": "lq28865",
+"name": "Python",
+"file": "lq28865.png",
+"source": "commons",
+"credit": "www.python.org",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg"
+},
+{
+"id": "lq19399674",
+"name": "React",
+"file": "lq19399674.png",
+"source": "commons",
+"credit": "Facebook",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:React-icon.svg"
+},
+{
+"id": "lq245",
+"name": "Raspberry Pi",
+"file": "lq245.png",
+"source": "commons",
+"credit": "Liwirya",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Raspberrry_pi_logo.png"
+},
+{
+"id": "lq175957",
+"name": "Arduino",
+"file": "lq175957.png",
+"source": "commons",
+"credit": "CoreUI",
+"license": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cib-arduino_(CoreUI_Icons_v1.0.0).svg"
+},
+{
+"id": "lq22906900",
+"name": "Brave",
+"file": "lq22906900.png",
+"source": "commons",
+"credit": "CoreUI",
+"license": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cib-brave_(CoreUI_Icons_v1.0.0).svg"
+},
+{
+"id": "lq13166",
+"name": "WordPress",
+"file": "lq13166.png",
+"source": "commons",
+"credit": "wordpress.org",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:WordPress_W_Mark.svg"
+},
+{
+"id": "lq757307",
+"name": "Atlassian",
+"file": "lq757307.png",
+"source": "commons",
+"credit": "CoreUI",
+"license": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cib-atlassian_(CoreUI_Icons_v1.0.0).svg"
+},
+{
+"id": "lq16499972",
+"name": "OnePlus",
+"file": "lq16499972.png",
+"source": "commons",
+"credit": "OnePlus",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:OP_LU_Reg_1L_RGB_red_copy-01.svg"
+},
+{
+"id": "lq1142035",
+"name": "Crunchyroll",
+"file": "lq1142035.png",
+"source": "commons",
+"credit": "CoreUI",
+"license": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cib-crunchyroll_(CoreUI_Icons_v1.0.0).svg"
+},
+{
+"id": "lq742988",
+"name": "New Balance",
+"file": "lq742988.png",
+"source": "commons",
+"credit": "New Balance",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:New_Balance_logo.svg"
+},
+{
+"id": "lq142691",
+"name": "Montblanc",
+"file": "lq142691.png",
+"source": "commons",
+"credit": "Original image: Mont Blanc. SVG version: Angelus",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Montblanc_logo.svg",
+"alt": "Montblanc International GmbH"
+},
+{
+"id": "lq850307",
+"name": "Lotto",
+"file": "lq850307.png",
+"source": "commons",
+"credit": "Lotto Sport Italia S.p.A. - upload: Giov.c",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Lotto_Sport_Italia_Logo_colors.svg",
+"alt": "Lotto Sport Italia"
+},
+{
+"id": "lq1156731",
+"name": "Mizuno",
+"file": "lq1156731.png",
+"source": "commons",
+"credit": "Original: Mizuno Corporation Vector: Goo16",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:MIZUNO_logo.svg",
+"alt": "Mizuno Corporation"
+},
+{
+"id": "lq1043486",
+"name": "Carl's Jr.",
+"file": "lq1043486.png",
+"source": "commons",
+"credit": "™/®CKE Restaurants Holdings",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Carl%27s_Jr_logo.svg"
+},
+{
+"id": "lq172030",
+"name": "McLaren",
+"file": "lq172030.png",
+"source": "commons",
+"credit": "https://www.mclaren.com/",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:McLaren_Racing_logo.png"
+},
+{
+"id": "lq188217",
+"name": "SEAT",
+"file": "lq188217.png",
+"source": "commons",
+"credit": "Interbrand Studio, per source (1), source (2)",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SEAT_S.A._logo.svg"
+},
+{
+"id": "lq29637",
+"name": "Škoda",
+"file": "lq29637.png",
+"source": "commons",
+"credit": "Skoda Auto",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_nieuw.png",
+"alt": "Škoda Auto"
+},
+{
+"id": "lq487907",
+"name": "Bank of America",
+"file": "lq487907.png",
+"source": "commons",
+"credit": "Bank of America",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Bank_of_America_logo.svg"
+},
+{
+"id": "lq319642",
+"name": "Chevron",
+"file": "lq319642.png",
+"source": "commons",
+"credit": "Chevron Corporation",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Chevron_Logo.svg",
+"alt": "Chevron Corporation"
+},
+{
+"id": "lq174747",
+"name": "Repsol",
+"file": "lq174747.png",
+"source": "commons",
+"credit": "Repsol",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Repsol_2025.svg"
+},
+{
+"id": "lq206921",
+"name": "Pfizer",
+"file": "lq206921.png",
+"source": "commons",
+"credit": "Pfizer, Team",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg"
+},
+{
+"id": "lq43380",
+"name": "CBS",
+"file": "lq43380.png",
+"source": "commons",
+"credit": "CBS Broadcasting Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:CBS_Eyemark.svg"
+},
+{
+"id": "lq215616",
+"name": "PBS",
+"file": "lq215616.png",
+"source": "commons",
+"credit": "Public Broadcasting Service",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:PBS_(2025).png"
+},
+{
+"id": "lq1621107",
+"name": "History Channel",
+"file": "lq1621107.png",
+"source": "commons",
+"credit": "A&E Networks",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:History_(2021).svg",
+"alt": "History"
+},
+{
+"id": "lq211165",
+"name": "아시아나항공",
+"file": "lq211165.png",
+"source": "commons",
+"credit": "Asiana Airlines",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg",
+"alt": "Asiana Airlines"
+},
+{
+"id": "lq490377",
+"name": "LG 트윈스",
+"file": "lq490377.png",
+"source": "commons",
+"credit": "LG Twins",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:LG_Twins_insignia.svg",
+"alt": "LG Twins"
+},
+{
+"id": "lq495346",
+"name": "롯데 자이언츠",
+"file": "lq495346.png",
+"source": "commons",
+"credit": "Lotte Giants",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Lotte_Giants_insignia.svg",
+"alt": "Lotte Giants"
+},
+{
+"id": "lq105636368",
+"name": "SSG 랜더스",
+"file": "lq105636368.png",
+"source": "commons",
+"credit": "SSG Landers",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SSG_Landers_insignia.png",
+"alt": "SSG Landers"
+},
+{
+"id": "lq3023347",
+"name": "KT 위즈",
+"file": "lq3023347.png",
+"source": "commons",
+"credit": "KT Wiz",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:KT_Wiz_insignia.svg",
+"alt": "KT Wiz"
+},
+{
+"id": "lq493145",
+"name": "SK텔레콤",
+"file": "lq493145.png",
+"source": "commons",
+"credit": "SK Telecom",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SK_Telecom_Logo.svg",
+"alt": "SK Telecom"
+},
+{
+"id": "lq486737",
+"name": "한국전력",
+"file": "lq486737.png",
+"source": "commons",
+"credit": "Kepco123",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Kepco_logo_ko-en.svg",
+"alt": "Korea Electric Power Corporation"
+},
+{
+"id": "lq485531",
+"name": "한국은행",
+"file": "lq485531.png",
+"source": "commons",
+"credit": "Bank of Korea",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo.svg",
+"alt": "Bank of Korea"
+},
+{
+"id": "lq185564",
+"name": "S-OIL",
+"file": "lq185564.png",
+"source": "commons",
+"credit": "S-OIL",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:S-OIL_Logo.svg",
+"alt": "S-Oil"
+},
+{
+"id": "lq5962649",
+"name": "현대오일뱅크",
+"file": "lq5962649.png",
+"source": "commons",
+"credit": "Hyundai Oilbank",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Hyundai_Oilbank_Logo.svg",
+"alt": "HD Hyundai Oilbank"
+},
+{
+"id": "lq56276186",
+"name": "Peloton",
+"file": "lq56276186.png",
+"source": "commons",
+"credit": "Unknown authorUnknown author",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Peloton_(Unternehmen)_logo.svg"
+},
+{
+"id": "lq2717882",
+"name": "Holiday Inn",
+"file": "lq2717882.png",
+"source": "commons",
+"credit": "Holiday Inn",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_by_IHG_logo.svg"
+},
+{
+"id": "lq94887",
+"name": "Khan Academy",
+"file": "lq94887.png",
+"source": "commons",
+"credit": "Unknown authorUnknown author",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Khan_Academy_logo_(2018).svg"
+},
+{
+"id": "lq261288",
+"name": "Dolby",
+"file": "lq261288.png",
+"source": "commons",
+"credit": "Dolby",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Dolby_logo_2019.svg"
+},
+{
+"id": "lq14428",
+"name": "Capcom",
+"file": "lq14428.png",
+"source": "commons",
+"credit": "User:JohnnyMrNinja & User:Nessa los",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Capcom_logo_icon.svg"
+},
+{
+"id": "lq271812",
+"name": "Ducati",
+"file": "lq271812.png",
+"source": "commons",
+"credit": "Original by Ducati Motor HoldingVectorized by ReneeWrites",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Ducati_red_logo.svg"
+},
+{
+"id": "lq180432",
+"name": "Emirates",
+"file": "lq180432.png",
+"source": "commons",
+"credit": "Emirates",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Emirates_logo.svg"
+},
+{
+"id": "lq19610114",
+"name": "Nintendo Switch",
+"file": "lq19610114.png",
+"source": "commons",
+"credit": "Nintendo Co., Ltd.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Nintendo-switch-icon.png"
+},
+{
+"id": "lq116698014",
+"name": "Google Gemini",
+"file": "lq116698014.png",
+"source": "commons",
+"credit": "Google LLC",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Google_Gemini_icon_2025.svg"
+},
+{
+"id": "lq384060",
+"name": "Tumblr",
+"file": "lq384060.png",
+"source": "commons",
+"credit": "Tumblr, Inc.",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Tumblr_icon.png"
+},
+{
+"id": "lq1353939",
+"name": "Etsy",
+"file": "lq1353939.png",
+"source": "commons",
+"credit": "SuperTinyIcons project",
+"license": "Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Etsy_-_SuperTinyIcons.svg"
+},
+{
+"id": "lq2005",
+"name": "JavaScript",
+"file": "lq2005.png",
+"source": "commons",
+"credit": "Omed Habib",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Javascript-shield.png"
+},
+{
+"id": "lq128896",
+"name": "AMD",
+"file": "lq128896.png",
+"source": "commons",
+"credit": "CoreUI",
+"license": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cib-amd_(CoreUI_Icons_v1.0.0).svg"
 }
 ]
