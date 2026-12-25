@@ -53,7 +53,8 @@ const ERA_LABEL = { all: 'All', '80s': '80s–90s', '00s': '2000s', '10s': '2010
 const AGE_LABEL = { all: 'All', u30: 'Under 30', '30s': '30s', '40s': '40s', '50s': '50s', '60s': '60+' }
 const WORK_LABEL = { all: 'All', screen: 'Actors', music: 'Singers', sport: 'Athletes', tv: 'TV & online', world: 'World figures', char: 'Characters' }
 const BY_LABEL = { period: 'By period', artist: 'By artist', rap: 'Rap' }
-const ARTIST_LABEL = Object.fromEntries(ARTISTS.map((a) => [a, a]))
+// shown in English; the songs themselves are listed under the Korean name
+const ARTIST_LABEL = { ...Object.fromEntries(ARTISTS.map((a) => [a, a])), 아이유: 'IU', 뉴진스: 'NewJeans' }
 const RAP_LABEL = { all: 'All', ...Object.fromEntries(RAP_ERAS.map((e) => [e, ERA_LABEL[e]])) }
 const PICK = {
   face: { title: 'Who Is This?', label: 'Faces', what: 'faces', pool: people, traits: true },
