@@ -86,6 +86,12 @@ export default defineConfig({
           functions: 90,
           lines: 90,
         },
+        'src/lib/scores.js': {
+          statements: 90,
+          branches: 85,
+          functions: 90,
+          lines: 90,
+        },
         'src/lib/world.js': {
           statements: 90,
           branches: 90,

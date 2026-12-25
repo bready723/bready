@@ -118,7 +118,7 @@ export default function SignIn({ user, onClose, onSignedOut }) {
           <>
             <h2 className="signin-title">Signed in</h2>
             <p className="signin-body">
-              Your bakeries, rankings and photos are saved to <strong>{user.email}</strong> and
+              Your bakeries, photos and quiz scores are saved to <strong>{user.email}</strong> and
               follow you to any browser you sign in on.
             </p>
             <div className="signin-divider">
@@ -164,10 +164,10 @@ export default function SignIn({ user, onClose, onSignedOut }) {
           </>
         ) : (
           <>
-            <h2 className="signin-title">Keep your bakeries everywhere</h2>
+            <h2 className="signin-title">Keep your scores and bakeries</h2>
             <p className="signin-body">
-              Right now everything lives in this browser, so a different one starts empty and your
-              photos do not come with you. Sign in and they follow you everywhere.
+              Right now everything is saved on this device only. Sign in to back up your quiz scores,
+              bakeries and photos, and get them back on a new phone. You can play without signing in.
             </p>
             {/* noValidate: let our own message be the only one the user sees,
                 rather than the browser's bubble racing it. */}

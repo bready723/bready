@@ -100,6 +100,7 @@ export const SONG_HISTORY_KEY = 'bready.song.v1'
 export const MOVIE_HISTORY_KEY = 'bready.movie.v1'
 export const SONG_SECONDS = 10
 export const HISTORY_MAX = 50
+export const SCORES_EVENT = 'bready:scores' // tells the app a score was saved, so it can back it up
 
 const defaultStore = () => (typeof localStorage !== 'undefined' ? localStorage : null)
 const isRow = (r) => r && Number.isFinite(r.at) && Number.isFinite(r.score) && Number.isFinite(r.correct) && Number.isFinite(r.total)
@@ -180,6 +181,7 @@ export function saveHistory(history, store = defaultStore(), key = HISTORY_KEY) 
   try {
     if (!store) return false
     store.setItem(key, JSON.stringify(history))
+    if (typeof window !== 'undefined') window.dispatchEvent(new Event(SCORES_EVENT))
     return true
   } catch {
     return false

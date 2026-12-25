@@ -12,6 +12,8 @@ import DiscoverDetail from './screens/DiscoverDetail.jsx'
 import SignIn from './screens/SignIn.jsx'
 import { IconRank, IconGlobe, IconExplore, IconFx, IconListen, IconQuiz } from './components/Icons.jsx'
 import { onAuthChange, isCloudConfigured } from './lib/auth.js'
+import { syncScores } from './lib/scores.js'
+import { SCORES_EVENT } from './lib/quiz.js'
 import { reconcileOnSignIn, pushChanges, markSynced, syncPhotos, resolvePhotos, explainCloudError } from './lib/cloud.js'
 
 // Each tab owns a hue along the brand gradient (blue → purple → magenta → gold);
@@ -68,6 +70,8 @@ export default function App() {
   const [cloudStatus, setCloudStatus] = useState(null) // {tone, text} or null
   const [pushState, setPushState] = useState('idle') // idle | saving | held
   const pushing = useRef(false)
+  const [scoresHeld, setScoresHeld] = useState(false) // quiz scores that did not reach the account yet
+  const [, setScoresRev] = useState(0) // bumped when scores arrive, so the quiz tiles redraw
 
   // Signing in is optional — the app worked without an account before there was
   // one, and still does. This only tracks who is signed in, if anyone.
@@ -172,6 +176,50 @@ export default function App() {
     }
   }, [user, pushNow])
 
+  // Quiz scores: once on sign-in, after every saved game, and when the phone
+  // comes back online or to the front. The phone always keeps its own copy.
+  useEffect(() => {
+    if (!user) {
+      setScoresHeld(false)
+      return
+    }
+    let stopped = false, busy = false, again = false, timer = null
+    const run = async () => {
+      if (busy) {
+        again = true
+        return
+      }
+      busy = true
+      const result = await syncScores(user)
+      busy = false
+      if (stopped) return
+      setScoresHeld(!result.ok)
+      if (result.changed) setScoresRev((n) => n + 1)
+      if (again) {
+        again = false
+        run()
+      }
+    }
+    const soon = () => {
+      clearTimeout(timer)
+      timer = setTimeout(run, 900)
+    }
+    const onVisible = () => { if (document.visibilityState === 'visible' && navigator.onLine) soon() }
+    soon()
+    window.addEventListener(SCORES_EVENT, soon)
+    window.addEventListener('online', soon)
+    document.addEventListener('visibilitychange', onVisible)
+    return () => {
+      stopped = true
+      clearTimeout(timer)
+      window.removeEventListener(SCORES_EVENT, soon)
+      window.removeEventListener('online', soon)
+      document.removeEventListener('visibilitychange', onVisible)
+    }
+  }, [user?.id]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  const held = pushState === 'held' || scoresHeld
+
   const update = (patch) => setState((s) => ({ ...s, ...patch }))
 
   // Merge a patch into one bakery (used to cache geocoded coordinates + photos).
@@ -225,10 +273,10 @@ export default function App() {
         )}
         {isCloudConfigured() && (
           <button
-            className={`signin-chip${user && pushState === 'held' ? ' held' : ''}`}
+            className={`signin-chip${user && held ? ' held' : ''}`}
             onClick={() => setShowSignIn(true)}
           >
-            {!user ? 'Sign in' : pushState === 'held' ? 'Not saved' : pushState === 'saving' ? 'Saving…' : 'Synced'}
+            {!user ? 'Sign in' : held ? 'Not saved' : pushState === 'saving' ? 'Saving…' : 'Synced'}
           </button>
         )}
       </header>
