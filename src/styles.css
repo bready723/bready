@@ -26,9 +26,11 @@
   --fab-gradient: linear-gradient(115deg, #1aa7e8 0%, #5b3fd6 50%, #e0218a 100%);
 
   /* type */
-  --display: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --disp-weight: 500;
+  /* Apple's system font (San Francisco) on iPhone, iPad and Mac — asked for by
+     name, not shipped as a file. Other devices fall back to their own UI font. */
+  --display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --disp-weight: 600;
 
   --radius: 14px;
   --radius-sm: 10px;
