@@ -213,7 +213,7 @@ export const SEED_CITIES = [
     city: 'Seoul',
     bakeries: [
       { name: 'Nudake', area: 'Seongsu', photo: OWN + 'nudake.jpg', credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/52930112373/' } },
-      { name: 'Onion', area: 'Anguk' },
+      { name: 'Onion', area: 'Anguk', photo: OWN + 'onion.jpg', credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/52929818829/' } },
       { name: 'London Bagel Museum', area: 'Anguk', photo: OWN + 'london-bagel-museum.jpg', credit: { by: '찐요미', license: 'CC BY 2.0 kr', url: 'https://commons.wikimedia.org/wiki/File:%EB%9F%B0%EB%8D%98%EB%B2%A0%EC%9D%B4%EA%B8%80%EB%AE%A4%EC%A7%80%EC%97%84_%EC%9E%A0%EC%8B%A4%EC%A0%90_%EA%B0%88%EB%A6%AD_%EB%B2%A0%EC%9D%B4%EA%B8%80.jpg' } },
       { name: 'Layered', area: 'Yeonnam-dong' },
       { name: 'OUR Bakery', area: 'Apgujeong' },
@@ -229,6 +229,10 @@ export const SEED_CITIES = [
       { name: 'Artisan Bakers', area: 'Hannam-dong' },
       { name: 'Breadypost', area: 'Yongsan', photo: OWN + 'breadypost.jpg', credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/53946697356/' } },
       { name: 'Taegeukdang', area: 'Jangchung-dong', photo: OWN + 'taegeukdang.jpg', lat: 37.559721, lng: 127.004873, credit: { by: 'Seefooddiet', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Taegeukdang_interior.jpg' } },
+      { name: 'Kim Jin Hwan Bakery', area: 'Mapo', photo: OWN + 'kim-jin-hwan-bakery.jpg', credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/31935789337/' } },
+      { name: 'Kokkiri Bagel', area: 'Yeongdeungpo', photo: OWN + 'kokkiri-bagel.jpg', credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/51428101281/' } },
+      { name: 'Knickerbocker Bagel', area: 'Songpa', photo: OWN + 'knickerbocker-bagel.jpg', credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/52931340558/' } },
+      { name: 'Mother-in-Law Bagels', area: 'Ewha Womans Univ.', photo: OWN + 'mother-in-law-bagels.jpg', lat: 37.558314, lng: 126.945371, credit: { by: 'lazy fri13th', license: 'CC BY 2.0', url: 'https://www.flickr.com/photos/fri13th/53946209779/' } },
     ],
   },
 ]
