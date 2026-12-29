@@ -9,6 +9,11 @@
 // Princeton is the home turf (starts at 10); the rest start at ~15–20 each and
 // can grow to 30/city later.
 
+// Sara's own photos, shipped with the app (public/seed/). A full URL, not a
+// relative path: the photo is copied onto a ranked bakery and synced, and
+// anything without a scheme would be read as a private storage path.
+const OWN = 'https://bready723.github.io/bready/seed/'
+
 export const SEED_CITIES = [
   {
     city: 'Princeton, NJ',
@@ -23,6 +28,9 @@ export const SEED_CITIES = [
       { name: 'Bon Appétit Fine Foods', area: 'Palmer Square' },
       { name: 'Main Street Bistro & Bakery', area: 'Kingston, NJ' },
       { name: 'Boro Bean', area: 'Hopewell, NJ' },
+      { name: 'Gingered Peach', area: 'Lawrenceville, NJ', photo: OWN + 'gingered-peach.jpg', lat: 40.29843, lng: -74.729653 },
+      { name: 'Lily Pies', area: 'Princeton Shopping Center', photo: OWN + 'lily-pies.jpg', lat: 40.363419, lng: -74.650594 },
+      { name: 'Bagel Nook', area: 'Princeton Shopping Center', photo: OWN + 'bagel-nook.jpg', lat: 40.36362, lng: -74.65176 },
     ],
   },
   {
@@ -46,6 +54,7 @@ export const SEED_CITIES = [
       { name: 'Lafayette Grand Café & Bakery', area: 'NoHo' },
       { name: 'Fabrique Bakery', area: 'NoMad' },
       { name: 'Radio Bakery', area: 'Greenpoint' },
+      { name: 'Le Parisien Bakery', area: 'Times Square', photo: OWN + 'le-parisien-bakery.jpg', lat: 40.75956, lng: -73.98707 },
     ],
   },
   {
