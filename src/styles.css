@@ -458,6 +458,12 @@ textarea.input { resize: vertical; min-height: 88px; }
   background: rgba(253, 251, 247, 0.94); border: 1px solid var(--line-2);
   display: flex; align-items: center; justify-content: center; color: var(--ink);
 }
+/* who took a built-in photo — required by the photo's licence */
+.photo-credit {
+  margin: 0; padding: 7px 24px 0; font-size: 11px; line-height: 1.4;
+  color: var(--soft); text-align: right;
+}
+.photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .detail .body { padding: 20px 24px 64px; }
 .detail h2 {
   margin: 0; font-family: var(--display); font-weight: var(--disp-weight);

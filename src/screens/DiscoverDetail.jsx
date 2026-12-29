@@ -1,4 +1,5 @@
 import { platformLinks } from '../lib/platforms.js'
+import PhotoCredit from '../components/PhotoCredit.jsx'
 
 // A famous-bakery page opened from Discover. It has no personal score/visits
 // (Sara hasn't ranked it) — instead it links out to each ratings platform and
@@ -30,6 +31,8 @@ export default function DiscoverDetail({ bakery, added, onClose, onAdd, onWent }
           </svg>
         </button>
       </div>
+
+      <PhotoCredit photo={bakery.photo} />
 
       <div className="body">
         <h2>{bakery.name}</h2>

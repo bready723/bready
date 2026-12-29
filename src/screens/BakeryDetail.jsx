@@ -2,6 +2,7 @@ import { useRef } from 'react'
 import { TIERS } from '../lib/ranking.js'
 import { breadLabel } from '../lib/breads.js'
 import { googleMapsUrl } from '../lib/maps.js'
+import PhotoCredit from '../components/PhotoCredit.jsx'
 
 // A keyless web-search link (no bakery website stored yet — this always works).
 function webSearchUrl(bakery) {
@@ -83,6 +84,8 @@ export default function BakeryDetail({ bakery, onClose, onUpdateBakery }) {
           </svg>
         </button>
       </div>
+
+      <PhotoCredit photo={bakery.photo} />
 
       <div className="body">
         <h2>{bakery.name}</h2>
