@@ -349,7 +349,7 @@ export function planMigration(state, userId, updatedAt) {
 export function isMigrated(store, userId) {
   try {
     return store.getItem(MIGRATED_KEY) === userId
-  } catch (e) {
+  } catch {
     return false
   }
 }
@@ -358,7 +358,7 @@ export function markMigrated(store, userId) {
   try {
     store.setItem(MIGRATED_KEY, userId)
     return true
-  } catch (e) {
+  } catch {
     return false
   }
 }

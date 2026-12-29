@@ -100,7 +100,7 @@ export function loadPositions(store = defaultStore()) {
       const parsed = JSON.parse(raw)
       if (parsed && typeof parsed === 'object') return parsed
     }
-  } catch (e) {
+  } catch {
     /* corrupt or blocked storage -> start empty */
   }
   return {}
@@ -112,7 +112,7 @@ export function savePosition(id, sec, store = defaultStore()) {
   else p[id] = Math.floor(sec)
   try {
     store.setItem(POS_KEY, JSON.stringify(p))
-  } catch (e) {
+  } catch {
     /* a lost position is not worth an error */
   }
   return p
@@ -142,7 +142,7 @@ export async function keepStored() {
     if (!sm || !sm.persist) return true
     if (sm.persisted && (await sm.persisted())) return true
     return await sm.persist()
-  } catch (e) {
+  } catch {
     return true
   }
 }
@@ -274,7 +274,7 @@ export function parseChapters(buffer) {
       if (Number.isFinite(start) && start >= 0) out.push({ start, title })
     }
     return out
-  } catch (e) {
+  } catch {
     return []
   }
 }
@@ -284,7 +284,7 @@ export async function readChapters(blob) {
     if (!blob || typeof blob.slice !== 'function') return []
     const head = blob.slice(0, Math.min(CHPL_SCAN_BYTES, blob.size))
     return parseChapters(await head.arrayBuffer())
-  } catch (e) {
+  } catch {
     return []
   }
 }

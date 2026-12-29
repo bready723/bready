@@ -39,7 +39,7 @@ function niceDate(iso) {
   if (!iso) return ''
   try {
     return new Date(iso + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
-  } catch (e) {
+  } catch {
     return iso
   }
 }

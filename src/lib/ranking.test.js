@@ -69,8 +69,7 @@ describe('ranking engine', () => {
     const items = Array.from({ length: 7 }, (_, i) => ({ id: i, score: 9 - i }))
     const ins = createInsertion(items)
     let asked = 0
-    let cand
-    while ((cand = ins.next()) !== null) {
+    while (ins.next() !== null) {
       asked++
       ins.choose(asked % 2 === 0) // arbitrary but valid answers
     }

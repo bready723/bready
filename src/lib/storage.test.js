@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest'
+import { describe, it, expect, afterEach } from 'vitest'
 import { loadState, saveState, storageUsage, isQuotaError, SAVE_OK, SAVE_FULL, SAVE_BLOCKED } from './storage.js'
 
 // A stand-in for localStorage we can make fail on demand.

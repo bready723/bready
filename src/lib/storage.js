@@ -11,7 +11,7 @@ export function loadState() {
   try {
     const raw = localStorage.getItem(KEY)
     if (raw) return { ...EMPTY, ...JSON.parse(raw) }
-  } catch (e) {
+  } catch {
     /* corrupt or unavailable storage -> fall back to empty */
   }
   return { ...EMPTY }
@@ -59,7 +59,7 @@ export function storageUsage(state) {
   let bytes = 0
   try {
     bytes = JSON.stringify(state).length
-  } catch (e) {
+  } catch {
     /* unserialisable state -> report nothing rather than crash the app */
   }
   const ratio = bytes / BUDGET_BYTES

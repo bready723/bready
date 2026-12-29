@@ -71,7 +71,7 @@ export default function Listen({ active = true }) {
   const refresh = useCallback(async () => {
     try {
       setTracks(sortTracks(await listTracks()))
-    } catch (e) {
+    } catch {
       setMsg('Could not read the saved audio in this browser.')
     } finally {
       setReady(true)
@@ -150,7 +150,7 @@ export default function Listen({ active = true }) {
         }
         attach(track, URL.createObjectURL(blob), { play })
         loadChapters(track, blob)
-      } catch (e) {
+      } catch {
         setMsg('Could not open that file.')
       }
     },
@@ -307,7 +307,7 @@ export default function Listen({ active = true }) {
             album: 'Listen',
           })
         : null
-    } catch (e) {
+    } catch {
       /* older browsers */
     }
     // keyed to the chapter, so the Now Playing card is rebuilt eight times in an
@@ -332,7 +332,7 @@ export default function Listen({ active = true }) {
     Object.entries(handlers).forEach(([k, fn]) => {
       try {
         ms.setActionHandler(k, fn)
-      } catch (e) {
+      } catch {
         /* an action this platform does not offer */
       }
     })
@@ -340,7 +340,7 @@ export default function Listen({ active = true }) {
       Object.keys(handlers).forEach((k) => {
         try {
           ms.setActionHandler(k, null)
-        } catch (e) {
+        } catch {
           /* ignore */
         }
       })
@@ -365,7 +365,7 @@ export default function Listen({ active = true }) {
               (kept ? '' : ' Add bready to your Home Screen so iOS keeps these files.')
           : 'None of those were audio files.',
       )
-    } catch (e) {
+    } catch {
       setMsg('Could not save those files — this browser may be out of room.')
     }
   }
@@ -403,7 +403,7 @@ export default function Listen({ active = true }) {
       await removeTrack(track.id)
       setPositions(clearPosition(track.id))
       await refresh()
-    } catch (e) {
+    } catch {
       setMsg('Could not remove that file.')
     }
   }

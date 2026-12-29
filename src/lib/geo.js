@@ -19,7 +19,7 @@ export async function geocode(name, area, city) {
     const coords = { lat: parseFloat(data[0].lat), lng: parseFloat(data[0].lon) }
     memCache[q] = coords
     return coords
-  } catch (e) {
+  } catch {
     return null
   }
 }

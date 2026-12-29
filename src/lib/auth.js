@@ -54,7 +54,7 @@ export function tokenFromLink(link) {
     if (fromQuery) return fromQuery
     const hash = new URLSearchParams(url.hash.replace(/^#/, ''))
     return hash.get('token') || hash.get('token_hash') || null
-  } catch (e) {
+  } catch {
     return null
   }
 }
@@ -192,7 +192,7 @@ export async function currentUser() {
   try {
     const { data } = await supabase.auth.getSession()
     return data?.session?.user || null
-  } catch (e) {
+  } catch {
     return null
   }
 }

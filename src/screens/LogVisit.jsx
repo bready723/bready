@@ -201,7 +201,7 @@ export default function LogVisit({ bakeries, prefill, onComplete, onCancel }) {
           <>
             <div className="step-eyebrow">LOG A VISIT · 2 OF 3</div>
             <h2>How was {name.trim()}?</h2>
-            <p className="hint">Gut call — you'll fine-tune next.</p>
+            <p className="hint">Gut call — you&apos;ll fine-tune next.</p>
             {TIER_ORDER.map((k) => (
               <button key={k} className="tier-row" onClick={() => pickTier(k)}>
                 <span style={{ flex: 1 }}>

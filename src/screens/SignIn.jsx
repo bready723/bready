@@ -66,7 +66,7 @@ export default function SignIn({ user, onClose, onSignedOut }) {
     try {
       await navigator.clipboard.writeText(result.code)
       setCopyState('copied')
-    } catch (e) {
+    } catch {
       // Clipboard blocked. Show the code so it can be selected by hand rather
       // than leaving Sara with a button that silently does nothing.
       setCode(result.code)

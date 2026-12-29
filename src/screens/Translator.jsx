@@ -26,7 +26,7 @@ const AUTO_KEY = 'bready.autoT.v1'
 const loadAuto = () => {
   try {
     return JSON.parse(localStorage.getItem(AUTO_KEY)) || {}
-  } catch (e) {
+  } catch {
     return {}
   }
 }
@@ -37,14 +37,14 @@ const SCRIPT_KEY = 'bready.script.v1'
 const loadScript = () => {
   try {
     return JSON.parse(localStorage.getItem(SCRIPT_KEY)) || []
-  } catch (e) {
+  } catch {
     return []
   }
 }
 const saveScript = (list) => {
   try {
     localStorage.setItem(SCRIPT_KEY, JSON.stringify(list))
-  } catch (e) {
+  } catch {
     /* quota — keep in memory only */
   }
 }
@@ -55,21 +55,21 @@ const LIVE_KEY = 'bready.live.v1'
 const loadLive = () => {
   try {
     return JSON.parse(localStorage.getItem(LIVE_KEY)) || []
-  } catch (e) {
+  } catch {
     return []
   }
 }
 const saveLive = (list) => {
   try {
     localStorage.setItem(LIVE_KEY, JSON.stringify(list))
-  } catch (e) {
+  } catch {
     /* quota — keep in memory only */
   }
 }
 const liveStamp = (ts) => {
   try {
     return new Date(ts).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-  } catch (e) {
+  } catch {
     return ''
   }
 }
@@ -82,7 +82,7 @@ const loadLiveLang = () => {
   try {
     const id = localStorage.getItem(LIVE_LANG_KEY)
     return INPUT_LANGS.some((l) => l.id === id) ? id : 'en'
-  } catch (e) {
+  } catch {
     return 'en'
   }
 }
@@ -95,7 +95,7 @@ const loadLiveTo = (listenId) => {
   try {
     const id = localStorage.getItem(LIVE_TO_KEY)
     if (id === 'off' || INPUT_LANGS.some((l) => l.id === id)) return id
-  } catch (e) {
+  } catch {
     /* fall through */
   }
   return defaultLiveTarget(listenId)
@@ -107,7 +107,7 @@ const loadPipSize = () => {
   try {
     const s = JSON.parse(localStorage.getItem(PIP_SIZE_KEY))
     if (s && s.w >= 260 && s.h >= 140) return { width: s.w, height: s.h }
-  } catch (e) {
+  } catch {
     /* fall through to the default */
   }
   return { width: 440, height: 230 }
@@ -115,7 +115,7 @@ const loadPipSize = () => {
 const savePipSize = (w, h) => {
   try {
     localStorage.setItem(PIP_SIZE_KEY, JSON.stringify({ w, h }))
-  } catch (e) {
+  } catch {
     /* quota — next open falls back to the default */
   }
 }
@@ -220,7 +220,7 @@ export default function Translator({ country, onCountry }) {
         const when = (() => {
           try {
             return new Date(s.ts).toLocaleString()
-          } catch (e) {
+          } catch {
             return ''
           }
         })()
@@ -329,7 +329,7 @@ export default function Translator({ country, onCountry }) {
     setLiveLangOpen(false)
     try {
       localStorage.setItem(LIVE_LANG_KEY, id)
-    } catch (e) {
+    } catch {
       /* quota — the choice still holds for this session */
     }
     if (liveRef.current) {
@@ -347,7 +347,7 @@ export default function Translator({ country, onCountry }) {
     setLiveToOpen(false)
     try {
       localStorage.setItem(LIVE_TO_KEY, id)
-    } catch (e) {
+    } catch {
       /* quota — the choice still holds for this session */
     }
   }
@@ -431,7 +431,7 @@ export default function Translator({ country, onCountry }) {
         setPipOn(false)
       })
       setPipOn(true)
-    } catch (e) {
+    } catch {
       setLiveMsg('Couldn’t open the floating window in this browser.')
     }
   }
@@ -506,7 +506,7 @@ export default function Translator({ country, onCountry }) {
           const next = { ...prev, [dest.lang]: { phrases, glossary } }
           try {
             localStorage.setItem(AUTO_KEY, JSON.stringify(next))
-          } catch (e) {
+          } catch {
             /* quota - keep it in memory only */
           }
           return next
@@ -553,7 +553,7 @@ export default function Translator({ country, onCountry }) {
       // we. Speaking and logging moved to the 🔊 and Copy buttons: translation
       // now happens while you type, and a phone that talks at every pause is
       // unusable.
-    } catch (e) {
+    } catch {
       if (myReq !== reqRef.current) return
       setStatus('error')
     }
@@ -587,7 +587,7 @@ export default function Translator({ country, onCountry }) {
       const clip = await navigator.clipboard.readText()
       if (clip) setText(clip)
       else setPasteMsg('Clipboard is empty')
-    } catch (e) {
+    } catch {
       setPasteMsg('Press and hold the box to paste')
     }
     setTimeout(() => setPasteMsg(''), 2200)
@@ -597,7 +597,7 @@ export default function Translator({ country, onCountry }) {
     try {
       await navigator.clipboard.writeText(output)
       setCopyMsg('Copied')
-    } catch (e) {
+    } catch {
       setCopyMsg('Press and hold the text to copy')
     }
     logScript(submitted, output)

@@ -104,7 +104,7 @@ export function startLiveListening({ lang = 'en-US', onFinal, onInterim, onError
       active = false
       try {
         rec && rec.stop()
-      } catch (e) {
+      } catch {
         /* already stopped */
       }
     })
@@ -124,7 +124,7 @@ export function startLiveListening({ lang = 'en-US', onFinal, onInterim, onError
       active = false
       try {
         rec && rec.stop()
-      } catch (e) {
+      } catch {
         /* already stopped */
       }
     },

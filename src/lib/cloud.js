@@ -157,7 +157,7 @@ function readJSON(store, key, userId) {
     const parsed = JSON.parse(store.getItem(key) || 'null')
     // Tied to the account: another user's leftovers must not look like ours.
     return parsed && parsed.userId === userId ? parsed : null
-  } catch (e) {
+  } catch {
     return null
   }
 }
@@ -166,7 +166,7 @@ function writeJSON(store, key, value) {
   if (!store) return
   try {
     store.setItem(key, JSON.stringify(value))
-  } catch (e) {
+  } catch {
     // Out of storage. The push still happened; we just lose the shortcut and
     // will re-send next time, which the server absorbs as an idempotent upsert.
   }
@@ -271,7 +271,7 @@ export async function resolvePhotos(state, options = {}) {
     try {
       const { data, error } = await client.storage.from(PHOTO_BUCKET).createSignedUrl(item.path, ttl)
       found.push({ bakeryId: item.bakeryId, url: error ? null : data?.signedUrl || null })
-    } catch (e) {
+    } catch {
       found.push({ bakeryId: item.bakeryId, url: null })
     }
   }

@@ -120,7 +120,7 @@ const INSPIRATION = [
 function fmtDate(ts) {
   try {
     return new Date(ts).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
-  } catch (e) {
+  } catch {
     return ''
   }
 }

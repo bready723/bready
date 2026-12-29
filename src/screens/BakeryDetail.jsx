@@ -131,7 +131,7 @@ export default function BakeryDetail({ bakery, onClose, onUpdateBakery }) {
 
         <div className="divider" />
 
-        <div className="label">Breads you've had</div>
+        <div className="label">Breads you&apos;ve had</div>
         <div className="chips">
           {(bakery.breads || []).length === 0 ? (
             <span className="muted">—</span>

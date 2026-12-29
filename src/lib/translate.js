@@ -9,7 +9,7 @@ let _voices = []
 function loadVoices() {
   try {
     _voices = window.speechSynthesis.getVoices() || []
-  } catch (e) {
+  } catch {
     _voices = []
   }
 }
@@ -40,7 +40,7 @@ export function speak(text, bcpLang) {
     if (match) u.voice = match
     synth.speak(u)
     return true
-  } catch (e) {
+  } catch {
     return false
   }
 }
@@ -159,7 +159,7 @@ export async function translateDetailed(text, targetLang, sourceLang) {
   }
   try {
     return await googleTranslate(text, google, sl)
-  } catch (e) {
+  } catch {
     return await myMemoryTranslate(text, mymemory, src)
   }
 }
