@@ -99,7 +99,9 @@ export default function MapView({ bakeries, onOpen, onGeocode }) {
     <div>
       <div
         ref={elRef}
-        style={{ height: '62vh', borderRadius: 16, overflow: 'hidden', border: '1px solid var(--line)' }}
+        // isolation keeps Leaflet's own layers (z-index 400–1000) inside the map,
+        // so the map scrolls under the app bar and the bottom menu, not over them.
+        style={{ height: '62vh', borderRadius: 16, overflow: 'hidden', border: '1px solid var(--line)', isolation: 'isolate' }}
       />
       <p className="muted" style={{ fontSize: 12, marginTop: 8 }}>
         {pending > 0
