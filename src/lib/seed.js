@@ -22,7 +22,7 @@ export const SEED_CITIES = [
   {
     city: 'Princeton, NJ',
     bakeries: [
-      { name: 'Terra Momo Bread Company', area: 'Witherspoon St' },
+      { name: 'Terra Momo Bread Company', area: 'Witherspoon St', photo: OWN + 'terra-momo-bread-company.jpg', own: true },
       { name: 'Olives', area: 'Witherspoon St' },
       { name: 'The Bent Spoon', area: 'Palmer Square' },
       { name: 'Small World Coffee', area: 'Witherspoon St' },
